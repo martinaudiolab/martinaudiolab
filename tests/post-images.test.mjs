@@ -26,17 +26,20 @@ const { extractPostImages, lazyImages, postImageDir, postBodyHtml } = await impo
 }
 
 // ---- 2. the build converts an old post with embedded photos, and a second build changes nothing ---------------------
+// The old post is written into the copy here, as the publisher wrote them, so the test does not depend on which
+// posts the live site has (deleting every post from the admin once broke it).
 {
   const work = fs.mkdtempSync(path.join(os.tmpdir(), "mal-postimg-"));
   try {
     for (const dir of ["site", "build", "shared", "site-data", "shop-data"]) fs.cpSync(path.join(ROOT, dir), path.join(work, dir), { recursive: true });
-    const index = fs.readFileSync(path.join(work, "site/stereo/index.html"), "utf8");
-    const listed = index.match(/<h2><a href="([a-z0-9-]+)\.html"/)[1];
+    const { articleHtml } = await import(ROOT_URL + "publisher/src/posts.js");
+    const content = JSON.parse(fs.readFileSync(path.join(work, "site-data/site-content.json"), "utf8"));
+    const listed = "embedded-photo-test";
     const file = path.join(work, "site/stereo", listed + ".html");
     const jpeg = Buffer.from([0xff, 0xd8, 0xff, 0xe0, 1, 2, 3, 4]).toString("base64");
-    const page = fs.readFileSync(file, "utf8");
-    const body = postBodyHtml(page);
-    fs.writeFileSync(file, page.replace(body, () => '<p>Old post</p><img src="data:image/jpeg;base64,' + jpeg + '" alt="bench">'));
+    fs.writeFileSync(file, articleHtml({ title: "Old post", summary: "An old post", date: "2026-10-09", category: "stereo" },
+      { folder: "stereo", name: "Stereo Repair" }, '<p>Old post</p><img src="data:image/jpeg;base64,' + jpeg + '" alt="bench">', content));
+    assert.ok(postBodyHtml(fs.readFileSync(file, "utf8")).includes("data:image/jpeg"), "the old post starts with its photo embedded");
 
     execFileSync(process.execPath, [path.join(work, "build/build-site.mjs")], { cwd: work });
     const built = fs.readFileSync(file, "utf8");
