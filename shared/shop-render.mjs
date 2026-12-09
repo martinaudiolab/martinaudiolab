@@ -2,7 +2,7 @@
 // publisher/worker.js (the shop builder). No file-system or runtime APIs here.
 
 import { footerHtml, requestCtaHtml } from "./site-footer.mjs";
-import { NAV_SCRIPT, navHtml } from "./site-nav.mjs";
+import { NAV_SCRIPT, applySkipLink, navHtml } from "./site-nav.mjs";
 import { normalizeContent } from "./site-content.mjs";
 import { heroHtml, heroPreloadHtml } from "./site-render.mjs";
 import { CSS_URL, FAVICON_LINKS, assetUrl, jsUrl } from "./site-urls.mjs";
@@ -63,7 +63,7 @@ const priceHtml = (it) => {
 const paras = (d) => (Array.isArray(d) ? d : d ? [d] : []).map((p) => "<p>" + esc(p).replace(/\n/g, "<br>") + "</p>").join("");
 
 const LIGHTBOX = '<script src="' + jsUrl("lightbox.js") + '" defer></script>';
-const page = (ctx, title, desc, inner, extra, o = {}) =>'<!DOCTYPE html>\n' + SHOP_MARK + '\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>' + esc(title) + '</title><meta name="description" content="' + esc(desc) + '"><link rel="stylesheet" href="' + CSS_URL + '">' + FAVICON_LINKS + (o.head || "") + '</head><body' + (o.bodyClass ? ' class="' + o.bodyClass + '"' : "") + '><header class="site"><a class="brand" href="/">' + esc(ctx.content.site_name) + '</a>' + navHtml(ctx.content.nav_items, "shop/index.html") + '</header>' + (o.beforeMain || "") + (inner ? '<main>' + inner + '</main>' : "") + (o.afterMain || "") + footerHtml(ctx.content) + (extra || "") + NAV_SCRIPT() + '</body></html>\n';
+const page = (ctx, title, desc, inner, extra, o = {}) => applySkipLink('<!DOCTYPE html>\n' + SHOP_MARK + '\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>' + esc(title) + '</title><meta name="description" content="' + esc(desc) + '"><link rel="stylesheet" href="' + CSS_URL + '">' + FAVICON_LINKS + (o.head || "") + '</head><body' + (o.bodyClass ? ' class="' + o.bodyClass + '"' : "") + '><header class="site"><a class="brand" href="/">' + esc(ctx.content.site_name) + '</a>' + navHtml(ctx.content.nav_items, "shop/index.html") + '</header>' + (o.beforeMain || "") + (inner ? '<main>' + inner + '</main>' : "") + (o.afterMain || "") + footerHtml(ctx.content) + (extra || "") + NAV_SCRIPT() + '</body></html>\n');
 
 /**
  * Renders the gallery and one page per item.
@@ -112,7 +112,9 @@ export function renderShop(data, options) {
       (it.category ? '<div class="meta">' + esc(it.category) + (STATUS[st] ? " &nbsp;|&nbsp; " + STATUS[st] : "") + "</div>" : "") +
       '<div class="shop-price big">' + priceHtml(it) + "</div>" +
       (it.sample ? '<p class="shop-note">Sample listing. Replace or remove it before the shop goes live.</p>' : "") +
-      '<div class="body">' + paras(it.description) + "</div>" + specs + action + "</div></article>" +
+      // the action sits right under the price, so on a phone it is on the first screen, not after the description
+      action +
+      '<div class="body">' + paras(it.description) + "</div>" + specs + "</div></article>" +
       requestCtaHtml("Have a unit of your own that needs work?");
   };
 

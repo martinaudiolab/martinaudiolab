@@ -32,3 +32,24 @@ export function navHtml(items, active, prefix) {
 }
 
 export const NAV_SCRIPT = () => '<script src="' + jsUrl("nav.js") + '" defer></script>';
+
+const SKIP_LINK = '<a class="skip-link" href="#content">Skip to content</a>';
+const SKIP_TARGET = '<div id="content" class="skip-target" tabindex="-1"></div>';
+const SKIP_LINK_RE = /<a class="skip-link"[^>]*>[^<]*<\/a>/g;
+const SKIP_TARGET_RE = /<div id="content" class="skip-target"[^>]*><\/div>/g;
+
+/**
+ * "Skip to content": the first thing a keyboard or screen-reader visitor reaches, jumping past the site header to
+ * whatever follows it (the banner with the page title, or the page itself). The target is an empty marker right after
+ * the header, so <main> keeps its plain tag (other code looks for "<main>"). A page with a <base> element (the 404
+ * page) gets none: there "#content" would point at the homepage. Safe to run repeatedly.
+ */
+export function applySkipLink(html) {
+  const out = String(html).replace(SKIP_LINK_RE, "").replace(SKIP_TARGET_RE, "");
+  const header = out.indexOf('<header class="site"');
+  const headerEnd = header < 0 ? -1 : out.indexOf("</header>", header);
+  if (headerEnd < 0 || /<base\b/i.test(out)) return out;
+  const at = headerEnd + "</header>".length;
+  const withTarget = out.slice(0, at) + SKIP_TARGET + out.slice(at);
+  return withTarget.replace(/<body\b[^>]*>/, (body) => body + SKIP_LINK);
+}

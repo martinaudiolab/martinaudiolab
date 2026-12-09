@@ -311,6 +311,13 @@
       say("This post is about " + (data.content.length / 1000000).toFixed(1) + " MB, over the 5 MB limit. Remove or shrink some photos.");
       return;
     }
+    var undescribed = photosWithoutAlt(data.content);
+    if (undescribed && !window.confirm(undescribed + (undescribed === 1 ? " photo has" : " photos have") +
+        " no Alt text, so screen readers and search engines cannot tell what " + (undescribed === 1 ? "it shows" : "they show") +
+        ". Publish anyway?\n\nTo add it, choose Cancel, select each photo and fill in Alt text.")) {
+      say("Not published. Select each photo and fill in Alt text, then publish again.");
+      return;
+    }
 
     var button = $("pb-publish");
     button.disabled = true;
@@ -529,7 +536,8 @@
     var reader = new FileReader();
     reader.onload = function () {
       leaveGallery();
-      runCommand("insertHTML", '<img src="' + reader.result + '" alt="" data-w="100" data-a="c">');
+      runCommand("insertHTML", '<img src="' + reader.result + '" alt="" data-w="100" data-a="c" data-new="1">');
+      describeNewPhoto();
     };
     reader.onerror = function () { say("That image could not be read."); };
     reader.readAsDataURL(file);
@@ -591,9 +599,34 @@
     say(note);
     if (!sources.length) return;
     var layout = GALLERY_LAYOUTS.includes($("gallery-layout").value) ? $("gallery-layout").value : "2";
-    var html = '<figure data-gallery="' + layout + '">' + sources.map(function (src) { return '<img src="' + src + '" alt="">'; }).join("") + "</figure><p><br></p>";
+    var html = '<figure data-gallery="' + layout + '">' + sources.map(function (src) { return '<img src="' + src + '" alt="" data-new="1">'; }).join("") + "</figure><p><br></p>";
     leaveGallery();
     runCommand("insertHTML", html);
+    describeNewPhoto(note);
+  }
+
+  /**
+   * Selects the photo just inserted (the first of a new gallery) and puts the cursor in its Alt text box, so it gets
+   * a description while it is in mind: alt text is what screen readers say for a photo, and what search engines read.
+   */
+  function describeNewPhoto(note) {
+    var editor = $("post-content");
+    var image = editor.querySelector("img[data-new]");
+    editor.querySelectorAll("img[data-new]").forEach(function (photo) { photo.removeAttribute("data-new"); });
+    if (!image) return;
+    selectImage(image);
+    $("image-alt").focus();
+    // a note from the insert itself (photos skipped, too many for a gallery) stays first
+    say((note ? note + " " : "") + "Describe the photo in Alt text, for example \"Power supply after recapping\". Select any photo to change it.");
+  }
+
+  /** How many photos in some post HTML have no alt text. */
+  function photosWithoutAlt(html) {
+    var template = document.createElement("template");
+    template.innerHTML = html;
+    return Array.from(template.content.querySelectorAll("img")).filter(function (image) {
+      return !(image.getAttribute("alt") || "").trim();
+    }).length;
   }
 
   function deselectImage() {

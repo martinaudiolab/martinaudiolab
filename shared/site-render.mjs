@@ -3,17 +3,17 @@
 // hand-written or published pages. Pure string code: no file-system APIs.
 
 import { applyFooter, footerHtml, requestCtaHtml } from "./site-footer.mjs";
-import { NAV_SCRIPT, navHtml } from "./site-nav.mjs";
+import { NAV_SCRIPT, applySkipLink, navHtml } from "./site-nav.mjs";
 import { CSS_URL, FAVICON_LINKS, absolutizeAssets, assetUrl, jsUrl, pageUrl } from "./site-urls.mjs";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const external = (h) => /^(https?:|mailto:)/i.test(h);
 
 export function shell(content, o) {
-  return "<!DOCTYPE html>\n<html lang=\"en\">" + '<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>' +
+  return applySkipLink("<!DOCTYPE html>\n<html lang=\"en\">" + '<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>' +
     esc(o.title) + '</title><meta name="description" content="' + esc(o.description) + '"><link rel="stylesheet" href="' + CSS_URL + '">' + FAVICON_LINKS + (o.head || "") + '</head><body' + (o.bodyClass ? ' class="' + o.bodyClass + '"' : "") + ">" +
     '<header class="site"><a class="brand" href="/">' + esc(content.site_name) + "</a>" + navHtml(content.nav_items, o.active) + "</header>" +
-    (o.beforeMain || "") + (o.inner ? "<main>" + o.inner + "</main>" : "") + (o.afterMain || "") + footerHtml(content) + (o.scripts || "") + NAV_SCRIPT() + "</body></html>\n";
+    (o.beforeMain || "") + (o.inner ? "<main>" + o.inner + "</main>" : "") + (o.afterMain || "") + footerHtml(content) + (o.scripts || "") + NAV_SCRIPT() + "</body></html>\n");
 }
 
 /** Paragraphs separated by blank lines; single line breaks become <br>. */
@@ -37,9 +37,15 @@ const slideImages = (slides) => slides.map((slide, i) =>
   '<img class="hero-slide' + (i === 0 ? " active" : "") + '" ' + (i === 0 ? "src" : "data-src") + '="' + esc(assetUrl(slide.image)) + '" alt="' + esc(slide.alt) + '"' +
   ' fetchpriority="' + (i === 0 ? "high" : "low") + '" decoding="async"' + (i === 0 ? "" : ' aria-hidden="true"') + ">").join("");
 
+/** Buttons under the banner title: [{ label, href (site-relative), primary }]. The first is the main action. */
+const heroActions = (actions) => (actions && actions.length
+  ? '<div class="hero-actions">' + actions.map((a) =>
+    '<a class="hero-btn' + (a.primary ? " primary" : "") + '" href="' + esc(pageUrl(a.href)) + '">' + esc(a.label) + "</a>").join("") + "</div>"
+  : "");
+
 export function heroHtml(o) {
   const slides = slideImages(o.slides);
-  const text = o.bare ? "" : '<div class="hero-text"><h1>' + esc(o.title) + "</h1>" + (o.subtitle ? "<p>" + esc(o.subtitle) + "</p>" : "") + "</div>";
+  const text = o.bare ? "" : '<div class="hero-text"><h1>' + esc(o.title) + "</h1>" + (o.subtitle ? "<p>" + esc(o.subtitle) + "</p>" : "") + heroActions(o.actions) + "</div>";
   return '<section class="hero" id="hero" aria-label="' + esc(o.label) + '">' + slides +
     '<div class="hero-scrim"></div>' + text + "</section>";
 }
@@ -50,7 +56,7 @@ export function renderHome(content) {
     '<section class="cat-row' + (c.image ? "" : " no-image") + '" aria-label="' + esc(c.label) + '">' +
     (c.image ? '<div class="cat-media"><img src="' + esc(assetUrl(c.image)) + '" alt="" loading="lazy"></div>' : "") +
     '<div class="cat-text"><div class="cat-copy"><h2>' + esc(c.label) + "</h2>" +
-    (c.description ? "<p>" + esc(c.description) + "</p>" : "") +
+    paragraphs(c.description) +
     '<a class="cat-cta" href="' + esc(pageUrl(c.href)) + '">' + esc(c.cta_label) + "</a></div></div></section>").join("");
   const pc = h.product_carousel;
   const carousel = pc.enabled
@@ -58,7 +64,9 @@ export function renderHome(content) {
       '<div class="fs-grid" id="fs-grid"></div>' +
       '<p class="fs-more"><a class="fs-viewall" href="' + esc(pageUrl(pc.view_all_link.href)) + '">' + esc(pc.view_all_link.label) + "</a></p></section>"
     : "";
-  const hero = heroHtml({ slides: h.hero.slides, title: h.hero.title, subtitle: h.hero.subtitle, label: content.site_name });
+  // the banner leads to the two things a visitor comes for: a restoration, or something from the shop
+  const actions = [{ label: content.request.title, href: "request.html", primary: true }, { label: "Visit the Shop", href: "shop/index.html" }];
+  const hero = heroHtml({ slides: h.hero.slides, title: h.hero.title, subtitle: h.hero.subtitle, label: content.site_name, actions });
   // The homepage is full-bleed from the hero down: no centered container.
   return shell(content, {
     title: content.site_name + " - " + h.hero.title,
@@ -77,13 +85,21 @@ export function renderHome(content) {
 export function renderRequest(content) {
   const r = content.request;
   const field = (id, label, control) => '<div class="field"><label for="' + id + '">' + label + "</label>" + control + "</div>";
+  const choice = (id, name, options) => '<select id="' + id + '" name="' + name + '">' +
+    options.map((o, i) => "<option" + (i === 0 ? " selected" : "") + ">" + esc(o) + "</option>").join("") + "</select>";
+  const optional = ' <span class="field-note">(optional)</span>';
   const inner = '<div class="request-wrap"><h1>' + esc(r.title) + "</h1>" +
     // the intro's paragraphs; one that starts with "Note:" is shown as a small highlighted line
     (r.intro ? '<div class="intro">' + paragraphs(r.intro).replace(/<p>(Note:)/gi, '<p class="intro-note">$1') + "</div>" : "") +
     '<form class="request-form" id="request-form" action="' + esc(r.form_action) + '" method="POST" data-success="' + esc(r.success_message) + '">' +
     field("req-name", "Name", '<input type="text" id="req-name" name="name" required placeholder="Your name" autocomplete="name">') +
     field("req-email", "Email", '<input type="email" id="req-email" name="email" required placeholder="you@example.com" autocomplete="email">') +
+    field("req-phone", "Phone" + optional, '<input type="tel" id="req-phone" name="phone" placeholder="For a quick call about the unit" autocomplete="tel">') +
+    // where the customer is decides shipping or drop-off, and what it costs
+    field("req-location", "Location", '<input type="text" id="req-location" name="location" required placeholder="City, state or country" autocomplete="address-level2">') +
     field("req-model", "Unit Model Number", '<input type="text" id="req-model" name="unit_model" required placeholder="e.g. Zenith 6D221, Sansui AU-9000, Marantz 2230S">') +
+    field("req-service", "What are you looking for?", choice("req-service", "service", ["Not sure yet", "Full restoration", "A specific repair"])) +
+    field("req-delivery", "How will the unit reach me?", choice("req-delivery", "delivery", ["Not sure yet", "I'll ship it", "I'd like to drop it off"])) +
     field("req-description", "Description of unit", '<textarea id="req-description" name="description" rows="6" required placeholder="What is it doing, or not doing? Any prior work? Include as much detail as you can."></textarea>') +
     '<input type="hidden" name="_subject" value="' + esc(r.subject) + '">' +
     '<input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">' +
@@ -150,7 +166,7 @@ export function applyGlobals(html, content, rel) {
   let out = html.slice(0, navStart) + navHtml(content.nav_items, activeFor(rel)) + html.slice(navEnd + "</nav>".length);
   out = absolutizeAssets(out);
   // every public page ends with the site footer (the admin is a tool, not part of the site)
-  if (!rel.startsWith("admin/")) out = applyFooter(out, content);
+  if (!rel.startsWith("admin/")) out = applySkipLink(applyFooter(out, content));
   // pages written before the site icon existed get its links
   if (!/rel="icon"/.test(out)) out = out.replace("</head>", () => FAVICON_LINKS + "</head>");
 

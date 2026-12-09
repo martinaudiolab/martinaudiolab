@@ -26,7 +26,9 @@ const submit = (w, form) => form.dispatchEvent(new w.Event("submit", { cancelabl
 function fill(d) {
   d.getElementById("req-name").value = "Pat";
   d.getElementById("req-email").value = "pat@example.com";
+  d.getElementById("req-location").value = "Duluth, MN";
   d.getElementById("req-model").value = "Zenith 6D221";
+  d.getElementById("req-delivery").value = "I'll ship it";
   d.getElementById("req-description").value = "No sound on the left channel.";
 }
 
@@ -37,16 +39,21 @@ function fill(d) {
   assert.ok(d.querySelector(".intro").textContent.trim().length > 0, "intro text from the content file");
   assert.equal(form.getAttribute("method"), "POST");
   assert.equal(form.getAttribute("action"), "https://formspree.io/f/YOUR_FORM_ID");
-  const controls = Array.from(form.querySelectorAll("input:not([type=hidden]):not([name=_gotcha]), textarea"));
-  assert.deepEqual(controls.map((c) => c.name), ["name", "email", "unit_model", "description"], "field order");
-  assert.deepEqual(controls.map((c) => c.type), ["text", "email", "text", "textarea"]);
-  assert.ok(controls.every((c) => c.required));
+  const controls = Array.from(form.querySelectorAll("input:not([type=hidden]):not([name=_gotcha]), select, textarea"));
+  assert.deepEqual(controls.map((c) => c.name), ["name", "email", "phone", "location", "unit_model", "service", "delivery", "description"], "field order");
+  assert.deepEqual(controls.map((c) => c.type), ["text", "email", "tel", "text", "text", "select-one", "select-one", "textarea"]);
+  // phone is optional; the choices always have an answer ("Not sure yet")
+  assert.deepEqual(controls.filter((c) => c.required).map((c) => c.name), ["name", "email", "location", "unit_model", "description"]);
   controls.forEach((c) => {
     const label = form.querySelector('label[for="' + c.id + '"]');
     assert.ok(label, c.name + " has a label");
     assert.ok(label.compareDocumentPosition(c) & 4, "label precedes its input");
   });
-  assert.deepEqual(controls.map((c) => form.querySelector('label[for="' + c.id + '"]').textContent), ["Name", "Email", "Unit Model Number", "Description of unit"]);
+  assert.deepEqual(controls.map((c) => form.querySelector('label[for="' + c.id + '"]').textContent),
+    ["Name", "Email", "Phone (optional)", "Location", "Unit Model Number", "What are you looking for?", "How will the unit reach me?", "Description of unit"]);
+  assert.deepEqual(Array.from(form.querySelector("#req-service").options).map((o) => o.text), ["Not sure yet", "Full restoration", "A specific repair"]);
+  assert.deepEqual(Array.from(form.querySelector("#req-delivery").options).map((o) => o.text), ["Not sure yet", "I'll ship it", "I'd like to drop it off"]);
+  assert.equal(form.querySelector("#req-delivery").value, "Not sure yet", "first choice selected");
   assert.equal(form.querySelector("textarea").rows, 6);
   assert.equal(form.querySelector('input[name="_subject"]').value, "New Restoration Request \u2014 Martin Audio Labs");
   assert.equal(form.querySelector('input[name="_gotcha"]').style.display, "none");
@@ -65,8 +72,11 @@ function fill(d) {
   assert.equal(calls.length, 1);
   assert.equal(calls[0].url, "https://formspree.io/f/abc123");
   assert.equal(calls[0].method, "POST"); assert.equal(calls[0].accept, "application/json");
-  assert.deepEqual(Object.keys(calls[0].entries).sort(), ["_gotcha", "_subject", "description", "email", "name", "unit_model"]);
+  assert.deepEqual(Object.keys(calls[0].entries).sort(), ["_gotcha", "_subject", "delivery", "description", "email", "location", "name", "phone", "service", "unit_model"]);
   assert.equal(calls[0].entries.unit_model, "Zenith 6D221");
+  assert.equal(calls[0].entries.location, "Duluth, MN");
+  assert.equal(calls[0].entries.delivery, "I'll ship it");
+  assert.equal(calls[0].entries.service, "Not sure yet");
   assert.equal(result.textContent, "Thanks \u2014 I'll get back to you within 1-2 business days.");
   assert.ok(result.classList.contains("ok"));
   assert.equal(d.getElementById("req-name").value, "", "form reset");

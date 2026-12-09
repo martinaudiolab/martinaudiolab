@@ -26,17 +26,25 @@ Every post listed on a section page (Stereo Repair, Radio Repair, Test Equipment
 
 **Request page:** it has no banner. Its pictures (up to four, chosen under **Background images** on the **Request** tab) fill the window behind the page and crossfade like the banners, while the form sits on a translucent black panel. The navigation is the same floating bar as Home and Shop; it keeps its place at the top and turns solid once the page scrolls. With no image of its own the page shows the site banner.
 
+**Request form fields:** Name, Email, Phone (optional), Location (city, state or country: it decides shipping or drop-off), Unit Model Number, *What are you looking for?* (Not sure yet / Full restoration / A specific repair), *How will the unit reach me?* (Not sure yet / I'll ship it / I'd like to drop it off) and Description of unit. Formspree emails every field by its name (`name`, `email`, `phone`, `location`, `unit_model`, `service`, `delivery`, `description`). The fields are set in `renderRequest` in `shared/site-render.mjs`, not on the Request tab.
+
+**Homepage banner buttons:** under the banner title, **Request a Restoration** (the main action, in the accent colour, using the Request page title) and **Visit the Shop**. They are set in `renderHome`. A blank line in a homepage row's description starts a new paragraph, as on the About cards.
+
 **About page:** no banner. Each section on the **About** tab is a full-width card like the homepage rows (its picture beside the text, alternating sides, fading in as you scroll); a card without a picture shows its text centered. The first card's heading is the page heading. The navigation is the homepage's floating bar, kept at the top on a solid strip. (The old separate *Bio* field is gone: content that still has one shows it as the first card.)
 
 **Footer:** every public page ends with the same footer: the site name with the homepage subtitle under it, the menu (one column for the plain links and one per dropdown), the contact email and a Request a Restoration button. It is built from the **Global** and **Homepage** tabs, so renaming the site, changing the menu or the contact email updates it everywhere on the next build. The admin page has none.
 
-**Shop listings:** each listing page uses the same navigation bar as the blog posts, and shows one large photo with a row of thumbnails under it (selecting a thumbnail swaps the photo; selecting the photo enlarges it and steps through all of them). The name, price and Inquire button follow straight after, so on a phone they are on the first screen.
+**Shop listings:** each listing page uses the same navigation bar as the blog posts, and shows one large photo with a row of thumbnails under it (selecting a thumbnail swaps the photo; selecting the photo enlarges it and steps through all of them). The name, price and Inquire button follow straight after (the button is above the description), so on a phone they are on the first screen.
 
 **Phone menu:** below 700 px wide the navigation folds behind a menu button beside the site name; it opens as a full-width list with the blog sections under their heading. The button is added by `nav.js`, so without JavaScript the bar is simply shown as before.
 
 **Visitor statistics:** Cloudflare Web Analytics (free, no cookies, no personal data). In the Cloudflare dashboard open **Web Analytics**, choose **Add a site**, enter the site's hostname (the address visitors use, without `https://`), then open **Manage site** and copy the snippet. Paste the token, or the whole snippet, into **Visitor statistics token** on the **Global** tab and save. Every public page then loads Cloudflare's beacon after the footer, and visits appear on the Web Analytics page within a few minutes. The admin is never counted. Leaving the field empty removes the script from every page on the next build. If the site moves to a new domain, add the new hostname in Web Analytics as well.
 
 **Galleries:** in the Post Builder, the **Gallery** button places 2 to 4 photos side by side as a grid (choose *2 per row* or *4 in a row* first). A lone last photo in a 2-per-row grid spans the full width, and 4-in-a-row becomes 2 per row on phones. Visitors click any photo to enlarge it, then step through the set with the arrows or the left/right keys. Gallery photos are kept to about 1600 px so a post with several galleries stays under the 5 MB limit.
+
+**Alt text:** a photo just added to a post (or the first photo of a new gallery) is selected with the cursor in its **Alt text** box: a short description such as "Power supply after recapping", which screen readers say aloud and search engines read. Select any photo later to change it. **Publish post** asks first when any photo has none; Cancel goes back to add it.
+
+**Skip to content:** every public page starts with a "Skip to content" link, hidden until a keyboard user presses Tab, that jumps past the navigation. The build adds it (`applySkipLink` in `shared/site-nav.mjs`) with an empty marker right after the header as its target, so `<main>` keeps its plain tag. The 404 page has none: its `<base href="/">` would send the link to the homepage.
 
 Every image field in the admin accepts HEIC/HEIF photos (for example straight from an iPhone). They are converted to JPEG in the browser before upload, using the `heic2any` library from the jsDelivr CDN, which is downloaded only the first time a HEIC photo is chosen.
 
@@ -108,7 +116,7 @@ npx wrangler secret put GITHUB_CLIENT_SECRET
 npx wrangler deploy --config wrangler.toml
 ```
 
-Always pass `--config wrangler.toml`. Without it Wrangler can pick up the root `wrangler.jsonc` and redeploy the website Worker instead. Redeploy the publisher whenever `publisher/worker.js`, the shared `scripts/*.mjs` modules it imports, or `publisher/wrangler.toml` change.
+Always pass `--config wrangler.toml`. Without it Wrangler can pick up the root `wrangler.jsonc` and redeploy the website Worker instead. Redeploy the publisher whenever `publisher/worker.js`, the shared `shared/*.mjs` modules it imports, or `publisher/wrangler.toml` change.
 
 To check it, open `<publisher URL>/auth/start`. It should redirect to GitHub (HTTP 302). A 404 means it is not deployed at that address.
 
@@ -116,7 +124,7 @@ To check it, open `<publisher URL>/auth/start`. It should redirect to GitHub (HT
 `site/admin/index.html` has a `publisher-api-url` meta tag. It must be the publisher URL Wrangler printed, with no trailing slash. The same address is listed in the admin's `connect-src` in `site/_headers` (the admin's content security policy); if the publisher URL changes, change it there too, or the admin cannot reach it (a test checks they match).
 
 ### 6. Automatic site deploys
-The workflow `.github/workflows/deploy-site.yml` runs on pushes that touch `site/`, `site-data/`, `shop-data/`, `build/` or `shared/`. It runs `node scripts/build-site.mjs` and then deploys the website Worker. Add two repository secrets under **Settings > Secrets and variables > Actions**:
+The workflow `.github/workflows/deploy-site.yml` runs on pushes that touch `site/`, `site-data/`, `shop-data/`, `build/` or `shared/`. It runs `node build/build-site.mjs` and then deploys the website Worker. Add two repository secrets under **Settings > Secrets and variables > Actions**:
 
 - `CLOUDFLARE_API_TOKEN`: an account API token from the **Edit Cloudflare Workers** template. Leave **Client IP Address Filtering** empty; GitHub's runners use changing addresses and a filter causes Cloudflare error 9109.
 - `CLOUDFLARE_ACCOUNT_ID`: shown on the Cloudflare account overview page.
