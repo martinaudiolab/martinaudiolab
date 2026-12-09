@@ -27,9 +27,9 @@ social links, and a way to edit a post after publishing.
 | L2 | Publish real launch posts, at least 1 or 2 per section | With L1 done, all three sections and `/blog/` are empty ("No posts yet"). The homepage rows link to them as "See the work". | You | L |
 | L3 | Replace the homepage headline | "High end audio and radio restorations. FAT EDITION" is the banner heading, the browser tab title and the search-result title. **Homepage** tab. | You | S |
 | L4 | Write the Zenith 6D221 listing | Description is placeholder ("test Fully restored." x10), summary is "Fully restored.", no detail rows. Say what was done, condition, and how it ships (a $500 radio). | You | S |
-| L5 | Keep one live copy of the site | Two separate Workers are live. `martinaudiolab.thealexandersound.workers.dev` serves the repo files **without the build**: no `sitemap.xml`, `/blog/` has no analytics, and admin sign-in is refused there (the publisher answers 403 for that origin). `martinaudiolab-main.…` is the one the deploy workflow builds and the admin works on. Delete or redirect the stray Worker in the Cloudflare dashboard. | You | S |
-| L6 | Move to the real domain | `martinaudiolab.com` is registered (Porkbun nameservers): confirm it is yours. `martinaudiolabs.com` (with an s) looks unregistered; worth holding too. Then: add the domain to the `martinaudiolab-main` Worker as a Custom Domain; set `SITE_ORIGIN` in `publisher/wrangler.toml` and redeploy the publisher; set the `SITE_URL` repository variable; add the hostname in Web Analytics; check Formspree's allowed domains. | You + Code | M |
-| L7 | One canonical address | After L6, `www`, and both `workers.dev` hosts should 301 to the domain (or have `workers_dev` turned off), or search engines index duplicates. | You + Code | S |
+| L5 | Keep one live copy of the site | **Still open (yours):** delete the stray `martinaudiolab` Worker in the Cloudflare dashboard (**Workers & Pages > martinaudiolab > Settings > Delete**). It serves the repo files without the build at `martinaudiolab.thealexandersound.workers.dev`. `martinaudiolab-main`'s own workers.dev address is turned off as of 2026-12-09 (L7). | You | S |
+| L6 | Move to the real domain | ✅ 2026-12-09: `martinaudiolab.com` (Porkbun, Cloudflare DNS) is a custom domain on `martinaudiolab-main`; the publisher's `SITE_ORIGIN` and the sitemap use it, and the admin is at `martinaudiolab.com/admin/`. **Still open (yours):** add `martinaudiolab.com` in Web Analytics, and send a test request (L8) to confirm Formspree accepts the new address. | You + Code | M |
+| L7 | One canonical address | ✅ 2026-12-09: `www` 301s to the domain (Redirect Rule), http 301s to https (Always Use HTTPS), and `martinaudiolab-main`'s workers.dev and preview addresses are off (`wrangler.jsonc`). | You + Code | S |
 | L8 | Test the request form end to end | Send a real request from the live site; confirm it arrives and not in spam. Check your Formspree plan's monthly submission limit (the free tier is small). Optional: Formspree auto-reply to the customer. | You | S |
 | L9 | Fix contradicting copy | ✅ 2026-12-09: the Stereo description no longer lists tape decks. **Still open (yours, on the Request tab):** the Request intro says "I am fairly busy but I will respond when I can"; the success message promises "within 1-2 business days". | You | S |
 | L10 | Business email address | A personal Gmail address is in the footer of every page, the About page and every shop Inquire button, where scrapers collect it. Use an address on the domain (Cloudflare Email Routing forwards for free), set on **Global**, **About** and **Shop page text**. | You | S |
@@ -58,11 +58,11 @@ social links, and a way to edit a post after publishing.
 
 | ID | Task | Why / evidence | Who | Size |
 | --- | --- | --- | --- | --- |
-| S8 | Share previews (Open Graph + Twitter card) | No page has `og:` tags, so links posted on forums, Facebook or Discord show no picture or summary. For this audience that is likely the main traffic. Use the post hero, product photo or banner. | Code | M |
-| S9 | Canonical link on every page | None today; pairs with L7. | Code | S |
+| S8 | Share previews (Open Graph + Twitter card) | ✅ 2026-12-09: every public page has share tags; the picture is the page banner, else its first photo, else the homepage banner (`shared/site-head.mjs`). | Code | M |
+| S9 | Canonical link on every page | ✅ 2026-12-09: on every public page except the 404. | Code | S |
 | S10 | Structured data (JSON-LD) | None today. Product (price, availability) on listings, BlogPosting on posts, Organization or LocalBusiness on the homepage, BreadcrumbList where crumbs exist. Enables rich results. | Code | M |
 | S11 | Better meta descriptions | Homepage uses the subtitle; Request is "Request a restoration from Martin Audio Labs"; both MT200 adapters share "Quality output transistor adapter." | You | S |
-| S12 | Search Console and Bing Webmaster Tools | Verify the domain and submit the sitemap after L6. | You | S |
+| S12 | Search Console and Bing Webmaster Tools | Ready now: verify `martinaudiolab.com` (a DNS TXT record in Cloudflare) and submit `https://martinaudiolab.com/sitemap.xml`. | You | S |
 
 ### Accessibility and polish
 
@@ -117,7 +117,7 @@ social links, and a way to edit a post after publishing.
 
 ## Decisions needed from you
 
-1. **Domain:** which one, and is `martinaudiolab.com` yours? (L6)
+1. ~~**Domain:** which one, and is `martinaudiolab.com` yours? (L6)~~ Decided 2026-12-09: `martinaudiolab.com`.
 2. **Payments:** Stripe or PayPal links, an inquiry form, or keep email? (S5)
 3. **Pricing on the site:** published ranges, a bench/evaluation fee, or "estimate after inspection"? (S1)
 4. **Photos with requests:** paid Formspree with uploads, or "reply with photos"? (S2)
@@ -125,7 +125,7 @@ social links, and a way to edit a post after publishing.
 
 ## Suggested order
 
-1. **Address first** (L5, L6, L7): the share tags, canonical links, sitemap and analytics all depend on the final domain.
+1. **Address first** (L5, L6, L7): done 2026-12-09 apart from deleting the stray Worker (L5) and adding the domain in Web Analytics.
 2. **Admin cleanup, about 30 minutes** (L1, L3, L4, L9, L10): delete test posts, fix the headline and copy.
 3. **One code pass** for the small items. Done 2026-12-09: S2, S3, S7, S13, S14, S15. Left: S8, S9, S10 (need the domain), L11 pages, P13.
 4. **Writing:** launch posts (L2), How it works (S1), policies (L11), shop text (S6, S11).

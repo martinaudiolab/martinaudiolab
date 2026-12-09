@@ -9,7 +9,7 @@ GITHUB_OWNER = "martinaudiolab"
 GITHUB_REPOSITORY = "martinaudiolab"
 GITHUB_BRANCH = "main"
 ALLOW_NON_ADMIN_PUBLISHING = "false"
-SITE_ORIGIN = "https://martinaudiolab-main.thealexandersound.workers.dev"
+SITE_ORIGIN = "https://martinaudiolab.com"
 
 [[kv_namespaces]]
 binding = "PUBLISHER_SESSIONS"
@@ -25,7 +25,7 @@ GITHUB_OWNER = "martinaudiolab"
 GITHUB_REPOSITORY = "martinaudiolab"
 GITHUB_BRANCH = "post-builder-test"
 ALLOW_NON_ADMIN_PUBLISHING = "true"
-SITE_ORIGIN = "https://martinaudiolab-main.thealexandersound.workers.dev"
+SITE_ORIGIN = "https://martinaudiolab.com"
 
 [[env.testing.kv_namespaces]]
 binding = "PUBLISHER_SESSIONS"

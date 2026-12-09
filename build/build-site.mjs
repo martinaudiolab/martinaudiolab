@@ -14,6 +14,7 @@ import { renderAbout, renderHome, renderRequest, applyGlobals } from "../shared/
 import { isShopPage, renderShop, validateShop } from "../shared/shop-render.mjs";
 import { addPostHero, applyPostChrome, extractPostImages, lazyImages, listingsOf, normalizeCards, postBodyHtml, excerptOf, trimTrailingBlank } from "../shared/site-posts.mjs";
 import { BLOG_HUB, SECTIONS } from "../shared/sections.mjs";
+import { PUBLIC_SITE_URL } from "../shared/site-urls.mjs";
 import { applyBlogHero, applyPostBar, renderBlogHub } from "../shared/site-blog.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -158,8 +159,9 @@ for (const file of walk(SITE)) {
   }
 }
 
-// 5. robots.txt and sitemap.xml (the sitemap needs the public address: set SITE_URL, e.g. https://martinaudiolabs.com)
-const siteUrl = (process.env.SITE_URL || "").trim().replace(/\/+$/, "");
+// 5. robots.txt and sitemap.xml, for the public address in shared/site-urls.mjs. SITE_URL overrides it (the tests set
+// it to another address, or to "" for no sitemap at all).
+const siteUrl = (process.env.SITE_URL ?? PUBLIC_SITE_URL).trim().replace(/\/+$/, "");
 const sectionFolders = SECTIONS.map((s) => s.folder);
 const clean = [
   "/", "/shop/", "/blog/", "/about", "/request",
@@ -179,6 +181,8 @@ if (siteUrl) {
   const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     clean.map((u) => "  <url><loc>" + siteUrl + u + "</loc></url>").join("\n") + "\n</urlset>\n";
   writeIfChanged(path.join(SITE, "sitemap.xml"), xml);
+} else if (fs.existsSync(path.join(SITE, "sitemap.xml"))) {
+  fs.unlinkSync(path.join(SITE, "sitemap.xml"));
 }
 
 console.log("Site built from " + CONTENT_PATH + ": " + written + " generated page(s) updated, global fields applied to " + applied + " other page(s).");

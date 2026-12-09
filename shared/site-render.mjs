@@ -4,16 +4,18 @@
 
 import { applyFooter, footerHtml, requestCtaHtml } from "./site-footer.mjs";
 import { NAV_SCRIPT, applySkipLink, navHtml } from "./site-nav.mjs";
+import { applyHeadTags } from "./site-head.mjs";
 import { CSS_URL, FAVICON_LINKS, absolutizeAssets, assetUrl, jsUrl, pageUrl } from "./site-urls.mjs";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const external = (h) => /^(https?:|mailto:)/i.test(h);
 
+/** A whole page. o.active is the page's own path ("about.html"): it marks the menu and gives the canonical address. */
 export function shell(content, o) {
-  return applySkipLink("<!DOCTYPE html>\n<html lang=\"en\">" + '<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>' +
+  return applyHeadTags(applySkipLink("<!DOCTYPE html>\n<html lang=\"en\">" + '<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>' +
     esc(o.title) + '</title><meta name="description" content="' + esc(o.description) + '"><link rel="stylesheet" href="' + CSS_URL + '">' + FAVICON_LINKS + (o.head || "") + '</head><body' + (o.bodyClass ? ' class="' + o.bodyClass + '"' : "") + ">" +
     '<header class="site"><a class="brand" href="/">' + esc(content.site_name) + "</a>" + navHtml(content.nav_items, o.active) + "</header>" +
-    (o.beforeMain || "") + (o.inner ? "<main>" + o.inner + "</main>" : "") + (o.afterMain || "") + footerHtml(content) + (o.scripts || "") + NAV_SCRIPT() + "</body></html>\n");
+    (o.beforeMain || "") + (o.inner ? "<main>" + o.inner + "</main>" : "") + (o.afterMain || "") + footerHtml(content) + (o.scripts || "") + NAV_SCRIPT() + "</body></html>\n"), o.active, content);
 }
 
 /** Paragraphs separated by blank lines; single line breaks become <br>. */
@@ -186,5 +188,6 @@ export function applyGlobals(html, content, rel) {
   const found = out.match(navScript) || [];
   if (found.length === 0) out = out.replace("</body>", () => NAV_SCRIPT() + "</body>");
   else if (found.length > 1) { let seen = false; out = out.replace(navScript, (tag) => (seen ? "" : ((seen = true), tag))); }
-  return out;
+  // last, so the share tags use the final title: canonical link and share tags (none on the admin or the 404 page)
+  return applyHeadTags(out, rel, content);
 }

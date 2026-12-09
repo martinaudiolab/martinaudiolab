@@ -6,6 +6,13 @@
 //
 // Pure string code shared by the build scripts and publisher/worker.js.
 
+/**
+ * The site's public address: the one address search engines index and shared links use. It feeds the canonical
+ * link and share tags on every page (site-head.mjs) and the sitemap. The domain itself is attached in Cloudflare
+ * (a custom domain on the martinaudiolab-main Worker; www redirects here with a Redirect Rule).
+ */
+export const PUBLIC_SITE_URL = "https://martinaudiolab.com";
+
 export const CSS_URL = "/assets/css/style.css";
 
 /** The site icon, in the <head> of every page (the files are written by build/make-icons.mjs). */

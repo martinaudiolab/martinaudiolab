@@ -44,6 +44,8 @@ Every post listed on a section page (Stereo Repair, Radio Repair, Test Equipment
 
 **Alt text:** a photo just added to a post (or the first photo of a new gallery) is selected with the cursor in its **Alt text** box: a short description such as "Power supply after recapping", which screen readers say aloud and search engines read. Select any photo later to change it. **Publish post** asks first when any photo has none; Cancel goes back to add it.
 
+**Share tags and canonical links:** every public page carries a canonical link to its address on `https://martinaudiolab.com` (so search engines index one copy) and share tags, so a link pasted into Facebook, a text message or Slack shows the page title, its description and a picture: the page's banner, else its first photo (a post's or a listing's), else the homepage banner. Posts are marked as articles. The build adds them between `<!--meta-->` markers and refreshes them every run; the admin and 404 pages get none. Give each post a summary: it becomes the description under the shared link.
+
 **Skip to content:** every public page starts with a "Skip to content" link, hidden until a keyboard user presses Tab, that jumps past the navigation. The build adds it (`applySkipLink` in `shared/site-nav.mjs`) with an empty marker right after the header as its target, so `<main>` keeps its plain tag. The 404 page has none: its `<base href="/">` would send the link to the homepage.
 
 Every image field in the admin accepts HEIC/HEIF photos (for example straight from an iPhone). They are converted to JPEG in the browser before upload, using the `heic2any` library from the jsDelivr CDN, which is downloaded only the first time a HEIC photo is chosen.
@@ -87,13 +89,18 @@ npx wrangler deploy --config wrangler.toml
 One-time setup that connects the admin panel to GitHub. Most of it is already done for this site; keep it here for rebuilding or moving the site.
 
 ### How the pieces fit
-- **Website Worker** (`martinaudiolab-main`, root `wrangler.jsonc`): serves everything in `site/`. GitHub Actions deploys it on every push.
+- **Website Worker** (`martinaudiolab-main`, root `wrangler.jsonc`): serves everything in `site/` at **https://martinaudiolab.com**. GitHub Actions deploys it on every push. Its workers.dev and preview addresses are turned off in `wrangler.jsonc`, so the domain is the only copy; the admin is at `https://martinaudiolab.com/admin/`.
 - **Publisher Worker** (`martin-audio-labs-publisher`, `publisher/wrangler.toml`): the API behind `/admin`. It signs you in through a GitHub App and commits changes to `main`. It is deployed by hand and is **not** part of the Actions workflow.
 - **KV namespace `PUBLISHER_SESSIONS`**: short-lived sign-in sessions. No entries need to be added by hand.
 - **GitHub App**: lets the publisher sign administrators in and write to the repository.
 
 ### 1. Website address
-`SITE_ORIGIN` in `publisher/wrangler.toml` (both the default block and `[env.testing]`) must be the exact address the site is served from: an origin only, with no path and no trailing slash, for example `https://example.com`. The Worker rejects admin requests from any other origin. If the site moves to a new domain, change this value and redeploy the publisher.
+The domain `martinaudiolab.com` is registered at Porkbun with Cloudflare's nameservers, so Cloudflare runs its DNS. In Cloudflare:
+- **Workers & Pages > martinaudiolab-main > Domains:** `martinaudiolab.com` is a custom domain (Cloudflare made its DNS record and certificate). It is added in the dashboard, not in `wrangler.jsonc`; deploys leave it alone.
+- **martinaudiolab.com > Rules > Redirect Rules:** *WWW to root* sends `www.martinaudiolab.com` (hostname equals) to `concat("https://martinaudiolab.com", http.request.uri.path)` with a 301, keeping the query string. `www` has a proxied placeholder A record (`192.0.2.1`) only so the rule sees its traffic; do not add `www` as a custom domain.
+- **martinaudiolab.com > SSL/TLS > Edge Certificates:** *Always Use HTTPS* is on.
+
+The address also lives in two files. `PUBLIC_SITE_URL` in `shared/site-urls.mjs` gives every page its canonical link and share tags (`shared/site-head.mjs`) and the sitemap its addresses. `SITE_ORIGIN` in `publisher/wrangler.toml` (both the default block and `[env.testing]`) must be the exact address the site is served from: an origin only, with no path and no trailing slash, for example `https://example.com`. The Worker rejects admin requests from any other origin. If the site moves to a new domain, change both, push, and redeploy the publisher.
 
 ### 2. KV namespace
 1. In the Cloudflare dashboard open **Workers & Pages > Workers KV** and look for `PUBLISHER_SESSIONS`.
@@ -143,8 +150,8 @@ Never point the test Worker at `main`, and keep `ALLOW_NON_ADMIN_PUBLISHING = "f
 
 ## Development notes
 
-- **Build:** `node build/build-site.mjs` regenerates the pages from `site-data/` and `shop-data/`, applies the site name and navigation to every page, and writes `site/robots.txt`. Set the `SITE_URL` environment variable (for example `https://martinaudiolabs.com`) to also write `site/sitemap.xml`. In GitHub Actions, add a repository variable called `SITE_URL`; the deploy workflow passes it to the build.
-- **Tests:** `cd tests && npm install && npm test` runs the browser-side and Worker test suites (one file per area, `*.test.mjs`; pinned data in `tests/fixtures`). The *Tests* workflow runs them on every push and pull request, separately from the deploy so that saving content in `/admin` is never blocked.
+- **Build:** `node build/build-site.mjs` regenerates the pages from `site-data/` and `shop-data/`, applies the site name and navigation to every page, adds each page's canonical link and share tags, and writes `site/robots.txt` and `site/sitemap.xml` for `PUBLIC_SITE_URL`. The `SITE_URL` environment variable overrides that address (the tests use it; an empty value means no sitemap). Nothing needs setting in GitHub.
+- **Tests:** `cd tests && npm install && npm test` runs the browser-side and Worker test suites (one file per area, `*.test.mjs`; pinned data in `tests/fixtures`). The *Tests* workflow runs them on pull requests and on pushes that change code (`site/assets`, `site/admin`, `_headers`, `_redirects`, `build`, `shared`, `publisher`, `tests`), separately from the deploy. Admin publishes never touch those paths, so saving content in `/admin` neither waits on the tests nor sets them off.
 - **Caching:** `site/_headers` keeps caching deliberately light. Pictures, pages, data, the stylesheet and the scripts are all re-checked with the server every time (the browser keeps a copy and the server just answers "unchanged"), so nothing can be stuck in a visitor's cache. The stylesheet and scripts used to be cached for ten minutes; after an update that served new pages with the previous stylesheet, so new parts of a page showed unstyled until the copy expired. Long-lived "immutable" picture caching was removed after banner pictures occasionally failed to appear. A test guards that nothing is made immutable or long-lived.
 - **Security headers:** `site/_headers` gives every response `nosniff`, no framing by other sites (`X-Frame-Options: DENY` and `frame-ancestors 'none'`), a referrer limited to the site's address, and a content security policy: scripts only from the site itself (there are no inline scripts, and none should be added), pictures from the site or any https address, and the request form may only send to Formspree. `/admin/*` drops that policy (`! Content-Security-Policy`) and sets its own, which also allows the publisher Worker and jsDelivr, plus `'unsafe-eval'` and blob workers that the HEIC decoder needs. A new outside service (a font, an analytics script, a form provider) must be added to the policy or the browser blocks it.
 - **HEIC converter:** `site/admin/heic.js` loads `heic-to` from jsDelivr at an exact version with an integrity hash (checked against the npm package), so the browser refuses any changed copy. To change the version, update the address and recompute the hash: `openssl dgst -sha384 -binary heic-to.js | openssl base64 -A`.

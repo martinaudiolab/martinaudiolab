@@ -3,6 +3,7 @@
 
 import { footerHtml, requestCtaHtml } from "./site-footer.mjs";
 import { NAV_SCRIPT, applySkipLink, navHtml } from "./site-nav.mjs";
+import { applyHeadTags } from "./site-head.mjs";
 import { normalizeContent } from "./site-content.mjs";
 import { heroHtml, heroPreloadHtml } from "./site-render.mjs";
 import { CSS_URL, FAVICON_LINKS, assetUrl, jsUrl } from "./site-urls.mjs";
@@ -63,7 +64,8 @@ const priceHtml = (it) => {
 const paras = (d) => (Array.isArray(d) ? d : d ? [d] : []).map((p) => "<p>" + esc(p).replace(/\n/g, "<br>") + "</p>").join("");
 
 const LIGHTBOX = '<script src="' + jsUrl("lightbox.js") + '" defer></script>';
-const page = (ctx, title, desc, inner, extra, o = {}) => applySkipLink('<!DOCTYPE html>\n' + SHOP_MARK + '\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>' + esc(title) + '</title><meta name="description" content="' + esc(desc) + '"><link rel="stylesheet" href="' + CSS_URL + '">' + FAVICON_LINKS + (o.head || "") + '</head><body' + (o.bodyClass ? ' class="' + o.bodyClass + '"' : "") + '><header class="site"><a class="brand" href="/">' + esc(ctx.content.site_name) + '</a>' + navHtml(ctx.content.nav_items, "shop/index.html") + '</header>' + (o.beforeMain || "") + (inner ? '<main>' + inner + '</main>' : "") + (o.afterMain || "") + footerHtml(ctx.content) + (extra || "") + NAV_SCRIPT() + '</body></html>\n');
+// o.rel is the page's path under site/ ("shop/index.html"), which gives its canonical address
+const page = (ctx, title, desc, inner, extra, o = {}) => applyHeadTags(applySkipLink('<!DOCTYPE html>\n' + SHOP_MARK + '\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>' + esc(title) + '</title><meta name="description" content="' + esc(desc) + '"><link rel="stylesheet" href="' + CSS_URL + '">' + FAVICON_LINKS + (o.head || "") + '</head><body' + (o.bodyClass ? ' class="' + o.bodyClass + '"' : "") + '><header class="site"><a class="brand" href="/">' + esc(ctx.content.site_name) + '</a>' + navHtml(ctx.content.nav_items, "shop/index.html") + '</header>' + (o.beforeMain || "") + (inner ? '<main>' + inner + '</main>' : "") + (o.afterMain || "") + footerHtml(ctx.content) + (extra || "") + NAV_SCRIPT() + '</body></html>\n'), o.rel, ctx.content);
 
 /**
  * Renders the gallery and one page per item.
@@ -124,9 +126,9 @@ export function renderShop(data, options) {
     slides: ctx.content.shop_hero.slides, title: shop.title || "Shop", subtitle: shop.intro || "", label: shop.title || "Shop"
   });
   files["index.html"] = page(ctx, (shop.title || "Shop") + " - " + ctx.content.site_name, shop.intro || "Shop", indexInner,
-    '<script src="' + jsUrl("hero.js") + '" defer></script>', { bodyClass: "home", beforeMain: hero, afterMain: gallery, head: heroPreloadHtml(ctx.content.shop_hero.slides) });
+    '<script src="' + jsUrl("hero.js") + '" defer></script>', { rel: "shop/index.html", bodyClass: "home", beforeMain: hero, afterMain: gallery, head: heroPreloadHtml(ctx.content.shop_hero.slides) });
   // item pages use the continuous navigation bar, like the blog posts
-  for (const it of items) files[it.slug + ".html"] = page(ctx, it.title + " - " + (shop.title || "Shop") + " - " + ctx.content.site_name, it.summary || it.title, detail(it), LIGHTBOX, { bodyClass: "navbar" });
+  for (const it of items) files[it.slug + ".html"] = page(ctx, it.title + " - " + (shop.title || "Shop") + " - " + ctx.content.site_name, it.summary || it.title, detail(it), LIGHTBOX, { rel: "shop/" + it.slug + ".html", bodyClass: "navbar" });
   // Small public feed used by the homepage "For Sale Now" carousel.
   const feed = ordered.filter((it) => status(it) !== "sold").map((it) => ({
     slug: it.slug,

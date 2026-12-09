@@ -25,11 +25,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      # The public address (sitemap, canonical and share tags) is PUBLIC_SITE_URL in shared/site-urls.mjs.
       - name: Build pages from site content
         run: node build/build-site.mjs
-        env:
-          # Repository variable (Settings > Secrets and variables > Actions > Variables), e.g. https://martinaudiolabs.com
-          SITE_URL: ${{ vars.SITE_URL }}
       - name: Verify Cloudflare credentials
         run: npx --yes wrangler@4.149.0 whoami
         env:

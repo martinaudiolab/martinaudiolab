@@ -2,3 +2,5 @@ User-agent: *
 Disallow: /admin/
 Disallow: /admin
 Disallow: /admin.html
+
+Sitemap: https://martinaudiolab.com/sitemap.xml

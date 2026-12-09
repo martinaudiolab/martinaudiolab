@@ -55,6 +55,14 @@ const content = normalizeContent({});
     r = run({ SITE_URL: "https://example.test/" });
     assert.equal(r.status, 0, r.stderr);
     assert.equal(snapshot(path.join(work, "site")), before, "second build is a no-op");
+
+    // with no SITE_URL at all (the deploy workflow sets none), the sitemap uses the public address
+    const env = { ...process.env };
+    delete env.SITE_URL;
+    r = spawnSync(process.execPath, [path.join(work, "build", "build-site.mjs")], { cwd: work, encoding: "utf8", env });
+    assert.equal(r.status, 0, r.stderr);
+    assert.ok(fs.readFileSync(path.join(work, "site", "robots.txt"), "utf8").includes("Sitemap: https://martinaudiolab.com/sitemap.xml"));
+    assert.ok(fs.readFileSync(path.join(work, "site", "sitemap.xml"), "utf8").includes("<loc>https://martinaudiolab.com/shop/</loc>"));
     console.log("ok 2: robots.txt and sitemap.xml, idempotent build");
   } finally {
     fs.rmSync(work, { recursive: true, force: true });
