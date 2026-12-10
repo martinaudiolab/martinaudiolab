@@ -432,12 +432,37 @@
 
   // ---- Load / save --------------------------------------------------------
 
+  // The Pages tab: each page's sections, a heading and text each (no pictures).
+  function renderPageSections() {
+    document.querySelectorAll("[data-page-sections]").forEach(function (holder) {
+      var page = content.pages[holder.getAttribute("data-page-sections")];
+      holder.replaceChildren();
+      page.sections.forEach(function (section, index) {
+        var name = section.heading || "section " + (index + 1);
+        var heading = textInput(section.heading, "Heading", "Heading of " + name, function (v) { section.heading = v; });
+        var body = el("textarea", { rows: "6", "aria-label": "Text of " + name, placeholder: "Text. Leave a blank line between paragraphs; start lines with \"- \" for a list." });
+        body.value = section.body || "";
+        body.addEventListener("input", function () { section.body = body.value; markDirty(); });
+        var actions = el("div", { class: "sb-actions" }, [
+          smallButton("Up", "Move " + name + " up", function () { if (move(page.sections, index, -1)) { markDirty(); renderPageSections(); } }, index === 0),
+          smallButton("Down", "Move " + name + " down", function () { if (move(page.sections, index, 1)) { markDirty(); renderPageSections(); } }, index === page.sections.length - 1),
+          smallButton("Remove", "Remove " + name, function () {
+            if (!window.confirm("Remove this section?")) return;
+            page.sections.splice(index, 1); markDirty(); renderPageSections();
+          })
+        ]);
+        holder.appendChild(el("div", { class: "ae-row ae-page" }, [el("div", { class: "ae-fields" }, [heading, body]), actions]));
+      });
+    });
+  }
+
   function render() {
     fillFields();
     renderHeroSlots();
     renderNav();
     renderCategories();
     renderSections();
+    renderPageSections();
   }
 
   async function load() {
@@ -455,6 +480,13 @@
     if (!content.shop_hero || !Array.isArray(content.shop_hero.slides) || !content.shop_hero.slides.length) content.shop_hero = { slides: [{ image: "images/banner.jpg", alt: "" }] };
     // ...nor the request page background
     if (!content.request_background || !Array.isArray(content.request_background.slides) || !content.request_background.slides.length) content.request_background = { slides: [{ image: "images/banner.jpg", alt: "" }] };
+    // ...nor the Pages tab: its pages start empty until the publisher is redeployed
+    content.pages = content.pages || {};
+    document.querySelectorAll("[data-page-sections]").forEach(function (holder) {
+      var key = holder.getAttribute("data-page-sections");
+      var page = content.pages[key] = content.pages[key] || { title: "", intro: "", sections: [] };
+      if (!Array.isArray(page.sections)) page.sections = [];
+    });
     shop = result.shop || { title: "", intro: "" };
     contentSha = result.contentSha || "";
     shopSha = result.shopSha;
@@ -555,6 +587,14 @@
   $("add-section").addEventListener("click", function () {
     content.about.sections.push({ heading: "", body: "", image: "" });
     markDirty(); renderSections();
+  });
+  document.querySelectorAll("[data-add-page-section]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var page = content.pages[button.getAttribute("data-add-page-section")];
+      if (page.sections.length >= 20) { say("A page can have up to 20 sections."); return; }
+      page.sections.push({ heading: "", body: "" });
+      markDirty(); renderPageSections();
+    });
   });
   $("save").addEventListener("click", save);
   $("discard").addEventListener("click", async function () {

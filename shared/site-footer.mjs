@@ -3,6 +3,7 @@
 // the admin's site name, menu and contact email. Pure string code: no file-system APIs.
 
 import { DEFAULT_NAV } from "./site-content.mjs";
+import { INFO_PAGES } from "./site-pages.mjs";
 import { pageUrl } from "./site-urls.mjs";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -35,7 +36,10 @@ export function footerHtml(content) {
     menus.map((menu) => column(menu.label, menu.children)).join("") +
     '<div class="foot-col foot-contact"><h2>Contact</h2>' + (email ? '<a href="mailto:' + esc(email) + '">' + esc(email) + "</a>" : "") +
     '<a class="foot-cta" href="' + pageUrl("request.html") + '">Request a Restoration</a></div>' +
-    '</div><p class="foot-copy">&copy; ' + new Date().getFullYear() + " " + esc(content.site_name) + "</p></footer>" + analyticsHtml(content);
+    '</div><p class="foot-copy"><span>&copy; ' + new Date().getFullYear() + " " + esc(content.site_name) + "</span>" +
+    // the Pages tab's pages (How it works, Privacy policy), on every page
+    '<span class="foot-links">' + INFO_PAGES.map((p) => '<a href="' + pageUrl(p.file) + '">' + esc(content.pages && content.pages[p.key] ? content.pages[p.key].title : p.label) + "</a>").join("") + "</span>" +
+    "</p></footer>" + analyticsHtml(content);
 }
 
 /**

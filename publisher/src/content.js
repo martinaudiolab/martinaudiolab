@@ -2,7 +2,8 @@
 
 import { contentImages, normalizeContent } from "../../shared/site-content.mjs";
 import { normalizeShop, renderShop } from "../../shared/shop-render.mjs";
-import { renderAbout, renderHome, renderRequest } from "../../shared/site-render.mjs";
+import { renderAbout, renderHome, renderInfoPage, renderRequest } from "../../shared/site-render.mjs";
+import { INFO_PAGES } from "../../shared/site-pages.mjs";
 import { HttpError } from "./errors.js";
 import {
   addBlobEntry, commitEntries, getBranchHead, getFile, listRepositoryPaths,
@@ -88,6 +89,7 @@ export async function publishContent(request, env, session, body) {
   await add("site/index.html", renderHome(content));
   await add("site/request.html", renderRequest(content));
   await add("site/about.html", renderAbout(content));
+  for (const p of INFO_PAGES) await add("site/" + p.file, renderInfoPage(content, p.key));
 
   // Remove site images that the previous content used and the new content does not.
   contentImages(currentSite.content).forEach(function (path) {

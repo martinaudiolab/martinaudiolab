@@ -5,6 +5,7 @@
 import { applyFooter, footerHtml, requestCtaHtml } from "./site-footer.mjs";
 import { NAV_SCRIPT, applySkipLink, navHtml } from "./site-nav.mjs";
 import { applyHeadTags } from "./site-head.mjs";
+import { INFO_PAGES } from "./site-pages.mjs";
 import { CSS_URL, FAVICON_LINKS, absolutizeAssets, assetUrl, jsUrl, pageUrl } from "./site-urls.mjs";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -21,6 +22,14 @@ export function shell(content, o) {
 /** Paragraphs separated by blank lines; single line breaks become <br>. */
 const paragraphs = (value) => String(value || "").split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean)
   .map((p) => "<p>" + esc(p).replace(/\n/g, "<br>") + "</p>").join("");
+
+/** Like paragraphs, and a block whose lines all start with "- " is a list (the Pages tab's text). */
+const richText = (value) => String(value || "").split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).map((p) => {
+  const lines = p.split("\n").map((l) => l.trim()).filter(Boolean);
+  return lines.every((l) => /^[-*]\s+/.test(l))
+    ? "<ul>" + lines.map((l) => "<li>" + esc(l.replace(/^[-*]\s+/, "")) + "</li>").join("") + "</ul>"
+    : "<p>" + esc(p).replace(/\n/g, "<br>") + "</p>";
+}).join("");
 
 const mailto = (email) => '<a href="mailto:' + esc(email) + '">' + esc(email) + "</a>";
 
@@ -93,6 +102,7 @@ export function renderRequest(content) {
   const inner = '<div class="request-wrap"><h1>' + esc(r.title) + "</h1>" +
     // the intro's paragraphs; one that starts with "Note:" is shown as a small highlighted line
     (r.intro ? '<div class="intro">' + paragraphs(r.intro).replace(/<p>(Note:)/gi, '<p class="intro-note">$1') + "</div>" : "") +
+    '<p class="request-how">New here? <a href="' + pageUrl("how-it-works.html") + '">' + esc(content.pages.how_it_works.title) + "</a>: the evaluation, shipping, and what happens next.</p>" +
     '<form class="request-form" id="request-form" action="' + esc(r.form_action) + '" method="POST" data-success="' + esc(r.success_message) + '">' +
     field("req-name", "Name", '<input type="text" id="req-name" name="name" required placeholder="Your name" autocomplete="name">') +
     field("req-email", "Email", '<input type="email" id="req-email" name="email" required placeholder="you@example.com" autocomplete="email">') +
@@ -102,11 +112,14 @@ export function renderRequest(content) {
     field("req-model", "Unit Model Number", '<input type="text" id="req-model" name="unit_model" required placeholder="e.g. Zenith 6D221, Sansui AU-9000, Marantz 2230S">') +
     field("req-service", "What are you looking for?", choice("req-service", "service", ["Not sure yet", "Full restoration", "A specific repair"])) +
     field("req-delivery", "How will the unit reach me?", choice("req-delivery", "delivery", ["Not sure yet", "I'll ship it", "I'd like to drop it off"])) +
-    field("req-description", "Description of unit", '<textarea id="req-description" name="description" rows="6" required placeholder="What is it doing, or not doing? Any prior work? Include as much detail as you can."></textarea>') +
+    field("req-description", "Description of unit", '<textarea id="req-description" name="description" rows="6" required placeholder="What is it doing, or not doing? Any prior work? Include as much detail as you can."></textarea>' +
+      // the free Formspree plan takes no files: photos come by email, in reply to the first answer
+      '<p class="field-hint">Photos help: once I reply, send a few pictures of the unit back by email.</p>') +
     '<input type="hidden" name="_subject" value="' + esc(r.subject) + '">' +
     '<input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">' +
     '<button class="btn request-submit" type="submit">Send Request</button>' +
     '<p class="request-result" id="request-result" role="status" aria-live="polite"></p>' +
+    '<p class="form-privacy">Your details are only used to reply about your request. <a href="' + pageUrl("privacy.html") + '">' + esc(content.pages.privacy.title) + "</a></p>" +
     "</form></div>";
   const slides = content.request_background.slides;
   // No banner: the pictures fill the window behind the form (fixed, crossfading like the banners) and the
@@ -148,6 +161,26 @@ export function renderAbout(content) {
     inner,
     active: "about.html",
     scripts: '<script src="' + jsUrl("reveal.js") + '" defer></script>'
+  });
+}
+
+/**
+ * A text page from the Pages tab (How it works, Privacy policy), by its key in INFO_PAGES: a readable column with
+ * the title, intro and sections, then the contact address. How it works also ends with the request button.
+ */
+export function renderInfoPage(content, key) {
+  const meta = INFO_PAGES.find((p) => p.key === key);
+  const page = content.pages[key];
+  const sections = page.sections.map((s) => "<section>" + (s.heading ? "<h2>" + esc(s.heading) + "</h2>" : "") + richText(s.body) + "</section>").join("");
+  const inner = '<article class="info-page"><h1>' + esc(page.title) + "</h1>" +
+    (page.intro ? '<div class="info-intro">' + paragraphs(page.intro) + "</div>" : "") + sections +
+    '<p class="info-contact">Questions? ' + mailto(content.contact_email) + "</p></article>" +
+    (key === "how_it_works" ? requestCtaHtml("Ready to send your unit's details?") : "");
+  return shell(content, { bodyClass: "navbar info",
+    title: page.title + " - " + content.site_name,
+    description: (page.intro || page.title).split("\n")[0].slice(0, 200),
+    inner,
+    active: meta.file
   });
 }
 

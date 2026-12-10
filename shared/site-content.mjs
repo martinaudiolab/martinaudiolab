@@ -3,6 +3,7 @@
 // Pure code, shared by the admin API (publisher/worker.js) and the build scripts.
 
 import { BLOG_HUB, SECTIONS } from "./sections.mjs";
+import { DEFAULT_PAGES, INFO_PAGES } from "./site-pages.mjs";
 
 export const CONTENT_PATH = "site-data/site-content.json";
 
@@ -49,7 +50,25 @@ const DEFAULT_CATEGORIES = SECTIONS.map((s) => ({
   label: s.name, description: s.description, cta_label: CTA_DEFAULT, href: s.folder + "/index.html", image: s.image
 }));
 
-export const MAX = { nav: 8, navChildren: 8, categories: 6, sections: 12, heroSlides: 4 };
+export const MAX = { nav: 8, navChildren: 8, categories: 6, sections: 12, heroSlides: 4, pageSections: 20 };
+
+/**
+ * A text page from the Pages tab: a title, an intro and sections of a heading and text. A page that was never saved
+ * gets its starting text from site-pages.mjs; once saved, an emptied intro or section list stays empty.
+ */
+function infoPage(input, fallback) {
+  const o = input && typeof input === "object" ? input : {};
+  const sections = Array.isArray(o.sections)
+    ? o.sections.slice(0, MAX.pageSections)
+      .map((s) => (s && typeof s === "object" ? { heading: str(s.heading, 120), body: text(s.body, 8000, "") } : null))
+      .filter((s) => s && (s.heading || s.body))
+    : fallback.sections.map((s) => ({ heading: s.heading, body: s.body }));
+  return {
+    title: str(o.title, 80, fallback.title),
+    intro: typeof o.intro === "string" ? text(o.intro, 600) : fallback.intro,
+    sections
+  };
+}
 
 function normalizeNav(input) {
   const list = Array.isArray(input) ? input : null;
@@ -107,6 +126,7 @@ export function normalizeContent(input) {
   const r = c.request && typeof c.request === "object" ? c.request : {};
   const a = c.about && typeof c.about === "object" ? c.about : {};
   const ac = a.contact && typeof a.contact === "object" ? a.contact : {};
+  const pg = c.pages && typeof c.pages === "object" ? c.pages : {};
 
   const contactEmail = /^[^\s@<>"']+@[^\s@<>"']+\.[^\s@<>"']+$/.test(String(c.contact_email || "").trim()) ? c.contact_email.trim().slice(0, 120) : "thealexandersound@gmail.com";
 
@@ -173,7 +193,8 @@ export function normalizeContent(input) {
       },
       location: text(a.location, 160, ""),
       response_time: text(a.response_time, 160, "")
-    }
+    },
+    pages: Object.fromEntries(INFO_PAGES.map((p) => [p.key, infoPage(pg[p.key], DEFAULT_PAGES[p.key])]))
   };
 }
 

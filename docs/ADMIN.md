@@ -1,16 +1,16 @@
 # Site Admin
 
-`/admin` is the one place to manage the site. It has nine tabs: **Global**, **Homepage**, **Request**, **About**, **Shop** and **Blog** edit the site content, and **Shop Builder**, **Post Builder** and **Manage Blog Posts** hold the shop listing manager, the blog post editor and the published-post manager. One GitHub sign-in covers all of them, through the publisher Worker.
+`/admin` is the one place to manage the site. It has ten tabs: **Global**, **Homepage**, **Request**, **About**, **Pages**, **Shop** and **Blog** edit the site content, and **Shop Builder**, **Post Builder** and **Manage Blog Posts** hold the shop listing manager, the blog post editor and the published-post manager. One GitHub sign-in covers all of them, through the publisher Worker.
 
 ## Using it
 1. Open `/admin`, select **Connect GitHub** and sign in with the administrator account.
-2. Edit fields on the **Global**, **Homepage**, **Request**, **About** and **Shop** tabs.
+2. Edit fields on the **Global**, **Homepage**, **Request**, **About**, **Pages**, **Shop** and **Blog** tabs.
 3. Select **Save changes**. The edit is committed to GitHub and the site workflow rebuilds and deploys it, usually in under two minutes.
 
 If the content changed somewhere else after you opened the page, saving is refused so nothing is overwritten. Reload and repeat the edit.
 
 ## Shop Builder and Post Builder tabs
-The shop listing manager and the blog post editor. Each has its own Publish button; the Save changes bar applies to the five content tabs only. See `SHOP.md` for how shop listings work.
+The shop listing manager and the blog post editor. Each has its own Publish button; the Save changes bar applies to the content tabs only. See `SHOP.md` for how shop listings work.
 
 Every post listed on a section page (Stereo Repair, Radio Repair, Test Equipment) has a thumbnail. In the Post Builder you can choose one; otherwise the first photo in the post is used, and a post with no photo shows the section picture. Thumbnails are small JPEGs stored in `site/images/posts/` and are removed when the post is deleted.
 
@@ -26,15 +26,17 @@ Every post listed on a section page (Stereo Repair, Radio Repair, Test Equipment
 
 **Request page:** it has no banner. Its pictures (up to four, chosen under **Background images** on the **Request** tab) fill the window behind the page and crossfade like the banners, while the form sits on a translucent black panel. The navigation is the same floating bar as Home and Shop; it keeps its place at the top and turns solid once the page scrolls. With no image of its own the page shows the site banner.
 
-**Request form fields:** Name, Email, Phone (optional), Location (city, state or country: it decides shipping or drop-off), Unit Model Number, *What are you looking for?* (Not sure yet / Full restoration / A specific repair), *How will the unit reach me?* (Not sure yet / I'll ship it / I'd like to drop it off) and Description of unit. Formspree emails every field by its name (`name`, `email`, `phone`, `location`, `unit_model`, `service`, `delivery`, `description`). The fields are set in `renderRequest` in `shared/site-render.mjs`, not on the Request tab.
+**Request form fields:** Name, Email, Phone (optional), Location (city, state or country: it decides shipping or drop-off), Unit Model Number, *What are you looking for?* (Not sure yet / Full restoration / A specific repair), *How will the unit reach me?* (Not sure yet / I'll ship it / I'd like to drop it off) and Description of unit. Formspree emails every field by its name (`name`, `email`, `phone`, `location`, `unit_model`, `service`, `delivery`, `description`). The fields are set in `renderRequest` in `shared/site-render.mjs`, not on the Request tab. Around them: a link to **How it works** under the intro, a note under the description that photos are welcome by email once you reply (the free Formspree plan takes no files), and a line under the button that the details are only used to reply, linking the **Privacy policy**.
 
 **Homepage banner buttons:** under the banner title, **Request a Restoration** (the main action, in the accent colour, using the Request page title) and **Visit the Shop**. They are set in `renderHome`. A blank line in a homepage row's description starts a new paragraph, as on the About cards.
 
 **About page:** no banner. Each section on the **About** tab is a full-width card like the homepage rows (its picture beside the text, alternating sides, fading in as you scroll); a card without a picture shows its text centered. The first card's heading is the page heading. The navigation is the homepage's floating bar, kept at the top on a solid strip. (The old separate *Bio* field is gone: content that still has one shows it as the first card.)
 
-**Footer:** every public page ends with the same footer: the site name with the homepage subtitle under it, the menu (one column for the plain links and one per dropdown), the contact email and a Request a Restoration button. It is built from the **Global** and **Homepage** tabs, so renaming the site, changing the menu or the contact email updates it everywhere on the next build. The admin page has none.
+**Pages tab:** two text pages, **How it works** (`/how-it-works`) and **Privacy policy** (`/privacy`), each a title, an intro and sections of a heading and text. In the text a blank line starts a new paragraph and lines that start with "- " make a list. Each page ends with the contact email; How it works also ends with the Request a Restoration block. They start with drafted text (in `shared/site-pages.mjs`) until first saved; after that the saved text is used, an emptied section list included. The privacy policy's intro carries a *Last updated* date: change it when you change the policy. To put either page in the menu as well, add it on the **Global** tab (`how-it-works.html` or `privacy.html`).
 
-**Shop listings:** each listing page uses the same navigation bar as the blog posts, and shows one large photo with a row of thumbnails under it (selecting a thumbnail swaps the photo; selecting the photo enlarges it and steps through all of them). The name, price and Inquire button follow straight after (the button is above the description), so on a phone they are on the first screen.
+**Footer:** every public page ends with the same footer: the site name with the homepage subtitle under it, the menu (one column for the plain links and one per dropdown), the contact email and a Request a Restoration button, and on the bottom line the copyright and links to the **Pages** tab's pages. It is built from the **Global** and **Homepage** tabs, so renaming the site, changing the menu or the contact email updates it everywhere on the next build. The admin page has none.
+
+**Shop listings:** each listing page uses the same navigation bar as the blog posts, and shows one large photo with a row of thumbnails under it (selecting a thumbnail swaps the photo; selecting the photo enlarges it and steps through all of them). The name, price and buttons follow straight after (above the description), so on a phone they are on the first screen. With a PayPal link (Shop Builder) and the item available, the buttons are **Buy with PayPal** and **Ask a question** (email); otherwise **Inquire about this item**. See `SHOP.md`.
 
 **Phone menu:** below 700 px wide the navigation folds behind a menu button beside the site name; it opens as a full-width list with the blog sections under their heading. The button is added by `nav.js`, so without JavaScript the bar is simply shown as before.
 
@@ -61,6 +63,7 @@ Every image field in the admin accepts HEIC/HEIF photos (for example straight fr
 | Shop page | `shop_hero.slides[]` (its own set of up to 4 slides, separate from the homepage), plus the shop title and intro from `shop-data/items.json` |
 | Request | `request_background.slides[]` (up to 4 slides, each `{image, alt}`), `request.{title,intro,form_action,subject,success_message}` |
 | About | `about.title`, `about.sections[]` (each card `{heading, body, image}`), `about.contact.{heading,email}`, `about.location`, `about.response_time` |
+| Pages | `pages.how_it_works` and `pages.privacy`, each `{title, intro, sections[]}` (each section `{heading, body}`, up to 20) |
 
 Notes:
 - `trust_line`, `location` and `response_time` are empty until you fill them in, and are hidden while empty.
@@ -70,12 +73,12 @@ Notes:
 ## How the site is rendered
 There is no server and no database. `node build/build-site.mjs` turns the JSON into pages:
 
-- generates `index.html`, `request.html`, `about.html` and everything under `shop/`;
+- generates `index.html`, `request.html`, `about.html`, `how-it-works.html`, `privacy.html` and everything under `shop/`;
 - applies the site name and navigation to every other page (posts, section indexes, 404, the builder pages).
 
 The deploy workflow runs that script before publishing, so the live site always matches the JSON. The admin also writes the pages it directly affects into the same commit. To preview locally, run the script from the repository root.
 
-Because those pages are generated, edit them through `/admin` (or the JSON), not by hand: a hand edit to `index.html`, `request.html` or `about.html` is replaced on the next build.
+Because those pages are generated, edit them through `/admin` (or the JSON), not by hand: a hand edit to `index.html`, `request.html`, `about.html`, `how-it-works.html` or `privacy.html` is replaced on the next build.
 
 ## After pulling this change
 Redeploy the publisher Worker from `publisher/` so it knows the new endpoints:

@@ -10,7 +10,10 @@
 #   or any https address (shop listings may use one), and the request form may only send to Formspree
 # - visitor statistics (Cloudflare Web Analytics, only when a token is set on the admin's Global tab): its beacon
 #   script from static.cloudflareinsights.com, reporting to cloudflareinsights.com
+# - HSTS: a browser that has visited once uses https for a year without trying http first (http and www already
+#   redirect to https://martinaudiolab.com in Cloudflare; this closes the gap before that redirect)
 /*
+  Strict-Transport-Security: max-age=31536000
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin

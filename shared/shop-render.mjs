@@ -17,6 +17,12 @@ const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const LOCAL_IMAGE = /^images\/[a-zA-Z0-9][a-zA-Z0-9._\/-]*\.(jpe?g|png|webp|gif)$/;
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+/**
+ * A listing's PayPal payment link: an https address on paypal.com (Pay Links & Buttons gives
+ * https://www.paypal.com/ncp/payment/...) or paypal.me. The Buy button is a plain link to it, so the site loads
+ * nothing from PayPal and the content security policy needs no change.
+ */
+export const isPaypalLink = (v) => typeof v === "string" && v.trim().length <= 300 && /^https:\/\/(www\.)?(paypal\.com|paypal\.me)\/[^\s"'<>]+$/i.test(v.trim());
 const money = (n) => "$" + n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
 /**
@@ -43,6 +49,7 @@ export function validateShop(data, imageExists) {
     if (it.price != null && typeof it.price !== "number" && typeof it.price !== "string") errors.push(where + ": price must be a number or text");
     if (typeof it.price === "number" && !(Number.isFinite(it.price) && it.price >= 0)) errors.push(where + ": price must be zero or more");
     if (it.was != null && !(typeof it.was === "number" && Number.isFinite(it.was) && it.was >= 0)) errors.push(where + ': "was" price must be a number');
+    if (it.buy_link != null && it.buy_link !== "" && !isPaypalLink(it.buy_link)) errors.push(where + ": buy_link must be an https address on paypal.com or paypal.me");
     it.images = Array.isArray(it.images) && it.images.length ? it.images : [placeholder];
     it.images.forEach((p) => {
       if (typeof p !== "string" || !(/^https?:\/\//.test(p) || LOCAL_IMAGE.test(p.replace(/^\//, "")))) errors.push(where + ": unsupported image path " + p);
@@ -105,7 +112,12 @@ export function renderShop(data, options) {
       '<a class="shop-thumb' + (n ? "" : " on") + '" href="' + esc(imgSrc(p)) + '"' + (n ? "" : ' aria-current="true"') + ' aria-label="Show photo ' + (n + 1) + " of " + it.images.length + '">' +
       '<img src="' + esc(imgSrc(p)) + '" alt="' + esc(label(n)) + '" loading="lazy"></a>').join("") + "</div>" : "";
     const photos = '<img class="shop-photo" src="' + esc(imgSrc(it.images[0])) + '" alt="' + esc(label(0)) + '">' + thumbs;
-    const action = st === "sold" ? '<p class="shop-note">This item has been sold.</p>' : email ? '<p><a class="btn" href="mailto:' + esc(email) + "?subject=" + subject + "&amp;body=" + body + '">Inquire about this item</a></p>' : "";
+    // While an item is available and has a PayPal link, Buy is the main button and the email link a second one.
+    // A pending sale keeps only the email link.
+    const buy = st === "available" && isPaypalLink(it.buy_link) ? it.buy_link.trim() : "";
+    const inquire = email ? '<a class="btn' + (buy ? " ghost" : "") + '" href="mailto:' + esc(email) + "?subject=" + subject + "&amp;body=" + body + '">' + (buy ? "Ask a question" : "Inquire about this item") + "</a>" : "";
+    const action = st === "sold" ? '<p class="shop-note">This item has been sold.</p>'
+      : buy || inquire ? '<p class="shop-actions">' + (buy ? '<a class="btn" href="' + esc(buy) + '" rel="noopener">Buy with PayPal</a>' : "") + inquire + "</p>" : "";
     // a breadcrumb like the blog posts': Home > Shop > this item
     const sep = '<span aria-hidden="true">&rsaquo;</span>';
     const crumbs = '<div class="crumbs shop-crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a>' + sep +
@@ -163,6 +175,7 @@ export function normalizeShop(input) {
     if (typeof it.price === "number") out.price = it.price;
     else if (typeof it.price === "string" && it.price.trim()) out.price = it.price.trim().slice(0, 60);
     if (typeof it.was === "number") out.was = it.was;
+    if (isPaypalLink(it.buy_link)) out.buy_link = it.buy_link.trim();
     out.status = text(it.status, 20) || "available";
     out.images = (Array.isArray(it.images) ? it.images : []).filter((p) => typeof p === "string").slice(0, 16).map((p) => p.trim().slice(0, 200));
     const details = (Array.isArray(it.details) ? it.details : [])

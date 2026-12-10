@@ -35,6 +35,7 @@
 <button class="tab" type="button" role="tab" aria-selected="false" data-tab="homepage">Homepage</button>
 <button class="tab" type="button" role="tab" aria-selected="false" data-tab="request">Request</button>
 <button class="tab" type="button" role="tab" aria-selected="false" data-tab="about">About</button>
+<button class="tab" type="button" role="tab" aria-selected="false" data-tab="pages">Pages</button>
 <button class="tab" type="button" role="tab" aria-selected="false" data-tab="shop">Shop</button>
 <button class="tab" type="button" role="tab" aria-selected="false" data-tab="blog">Blog</button>
 <button class="tab" type="button" role="tab" aria-selected="false" data-tab="shop-builder">Shop Builder</button>
@@ -137,6 +138,28 @@
 <input id="a-response" type="text" maxlength="160" data-path="about.response_time" placeholder="e.g. I reply within 1-2 business days">
 </section>
 
+<!-- Pages -->
+<section class="admin-panel" data-panel="pages" role="tabpanel" hidden>
+<h2>Pages</h2>
+<p class="hint">Text pages, linked at the bottom of every page and from the request form. Each section is a heading and its text: leave a blank line between paragraphs, and start lines with "- " to make a list. The contact email is added at the end of each page.</p>
+<h3>How it works</h3>
+<p class="hint">At <a href="/how-it-works" target="_blank" rel="noopener">/how-it-works</a>.</p>
+<label for="p-how_it_works-title">Title</label>
+<input id="p-how_it_works-title" type="text" maxlength="80" data-path="pages.how_it_works.title">
+<label for="p-how_it_works-intro">Intro</label>
+<textarea id="p-how_it_works-intro" rows="2" maxlength="600" data-path="pages.how_it_works.intro"></textarea>
+<div data-page-sections="how_it_works"></div>
+<div class="row"><button class="btn alt" type="button" data-add-page-section="how_it_works">Add section</button></div>
+<h3>Privacy policy</h3>
+<p class="hint">At <a href="/privacy" target="_blank" rel="noopener">/privacy</a>.</p>
+<label for="p-privacy-title">Title</label>
+<input id="p-privacy-title" type="text" maxlength="80" data-path="pages.privacy.title">
+<label for="p-privacy-intro">Intro</label>
+<textarea id="p-privacy-intro" rows="2" maxlength="600" data-path="pages.privacy.intro"></textarea>
+<div data-page-sections="privacy"></div>
+<div class="row"><button class="btn alt" type="button" data-add-page-section="privacy">Add section</button></div>
+</section>
+
 <!-- Shop -->
 <section class="admin-panel" data-panel="shop" role="tabpanel" hidden>
 <h2>Shop page</h2>
@@ -209,6 +232,9 @@
 <div><label for="f-price">Price</label><input id="f-price" type="text" maxlength="60" placeholder="650 (or text such as Inquire)"></div>
 <div><label for="f-was">Previous price (optional, shows a sale)</label><input id="f-was" type="text" inputmode="decimal" maxlength="12" placeholder="750"></div>
 </div>
+<label for="f-buy">PayPal payment link (optional)</label>
+<input id="f-buy" type="url" maxlength="300" placeholder="https://www.paypal.com/ncp/payment/...">
+<p class="hint">Adds a <strong>Buy with PayPal</strong> button while the item is available; the email link stays as "Ask a question". Make the link in PayPal under <strong>Pay Links &amp; Buttons</strong>, with this item's price and shipping set there. When the item sells, set it to Sold or remove the link, and deactivate the link in PayPal.</p>
 <label for="f-description">Description</label>
 <textarea id="f-description" rows="7" placeholder="What it is, what was restored, how it sounds, what is included. Leave a blank line between paragraphs."></textarea>
 
@@ -335,6 +361,7 @@
 </section>
 <datalist id="page-list">
 <option value="index.html"></option><option value="shop/index.html"></option><option value="request.html"></option><option value="about.html"></option>
+<option value="how-it-works.html"></option><option value="privacy.html"></option>
 <option value="stereo/index.html"></option><option value="radio/index.html"></option><option value="test-equipment/index.html"></option>
 </datalist>
 </main>

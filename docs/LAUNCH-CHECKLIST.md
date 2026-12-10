@@ -1,21 +1,31 @@
 # Pre-launch task sheet
 
 Audit of 2026-12-09: the docs (`ADMIN.md`, `SHOP.md`), all source code, the 24 test suites (all pass), and a crawl and
-visual pass of both live addresses at desktop and phone widths.
+visual pass of both live addresses at desktop and phone widths. **Updated 2026-12-09** after the move to
+`martinaudiolab.com`, and again after the Pages tab and PayPal links (27 test suites, all pass).
 
 **Done** items are marked ✅ with the date. **Who:** *You* = content, business decision or dashboard setting. *Code* = a change in this repository.
 **Size:** S = under an hour, M = half a day, L = a day or more.
 
-## Where things stand
+## Where things stand (2026-12-09)
 
-The plumbing is in good shape: the build and publish pipeline, the admin's GitHub sign-in (PKCE, origin check,
-server-side sanitising), the security headers, the phone menu, the 404 page, robots and sitemap on the main host, and
-cookie-free analytics all work. The tests pass.
+**Done:** the site is live at **https://martinaudiolab.com** and nowhere else (www and http redirect to it, the
+workers.dev copies answer 404). The admin works there, the request form delivers with its new fields, the test posts
+are gone, the headline is fixed, every page has canonical and share tags, the sitemap is in Google Search Console and
+Bing, and Web Analytics counts the domain. P0 items L1, L3, L5, L6, L7 and L8 are closed.
 
-What stops a launch is **content and setup, not code**: every blog post is test content, the homepage headline still
-says "FAT EDITION", there is no final domain, and two copies of the site are live. After that, the biggest gaps are
-the pages a service business needs (how it works, pricing guidance, shipping, policies), share previews for forum and
-social links, and a way to edit a post after publishing.
+**Built 2026-12-09, waiting for you to review the text:** a **How it works** page (S1) and a **Privacy policy**
+(L11), both on the admin's new **Pages** tab and linked from every page's footer and from the request form; a
+photo note and a privacy line on the request form (S2); a **Buy with PayPal** button for any listing given a
+PayPal link (S5).
+
+**What still stops a launch (all yours):**
+- Real posts (L2: the blog is empty right now).
+- Read and adjust the drafted How it works and Privacy text on the **Pages** tab (S1, L11).
+- The Zenith listing (L4), the Request page's reply-time wording (L9), a business email address (L10).
+
+After that: PayPal links for the listings (S5), shipping and returns wording (S6), and editing a post after
+publishing (S17).
 
 ---
 
@@ -23,17 +33,17 @@ social links, and a way to edit a post after publishing.
 
 | ID | Task | Why / evidence | Who | Size |
 | --- | --- | --- | --- | --- |
-| L1 | Delete all 10 test blog posts | Stereo: `213213213`, `888`, `hmmm-it-seems-you-are-a-gentleman`, `lets-try-this-again`. Radio: `543`. Test Equipment: `123`, `12345`, `555`, `987`, `xd`. They are live and in the sitemap; `/blog/` shows summaries like "among us" and "MEME MACHINE…" text. Use **Manage Blog Posts**. | You | S |
-| L2 | Publish real launch posts, at least 1 or 2 per section | With L1 done, all three sections and `/blog/` are empty ("No posts yet"). The homepage rows link to them as "See the work". | You | L |
-| L3 | Replace the homepage headline | "High end audio and radio restorations. FAT EDITION" is the banner heading, the browser tab title and the search-result title. **Homepage** tab. | You | S |
-| L4 | Write the Zenith 6D221 listing | Description is placeholder ("test Fully restored." x10), summary is "Fully restored.", no detail rows. Say what was done, condition, and how it ships (a $500 radio). | You | S |
-| L5 | Keep one live copy of the site | **Still open (yours):** delete the stray `martinaudiolab` Worker in the Cloudflare dashboard (**Workers & Pages > martinaudiolab > Settings > Delete**). It serves the repo files without the build at `martinaudiolab.thealexandersound.workers.dev`. `martinaudiolab-main`'s own workers.dev address is turned off as of 2026-12-09 (L7). | You | S |
-| L6 | Move to the real domain | ✅ 2026-12-09: `martinaudiolab.com` (Porkbun, Cloudflare DNS) is a custom domain on `martinaudiolab-main`; the publisher's `SITE_ORIGIN` and the sitemap use it, and the admin is at `martinaudiolab.com/admin/`. **Still open (yours):** add `martinaudiolab.com` in Web Analytics, and send a test request (L8) to confirm Formspree accepts the new address. | You + Code | M |
+| L1 | Delete all 10 test blog posts | ✅ 2026-12-09: all ten deleted with **Manage Blog Posts**; the three sections are empty. | You | S |
+| L2 | Publish real launch posts, at least 1 or 2 per section | **Next.** All three sections and `/blog/` are empty ("No posts yet"), and the homepage rows link to them as "See the work". Give each post a summary: it is the text under a shared link. | You | L |
+| L3 | Replace the homepage headline | ✅ 2026-12-09: now "High end audio and radio restorations." | You | S |
+| L4 | Write the Zenith 6D221 listing | Still placeholder on 2026-12-09: the description is "Fully restored. / test" repeated, the summary is "Fully restored.", no detail rows. Say what was done, condition, and how it ships (a $500 radio). **Shop Builder.** | You | S |
+| L5 | Keep one live copy of the site | ✅ 2026-12-09: `martinaudiolab.thealexandersound.workers.dev` (the stray `martinaudiolab` Worker) answers 404, and so does `martinaudiolab-main`'s own workers.dev address. If the stray Worker still shows under **Workers & Pages**, it can be deleted for tidiness. | You | S |
+| L6 | Move to the real domain | ✅ 2026-12-09: `martinaudiolab.com` (Porkbun, Cloudflare DNS) is a custom domain on `martinaudiolab-main`; the admin works at `martinaudiolab.com/admin/`; Formspree accepts requests from it; Web Analytics counts it (the Global tab's token is the martinaudiolab.com site's). | You + Code | M |
 | L7 | One canonical address | ✅ 2026-12-09: `www` 301s to the domain (Redirect Rule), http 301s to https (Always Use HTTPS), and `martinaudiolab-main`'s workers.dev and preview addresses are off (`wrangler.jsonc`). | You + Code | S |
-| L8 | Test the request form end to end | Send a real request from the live site; confirm it arrives and not in spam. Check your Formspree plan's monthly submission limit (the free tier is small). Optional: Formspree auto-reply to the customer. | You | S |
-| L9 | Fix contradicting copy | ✅ 2026-12-09: the Stereo description no longer lists tape decks. **Still open (yours, on the Request tab):** the Request intro says "I am fairly busy but I will respond when I can"; the success message promises "within 1-2 business days". | You | S |
-| L10 | Business email address | A personal Gmail address is in the footer of every page, the About page and every shop Inquire button, where scrapers collect it. Use an address on the domain (Cloudflare Email Routing forwards for free), set on **Global**, **About** and **Shop page text**. | You | S |
-| L11 | Privacy policy and sales terms | No page mentions privacy, shipping, returns or warranty. The form collects names and emails (processed by Formspree) and the shop sells goods. Minimum: privacy policy; shipping and returns for parts; warranty and service terms for restorations (estimates, deposits, liability while a unit is with you, abandoned units). Link them from the footer. | You (text) + Code (pages, footer) | M |
+| L8 | Test the request form end to end | ✅ 2026-12-09: a test request from `martinaudiolab.com` arrived with every field (phone, location, service, delivery). Still worth a look: your Formspree plan's monthly submission limit, and an optional auto-reply to the customer. | You | S |
+| L9 | Fix contradicting copy | ✅ 2026-12-09: the Stereo description no longer lists tape decks. **Still open (yours, on the Request tab):** the Request intro says "I am fairly busy but I will respond when I can"; the success message promises "within 1-2 business days". Make them agree. | You | S |
+| L10 | Business email address | Still the Gmail address on 2026-12-09, in the footer of every page, the About page and every shop Inquire button, where scrapers collect it. Set up **Cloudflare > martinaudiolab.com > Email > Email Routing** (free) to forward an address such as `contact@martinaudiolab.com` to your Gmail, then put it on **Global** and **Shop page text**. | You | S |
+| L11 | Privacy policy and sales terms | ✅ (draft) 2026-12-09: a **Privacy policy** at `/privacy`, edited on the admin's **Pages** tab and linked from every footer and the request form. It is drafted from what the site really does (Formspree, Cloudflare hosting, cookie-free Web Analytics, PayPal); **read it and adjust**. **Still open:** restoration terms (deposits, liability while a unit is with you, abandoned units, warranty) and shipping and returns for parts: decided for later, and a third page on the Pages tab is a small code change when you want one. | You (text) + Code | M |
 
 ## P1: Should be in place at launch
 
@@ -41,8 +51,8 @@ social links, and a way to edit a post after publishing.
 
 | ID | Task | Why / evidence | Who | Size |
 | --- | --- | --- | --- | --- |
-| S1 | "How it works" / Services page | Nothing tells a customer what happens after the form: estimate, how to ship or drop off, bench fee or price ranges, turnaround or backlog, warranty, how to pack vintage gear safely, service area. This is the biggest missing page. Can include an FAQ. | You (text) + Code | M |
-| S2 | Request form fields | ✅ 2026-12-09: added optional Phone, Location (required), *What are you looking for?* and *How will the unit reach me?* (each defaults to "Not sure yet"). Still open: the consent tick (needs L11's privacy page), and photos. Original note: add location (city/state/country: decides shipping vs drop-off), how the unit will reach you, repair vs full restoration, optional phone, consent tick linking the privacy policy. Photos: Formspree file uploads need a paid plan, so either upgrade or say "reply to my email with photos". | Code | S |
+| S1 | "How it works" / Services page | ✅ (draft) 2026-12-09: **How it works** at `/how-it-works` (**Pages** tab), linked from every footer and under the request form's intro: request, reply, shipping or drop-off, the evaluation fee credited toward the work, quote, restoration, return, and packing tips. **Read it and adjust**: it promises a quote before any work, a check-in before work the quote did not cover, and payment before return; it gives no fee amount, turnaround or warranty. Add it to the menu on **Global** if you want it there. | You (text) + Code | M |
+| S2 | Request form fields | ✅ 2026-12-09: added optional Phone, Location (required), *What are you looking for?* and *How will the unit reach me?* (each defaults to "Not sure yet"); a note under the description that photos are welcome by email once you reply (decided: reply with photos, free Formspree plan); a line under the button linking the privacy policy (a notice rather than a required tick). | Code | S |
 | S3 | Call to action in the homepage banner | ✅ 2026-12-09: **Request a Restoration** and **Visit the Shop** buttons. Originally: the banner has a heading and subtitle but no button. Add "Request a Restoration" (and "Shop"). | Code | S |
 | S4 | Stronger spam protection on the form | Only a honeypot field today. Turn on Formspree's spam filtering or captcha before the address is public (needs a CSP update if a captcha script is added). | You + Code | S |
 
@@ -50,7 +60,7 @@ social links, and a way to edit a post after publishing.
 
 | ID | Task | Why / evidence | Who | Size |
 | --- | --- | --- | --- | --- |
-| S5 | Decide how people pay | Every purchase is a `mailto:` link: it does nothing for visitors with no mail app set up, and is heavy friction for a $2 adapter. Options: a Stripe Payment Link or PayPal button per item (no server needed: a "Buy link" field in Shop Builder plus a CSP entry), or swap `mailto:` for a short inquiry form. | You (decide) + Code | M |
+| S5 | Decide how people pay | ✅ (code) 2026-12-09, decided: **PayPal payment links**. Shop Builder has a **PayPal payment link** field per item; an available item with one shows **Buy with PayPal** plus **Ask a question** (email). **Still open (yours):** create a link per item in PayPal (**Pay Links & Buttons**, price and shipping set there) and paste it in; deactivate it in PayPal when the item sells. Steps in `SHOP.md`. | You + Code | M |
 | S6 | Shipping and returns on every listing | No shipping cost, regions, handling time or returns. A short block from one shared setting is enough. | You + Code | S |
 | S7 | Inquire button on phones | ✅ 2026-12-09: the button now sits under the price, above the description. Originally: at 375 px wide, the BA312 page's button is about 2,500 px down (three screens), under the full description. `ADMIN.md` says it should be on the first screen. Move the action above the description, or use a sticky bar. | Code | S |
 
@@ -62,7 +72,7 @@ social links, and a way to edit a post after publishing.
 | S9 | Canonical link on every page | ✅ 2026-12-09: on every public page except the 404. | Code | S |
 | S10 | Structured data (JSON-LD) | None today. Product (price, availability) on listings, BlogPosting on posts, Organization or LocalBusiness on the homepage, BreadcrumbList where crumbs exist. Enables rich results. | Code | M |
 | S11 | Better meta descriptions | Homepage uses the subtitle; Request is "Request a restoration from Martin Audio Labs"; both MT200 adapters share "Quality output transistor adapter." | You | S |
-| S12 | Search Console and Bing Webmaster Tools | Ready now: verify `martinaudiolab.com` (a DNS TXT record in Cloudflare) and submit `https://martinaudiolab.com/sitemap.xml`. | You | S |
+| S12 | Search Console and Bing Webmaster Tools | ✅ 2026-12-09: domain verified in Search Console, sitemap read (13 pages), homepage indexing requested; Bing imported the site from Search Console. Google's first result showed the domain's history from before you owned it (a redirect to another site); the requested recrawl replaces it. Check **Pages** in Search Console in a week. | You | S |
 
 ### Accessibility and polish
 
@@ -95,9 +105,9 @@ social links, and a way to edit a post after publishing.
 | P8 | Testimonials | No reviews or customer quotes anywhere. A short section on the homepage or About, with permission. | You + Code | M |
 | P9 | Profile links in the footer | YouTube, Instagram, eBay feedback, forum username: none are linked. | You + Code | S |
 | P10 | Distinct default photos | `banner.jpg` and the three `category-*.jpg` fallbacks are the same file. It currently shows as the Shop banner, the first About card and a blog banner. | You | S |
-| P11 | Copy edits | "finnicky" → "finicky"; "This boards been gold plated" → "This board has been gold plated"; "draw attention to itself" → "themselves" (BA312); "Every single modern high end audio products embraces" → "Every modern high-end audio product embraces" (About). The BA312 copy names a competitor and claims lowest noise: a measurement plot would back that up. | You | S |
+| P11 | Copy edits | Still present on 2026-12-09. Shop: "finnicky" → "finicky"; "This boards been gold plated" → "This board has been gold plated"; "draw attention to itself" → "themselves" (BA312). About: "Every single modern high end audio products embraces" → "Every modern high-end audio product embraces". The BA312 copy names a competitor and claims lowest noise: a measurement plot would back that up. | You | S |
 | P12 | Parts stock | Parts sell in quantity but only have available / pending / sold. An optional "in stock" or "low stock" note. | Code | S |
-| P13 | HSTS header | Add `Strict-Transport-Security` in `site/_headers` once on the custom domain. | Code | S |
+| P13 | HSTS header | ✅ 2026-12-09: `Strict-Transport-Security: max-age=31536000` in `site/_headers`. | Code | S |
 | P14 | Uptime monitoring | Nothing watches the site or the publisher Worker. A free monitor on both. | You | S |
 | P15 | Trademark check | "Martin Audio" is an established loudspeaker brand. Worth a quick trademark search before investing in the domain and branding. | You | S |
 
@@ -118,16 +128,18 @@ social links, and a way to edit a post after publishing.
 ## Decisions needed from you
 
 1. ~~**Domain:** which one, and is `martinaudiolab.com` yours? (L6)~~ Decided 2026-12-09: `martinaudiolab.com`.
-2. **Payments:** Stripe or PayPal links, an inquiry form, or keep email? (S5)
-3. **Pricing on the site:** published ranges, a bench/evaluation fee, or "estimate after inspection"? (S1)
-4. **Photos with requests:** paid Formspree with uploads, or "reply with photos"? (S2)
-5. **Video:** allow YouTube embeds in posts? (P4)
+2. ~~**Payments**~~ Decided 2026-12-09: **PayPal buttons**, one PayPal payment link per listing (S5).
+3. ~~**Pricing on the site**~~ Decided 2026-12-09: a fixed **evaluation fee**, credited toward the repair if the customer goes ahead (S1).
+4. ~~**Photos with requests**~~ Decided 2026-12-09: **reply with photos** (free Formspree plan, S2).
+5. **Pages** decided 2026-12-09: **How it works** and **Privacy policy** first; restoration terms and shipping/returns later.
+6. **Video:** allow YouTube embeds in posts? (P4)
 
 ## Suggested order
 
-1. **Address first** (L5, L6, L7): done 2026-12-09 apart from deleting the stray Worker (L5) and adding the domain in Web Analytics.
-2. **Admin cleanup, about 30 minutes** (L1, L3, L4, L9, L10): delete test posts, fix the headline and copy.
-3. **One code pass** for the small items. Done 2026-12-09: S2, S3, S7, S13, S14, S15. Left: S8, S9, S10 (need the domain), L11 pages, P13.
-4. **Writing:** launch posts (L2), How it works (S1), policies (L11), shop text (S6, S11).
-5. **Payments** once decided (S5), then **Edit post** (S17).
-6. **Final check:** form test (L8), Search Console (S12), a pass on iPhone Safari and Android Chrome, view the source of every page type for leftover test text, run `npm test`.
+1. ~~**Address first** (L5, L6, L7)~~: done 2026-12-09.
+2. **Admin cleanup** (L4, L9, L10, P11): the Zenith text, the reply-time wording, the business email, the typos. L1 and L3 done.
+3. ~~**One code pass** for the small items~~: done 2026-12-09 and 2026-12-09 (S2, S3, S7, S8, S9, S13, S14, S15).
+4. **Policy and "How it works" pages** (L11, S1): built 2026-12-09; review the drafted text on the **Pages** tab.
+5. **Writing:** launch posts (L2), shop text (S6, S11).
+6. **PayPal links** for each listing (S5, code done), then **Edit post** (S17).
+7. **Final check:** a pass on iPhone Safari and Android Chrome, view the source of every page type for leftover test text, run `npm test`. (L8 form test and S12 Search Console done.)

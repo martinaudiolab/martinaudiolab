@@ -24,6 +24,7 @@ Everything below still works and produces identical pages. Both paths share `sha
    - `title`, `summary` (one line shown in the gallery), `category`
    - `price`: a number such as `650`. Add `"was": 750` to show a sale price. Use text such as `"Inquire"` instead of a number if you prefer.
    - `status`: `available`, `pending` or `sold`. Sold items move to the end and are greyed out.
+   - `buy_link`: optional PayPal payment link (an `https://` address on `paypal.com` or `paypal.me`) for the **Buy with PayPal** button. Anything else is refused.
    - `images`: a list; the first is the gallery photo. Example: `["images/shop/marantz-front.jpg", "images/shop/marantz-back.jpg"]`
    - `description`: a list of paragraphs. `details`: optional list of `["Label", "Value"]` pairs.
    - `sample`: delete this line (and the sample items) for real listings.
@@ -31,4 +32,9 @@ Everything below still works and produces identical pages. Both paths share `sha
 4. Commit and push. The existing deploy workflow publishes anything under `site/`.
 
 ## How buying works
-There is no cart or payment system. Each item page has an **Inquire** button that opens an email to the address in `shop.email`, with the item already named. Payment and shipping are arranged by email.
+There is no cart. Each listing can have a **PayPal payment link** (Shop Builder, or `buy_link` in the data):
+
+1. In PayPal (a business account), open **Pay Links & Buttons** and create a link for the item: its name, price, quantity, and shipping (a flat rate, or collect the address and charge shipping there). PayPal gives an address such as `https://www.paypal.com/ncp/payment/ABC123`.
+2. In **Shop Builder**, edit the item, paste it into **PayPal payment link**, **Save item**, then **Publish changes**.
+
+While the item is **available**, its page shows **Buy with PayPal** (a plain link to PayPal's checkout: the site loads nothing from PayPal) and, beside it, **Ask a question**, which opens an email to `shop.email` with the item named. When an item is **pending** or **sold** the Buy button disappears; also deactivate its link in PayPal so an old copy of the page cannot be used to pay for it twice. An item with no PayPal link keeps the single **Inquire about this item** email button, and payment and shipping are arranged by email.

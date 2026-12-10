@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Builds every page that depends on the editable site content.
 //   - site/index.html, site/request.html, site/about.html   (generated)
+//   - site/how-it-works.html, site/privacy.html              (generated: the admin's Pages tab)
 //   - site/shop/*.html                                       (generated from shop-data/items.json)
 //   - every other page under site/                           (site name and navigation applied)
 // Sources: site-data/site-content.json and shop-data/items.json.
@@ -10,7 +11,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { CONTENT_PATH, normalizeContent } from "../shared/site-content.mjs";
-import { renderAbout, renderHome, renderRequest, applyGlobals } from "../shared/site-render.mjs";
+import { renderAbout, renderHome, renderInfoPage, renderRequest, applyGlobals } from "../shared/site-render.mjs";
+import { INFO_PAGES } from "../shared/site-pages.mjs";
 import { isShopPage, renderShop, validateShop } from "../shared/shop-render.mjs";
 import { addPostHero, applyPostChrome, extractPostImages, lazyImages, listingsOf, normalizeCards, postBodyHtml, excerptOf, trimTrailingBlank } from "../shared/site-posts.mjs";
 import { BLOG_HUB, SECTIONS } from "../shared/sections.mjs";
@@ -19,7 +21,7 @@ import { applyBlogHero, applyPostBar, renderBlogHub } from "../shared/site-blog.
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = path.join(ROOT, "site");
-const GENERATED = new Set(["index.html", "request.html", "about.html", BLOG_HUB.href]);
+const GENERATED = new Set(["index.html", "request.html", "about.html", BLOG_HUB.href, ...INFO_PAGES.map((p) => p.file)]);
 
 function readJson(rel, fallback) {
   try { return JSON.parse(fs.readFileSync(path.join(ROOT, rel), "utf8")); }
@@ -66,6 +68,7 @@ for (const [name, html] of Object.entries(shopFiles)) if (writeIfChanged(path.jo
 
 // 2. Pages generated from the content file
 const generated = { "index.html": renderHome(content), "request.html": renderRequest(content), "about.html": renderAbout(content) };
+for (const p of INFO_PAGES) generated[p.file] = renderInfoPage(content, p.key);
 for (const [name, html] of Object.entries(generated)) if (writeIfChanged(path.join(SITE, name), html)) written++;
 
 // 3. Blog: section pages, post pages, the Restoration Blog landing page, and the admin's section dropdowns
@@ -164,7 +167,7 @@ for (const file of walk(SITE)) {
 const siteUrl = (process.env.SITE_URL ?? PUBLIC_SITE_URL).trim().replace(/\/+$/, "");
 const sectionFolders = SECTIONS.map((s) => s.folder);
 const clean = [
-  "/", "/shop/", "/blog/", "/about", "/request",
+  "/", "/shop/", "/blog/", "/about", "/request", ...INFO_PAGES.map((p) => "/" + p.file.replace(/\.html$/, "")),
   ...Object.keys(shopFiles).filter((n) => n.endsWith(".html") && n !== "index.html").map((n) => "/shop/" + n.replace(/\.html$/, ""))
 ];
 for (const folder of sectionFolders) {

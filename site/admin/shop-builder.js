@@ -103,7 +103,7 @@
     data.items.forEach(function (item, index) {
       var thumb = el("img", { class: "sb-thumb", alt: "", src: photoSrc((item.images && item.images[0]) || data.shop.placeholder || "images/banner.jpg") });
       var title = el("strong", { text: item.title || "(untitled)" });
-      var meta = el("span", { class: "sb-meta", text: [item.category, statusLabel(item), priceLabel(item)].filter(Boolean).join("  |  ") + (item.sample ? "  |  Sample" : "") });
+      var meta = el("span", { class: "sb-meta", text: [item.category, statusLabel(item), priceLabel(item), item.buy_link ? "PayPal" : ""].filter(Boolean).join("  |  ") + (item.sample ? "  |  Sample" : "") });
       var buttons = el("div", { class: "sb-actions" }, [
         action("Up", "Move up", function () { move(index, -1); }, index === 0),
         action("Down", "Move down", function () { move(index, 1); }, index === data.items.length - 1),
@@ -242,6 +242,7 @@
     $("f-status").value = source.status || "available";
     $("f-price").value = source.price == null ? "" : String(source.price);
     $("f-was").value = typeof source.was === "number" ? String(source.was) : "";
+    $("f-buy").value = source.buy_link || "";
     $("f-description").value = (source.description || []).join("\n\n");
     var details = $("f-details");
     details.replaceChildren();
@@ -295,6 +296,15 @@
       if (typeof was !== "number") { error.textContent = "The previous price must be a number."; return; }
       if (typeof price !== "number") { error.textContent = "A previous price needs a numeric price too."; return; }
       item.was = was;
+    }
+    // the same rule as isPaypalLink in shared/shop-render.mjs: the publisher drops any other address
+    var buy = $("f-buy").value.trim();
+    if (buy) {
+      if (buy.length > 300 || !/^https:\/\/(www\.)?(paypal\.com|paypal\.me)\/[^\s"'<>]+$/i.test(buy)) {
+        error.textContent = "The PayPal link must be a PayPal address, such as https://www.paypal.com/ncp/payment/...";
+        return;
+      }
+      item.buy_link = buy;
     }
     var details = Array.from($("f-details").children).map(function (row) {
       var inputs = row.querySelectorAll("input");
