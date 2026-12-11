@@ -729,4 +729,33 @@ figure.bz-photos > a{display:block;grid-column:auto}   /* each photo one cell (a
 .bz-version{margin:0 0 2.25rem;scroll-margin-top:1rem}
 .bz-version h3{margin:0 0 .6rem;font:600 1rem/1.3 var(--sans);letter-spacing:1.5px;text-transform:uppercase;color:var(--accent)}
 .bz-version .bz-docs{margin-top:1rem}   /* a crossover model's documents, above its photos */
+
+/* The Bozak archive's warm palette, to suit its old brochures and manuals: browns and cream with a burnt orange
+   accent instead of the site's blue-green. Every archive page has body.bozak; the rest of the site keeps its colours. */
+body.bozak{--bg:#1b140e;--panel:#2a1f15;--rule:#46352a;--ink:#f1e6d2;--muted:#c2ab8c;--accent:#e58c3a;background:var(--bg)}
+body.bozak header.site.solid{background:rgba(27,20,14,.95)}
+body.bozak nav{background:rgba(42,31,21,.92)}
+body.bozak nav > a.on,body.bozak .dd-toggle.on{box-shadow:inset 0 -2px 0 var(--accent)}
+body.bozak .dd-menu{background:rgba(27,20,14,.97);border-color:rgba(241,230,210,.14)}
+body.bozak .dd-menu a.on{box-shadow:inset 3px 0 0 var(--accent)}
+body.bozak .hero{background:#1b140e}
+body.bozak .blog-sections a.on,body.bozak .bz-chips button.on{background:rgba(229,140,58,.18);color:#fff}
+body.bozak .bz-shelf,body.bozak .bz-card,body.bozak .bz-pager a{background:#231a12;border-color:rgba(241,230,210,.09)}
+body.bozak .bz-shelf:hover,body.bozak .bz-shelf:focus-visible,body.bozak .bz-card:hover,body.bozak .bz-card:focus-visible,
+body.bozak .bz-pager a:hover,body.bozak .bz-pager a:focus-visible{border-color:rgba(229,140,58,.6)}
+body.bozak .bz-stack{background:radial-gradient(ellipse at center,#3b2b1d 0%,#150f0a 75%)}
+body.bozak .bz-cover{background:radial-gradient(ellipse at center,#33251a 0%,#140e09 80%)}
+body.bozak .bz-shelf-about{color:rgba(241,230,210,.75)}
+body.bozak .bz-card-topic{background:rgba(229,140,58,.12);color:rgba(241,230,210,.75)}
+body.bozak .bz-search input,body.bozak .bz-fallback,body.bozak .bz-photos img,
+body.bozak .bz-bar button,body.bozak .bz-bar .bz-save,body.bozak .bz-pageno input{background:#150f0a}
+body.bozak .bz-reader,body.bozak .bz-photos.bz-column,body.bozak .bz-viewer.bz-full{background:#120d08}
+body.bozak .bz-bar{background:#241a11}
+body.bozak .bz-page{background:#2a1f15}
+body.bozak .bz-page.drawn{background:#fff}
+body.bozak .btn.ghost:hover,body.bozak .btn.ghost:focus-visible{background:rgba(229,140,58,.12)}
+body.bozak .site-foot{background:#120d08;border-top-color:rgba(241,230,210,.09)}
+/* the banner's title and subtitle outlined, so they read over the brochure covers */
+body.bozak .hero-text h1{-webkit-text-stroke:4px #140c05;paint-order:stroke fill;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+body.bozak .hero-text p{-webkit-text-stroke:2.5px #140c05;paint-order:stroke fill;color:#fff}
 .admin-panel h4.bz-admin-family{margin:1.6rem 0 .2rem;font-family:var(--sans);font-size:.95rem;letter-spacing:1px;text-transform:uppercase;color:var(--accent)}

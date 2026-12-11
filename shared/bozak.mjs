@@ -197,8 +197,7 @@ export function renderBozakHome(content, catalog) {
   const items = catalog.items;
   const slides = [{ image: BOZAK_BANNER, alt: "" }];
   const hero = heroHtml({
-    slides, title: b.title, subtitle: "Rudy Bozak and his loudspeakers" + (spanOf(items) ? ", " + spanOf(items) : ""), label: b.title,
-    actions: [{ label: "Browse the brochures", href: collectionPath("brochures"), primary: true }, { label: "Drivers", href: DRIVERS_PAGE.file }]
+    slides, title: b.title, subtitle: "Rudy Bozak and his loudspeakers" + (spanOf(items) ? ", " + spanOf(items) : ""), label: b.title
   });
   // the cover stack shows three pictures spread across the list
   const spread = (list) => (list.length > 3 ? [list[0], list[Math.floor(list.length / 2)], list[list.length - 1]] : list);
