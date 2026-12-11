@@ -170,6 +170,7 @@ OVERRIDES = {
     "Library/Rudy info and interviews/1982 April Rudy Bozak Memoriam.pdf": {"title": "Rudy Bozak, In Memoriam", "date": "April 1982"},
     "Library/Rudy info and interviews/1982 Audio Interview Rudy Bozak.pdf": {"title": "Rudy Bozak Interview (Audio magazine)"},
     # magazine pages found online (worldradiohistory.com), kept in site-data/bozak-additions
+    "Library/Rudy info and interviews/1940 The Kettle Drum Baffle IRE Program (Electronics).pdf": {"title": "The Kettle Drum Baffle, by R. T. Bozak: IRE Rochester Fall Meeting program (Electronics)", "date": "October 1940"},
     "Library/Rudy info and interviews/1956 Seven Years of Bozak (Audio).pdf": {"title": "Seven Uncompromising Years Behind Bozak (Audio magazine)", "date": "October 1956"},
     "Library/Rudy info and interviews/1963 Whats New in Loudspeaker Design (HiFi Stereo Review).pdf": {"title": "New Directions in Loudspeaker Design, by Ken Gilmore (HiFi/Stereo Review)", "date": "April 1963"},
     "Library/Rudy info and interviews/1965 The Vatican Pavilion by RT Bozak (Audio).pdf": {"title": "The Vatican Pavilion, by R. T. Bozak (Audio magazine)", "date": "April 1965"},
