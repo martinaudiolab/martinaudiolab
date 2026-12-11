@@ -6,7 +6,7 @@ An archive of Rudy Bozak and Bozak loudspeakers at **[/bozak/](https://martinaud
 | --- | --- |
 | `/bozak/` | The archive's first page: a banner of brochure covers, the introduction, and a card for each collection |
 | `/bozak/brochures` | Brochures, catalogs and product sheets |
-| `/bozak/crossovers` | The crossover networks, model by model (N-101 to N-10102, the Symphony network), then modifications and bi-amping: your text, the documents and the photos |
+| `/bozak/crossovers` | The crossover networks, model by model (N-101 to N-10102), then modifications (the Tobin modification, the E-4000 brightness control): your text, the documents and the photos |
 | `/bozak/crossovers/<name>` | One crossover document, with the reader |
 | `/bozak/drivers` | The drivers, family by family and version by version, with photos and your text |
 | `/bozak/price-lists` | Price lists |
@@ -76,7 +76,7 @@ Running it again is safe: nothing changes unless the folders did. A cover is mad
 
 **Changing a title, date or description:** edit its entry in `site-data/bozak.json` (`title`, `year`, `date` (the date as shown, such as "1974-75" or "Fall 1969"), `decade`, `topic`, `description`). The import keeps your edits. Changing `slug` changes the document's address. A description shows under the title and is what search engines show.
 
-**Removing a document:** delete it from the archive folder and run the import, or add its source (its path under the archive folder; for a photo set, its folder or name prefix) to `REMOVED` in the script. The import deletes its file and cover from the site, and its page goes on the next build. `python scripts/import-bozak.py --check-unused` lists any file the catalog no longer uses. Sixteen were taken out on purpose on 2026-12-10 (among them the damping articles, most bi-amping diagrams, the grill cloth replacement and the McIntosh MC7200 charts); `REMOVED` lists them.
+**Removing a document:** delete it from the archive folder and run the import, or add its source (its path under the archive folder; for a photo set, its folder or name prefix) to `REMOVED` in the script. The import deletes its file and cover from the site, and its page goes on the next build. `python scripts/import-bozak.py --check-unused` lists any file the catalog no longer uses. Twenty were taken out on purpose on 2026-12-10 (among them the damping articles, most bi-amping diagrams, the grill cloth replacement, the McIntosh MC7200 charts, and the Crossovers page's bi-amping pictures, crossover design paper and Symphony network photos); `REMOVED` lists them.
 
 **Crossovers:** `CROSSOVERS` in the script lists the crossover models, in page order, and the entries filed under each by their source. An entry can be under more than one model (the N-104 and N-107 crossover refresh is under both). A new file in the crossover folders that no model names is kept in the Technical Library, and the import says so: add it to a model and run the import again. Crossover PDFs keep a page of their own at `/bozak/crossovers/<name>`; pictures and photo sets show on the Crossovers page only. These entries were in the Technical Library until 2026-12-10, and their old addresses redirect to the Crossovers page (`site/_redirects`).
 

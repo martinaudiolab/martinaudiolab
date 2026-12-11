@@ -50,12 +50,6 @@
         "title": "N-10102",
         "documents": 1,
         "pictures": 2
-      },
-      {
-        "key": "symphony",
-        "title": "Symphony network",
-        "documents": 0,
-        "pictures": 3
       }
     ]
   },
@@ -74,18 +68,6 @@
         "title": "E-4000 brightness control",
         "documents": 0,
         "pictures": 1
-      },
-      {
-        "key": "bi-amping",
-        "title": "Bi-amping",
-        "documents": 0,
-        "pictures": 2
-      },
-      {
-        "key": "design",
-        "title": "Crossover design",
-        "documents": 1,
-        "pictures": 0
       }
     ]
   }

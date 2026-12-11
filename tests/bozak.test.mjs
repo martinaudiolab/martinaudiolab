@@ -19,7 +19,9 @@ const crossoverItems = catalog.items.filter((i) => i.collection === "crossovers"
 const REMOVED = ["Damping Debate", "Bozak Multiple Terminals", "Single and Bi-amp Terminals, 1978", "Damn Nonsense", "B-301A Tempo Crossover",
   "A Bozak and McIntosh System", "B-4000 Crossover Circuit", "Bi-Amp Switching", "Bi-amped B-410 and B-4000 Hookup", "Bi-amping the B-4000",
   "Bi-amping the N-106B", "Convertible Bi-amp and Single Wiring Diagram", "Convertible N-107T", "Grill Cloth Replacement",
-  "Horizontal 2-Way Bi-amping", "McIntosh MC7200"];
+  "Horizontal 2-Way Bi-amping", "McIntosh MC7200",
+  // and from the Crossovers page
+  "Original Bi-amp Terminals", "Passive Bi-amp Configuration", "Passive Crossovers Made Easy", "Symphony crossover network"];
 
 // ---- 1. the catalog: what the import wrote is whole, and a bad hand edit costs one entry, never a page ---------------
 {
@@ -180,8 +182,9 @@ const REMOVED = ["Damping Debate", "Bozak Multiple Terminals", "Single and Bi-am
   const index = JSON.parse(fs.readFileSync(path.join(site, "bozak/drivers.json"), "utf8"));
   assert.deepEqual(index, bz.driverIndex(catalog));
   assert.deepEqual(JSON.parse(fs.readFileSync(path.join(site, "bozak/crossovers.json"), "utf8")), bz.crossoverIndex(catalog));
-  // the crossover entries were first published in the Technical Library
+  // the crossover entries were first published in the Technical Library; the removed ones are not sent anywhere
   const redirects = fs.readFileSync(ROOT + "site/_redirects", "utf8");
+  assert.doesNotMatch(redirects, /symphony-crossover-network|bi-amp-terminals|passive-/);
   for (const item of crossoverItems) {
     assert.match(redirects, new RegExp("^/bozak/library/" + item.slug + " /bozak/crossovers/" + (item.type === "pdf" ? item.slug : "") + " 301$", "m"), item.slug);
     assert.ok(!fs.existsSync(path.join(site, "bozak/library/" + item.slug + ".html")), item.slug + ": the old page is gone");

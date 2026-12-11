@@ -52,7 +52,7 @@ const DEFAULT_CATEGORIES = SECTIONS.map((s) => ({
 
 const BOZAK_INTRO = "An archive of all things Rudy Bozak: brochures, price lists, operating manuals and schematics, interviews, and technical papers on Bozak loudspeakers.\n\n" +
   "Much of this material was shared in the Bozak Yahoo group, and a great deal of it was lost when Yahoo Groups closed. It is kept here so it stays available to everyone. Every document can be read right on the page, or downloaded.";
-const CROSSOVERS_INTRO = "The crossover networks in Bozak loudspeakers, model by model: schematics, photos and documents, then modifications and bi-amping.";
+const CROSSOVERS_INTRO = "The crossover networks in Bozak loudspeakers, model by model: schematics, photos and documents, then modifications.";
 const DRIVERS_INTRO = "The drivers Rudy Bozak designed and built: the B-200 tweeter, the B-209 midrange and the B-199 woofer, and the versions made over the years.";
 
 export const MAX = { nav: 8, navChildren: 8, categories: 6, sections: 12, heroSlides: 4, pageSections: 20 };

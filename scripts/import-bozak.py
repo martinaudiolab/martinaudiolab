@@ -100,6 +100,11 @@ REMOVED = {
     "Technical Information/Crossover Networks Active or Passive/misc/1970s_BozakMultipleTerminal.pdf",
     "Technical Information/Crossover Networks Active or Passive/N107/Convertible N107T.pdf",
     "Technical Information/Crossover Networks Active or Passive/misc/IMG_1104.png",
+    # taken off the Crossovers page: its bi-amping pictures, the crossover design paper and the Symphony network
+    "Technical Information/Crossover Networks Active or Passive/misc/BozakOriginalBiTerm.jpg",
+    "Technical Information/Crossover Networks Active or Passive/misc/passive-biamp-configw.jpg",
+    "Technical Information/Crossover Networks Active or Passive/misc/PassiveCrossoversMadeEasy.pdf",
+    "Technical Information/Crossover Networks Active or Passive/misc/Symphony-p",
 }
 
 # The Crossovers page: the crossover documents and photos, by model, instead of in the Technical Library. Each model
@@ -115,13 +120,10 @@ CROSSOVERS = [
         ("n-105", "N-105", [_C + "N105"]),
         ("n-106", "N-106", [_C + "N106/N-106A Schematic.pdf", _C + "N106"]),
         ("n-107", "N-107", [_C + "N104/N-104 & N-107 Crossover Refresh.pdf", _C + "N107"]),
-        ("n-10102", "N-10102", [_C + "N10102/Bozak N-10102 Crossover.pdf", _C + "N10102"]),
-        ("symphony", "Symphony network", [_C + "misc/Symphony-p"])]},
+        ("n-10102", "N-10102", [_C + "N10102/Bozak N-10102 Crossover.pdf", _C + "N10102"])]},
     {"key": "more", "title": "Modifications and more", "models": [
         ("tobin", "Tobin modification", [_C + "Tobin"]),
-        ("e-4000-brightness", "E-4000 brightness control", [_C + "misc/Bozak+E-4000+BrightnessControl.jpg"]),
-        ("bi-amping", "Bi-amping", [_C + "misc/BozakOriginalBiTerm.jpg", _C + "misc/passive-biamp-configw.jpg"]),
-        ("design", "Crossover design", [_C + "misc/PassiveCrossoversMadeEasy.pdf"])]},
+        ("e-4000-brightness", "E-4000 brightness control", [_C + "misc/Bozak+E-4000+BrightnessControl.jpg"])]},
 ]
 
 # Titles and dates the file names do not give well. Keyed by the path under the source folder.

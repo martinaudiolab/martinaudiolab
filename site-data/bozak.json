@@ -2456,46 +2456,6 @@
     },
     {
       "collection": "crossovers",
-      "title": "Symphony crossover network",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/misc/Symphony-p",
-      "type": "gallery",
-      "slug": "symphony-crossover-network",
-      "models": [
-        "symphony"
-      ],
-      "pictures": [
-        {
-          "file": "bozak/files/crossovers/symphony-crossover-network/1.png",
-          "thumb": "images/bozak/crossovers/symphony-crossover-network/1.jpg",
-          "width": 612,
-          "height": 795,
-          "source": "Technical Information/Crossover Networks Active or Passive/misc/Symphony-p1.gif"
-        },
-        {
-          "file": "bozak/files/crossovers/symphony-crossover-network/2.png",
-          "thumb": "images/bozak/crossovers/symphony-crossover-network/2.jpg",
-          "width": 612,
-          "height": 791,
-          "source": "Technical Information/Crossover Networks Active or Passive/misc/Symphony-p2.gif"
-        },
-        {
-          "file": "bozak/files/crossovers/symphony-crossover-network/3.png",
-          "thumb": "images/bozak/crossovers/symphony-crossover-network/3.jpg",
-          "width": 612,
-          "height": 791,
-          "source": "Technical Information/Crossover Networks Active or Passive/misc/Symphony-p3.gif"
-        }
-      ],
-      "bytes": 764549,
-      "thumb": "images/bozak/crossovers/symphony-crossover-network.jpg"
-    },
-    {
-      "collection": "crossovers",
       "title": "Tobin crossover modification",
       "year": null,
       "date": "",
@@ -2623,67 +2583,6 @@
       "width": 1225,
       "height": 1585,
       "thumb": "images/bozak/crossovers/e-4000-brightness-control.jpg"
-    },
-    {
-      "collection": "crossovers",
-      "title": "Original Bi-amp Terminals",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/misc/BozakOriginalBiTerm.jpg",
-      "type": "image",
-      "slug": "original-bi-amp-terminals",
-      "models": [
-        "bi-amping"
-      ],
-      "file": "bozak/files/crossovers/original-bi-amp-terminals.jpg",
-      "bytes": 119339,
-      "width": 800,
-      "height": 600,
-      "thumb": "images/bozak/crossovers/original-bi-amp-terminals.jpg"
-    },
-    {
-      "collection": "crossovers",
-      "title": "Passive Bi-amp Configuration",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/misc/passive-biamp-configw.jpg",
-      "type": "image",
-      "slug": "passive-bi-amp-configuration",
-      "models": [
-        "bi-amping"
-      ],
-      "file": "bozak/files/crossovers/passive-bi-amp-configuration.jpg",
-      "bytes": 287287,
-      "width": 1274,
-      "height": 1453,
-      "thumb": "images/bozak/crossovers/passive-bi-amp-configuration.jpg"
-    },
-    {
-      "collection": "crossovers",
-      "title": "Passive Crossovers Made Easy",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/misc/PassiveCrossoversMadeEasy.pdf",
-      "type": "pdf",
-      "slug": "passive-crossovers-made-easy",
-      "models": [
-        "design"
-      ],
-      "file": "bozak/files/crossovers/passive-crossovers-made-easy.pdf",
-      "pages": 17,
-      "bytes": 256042,
-      "width": 612,
-      "height": 792,
-      "thumb": "images/bozak/crossovers/passive-crossovers-made-easy.jpg"
     }
   ],
   "drivers": [
@@ -3221,10 +3120,6 @@
         {
           "key": "n-10102",
           "title": "N-10102"
-        },
-        {
-          "key": "symphony",
-          "title": "Symphony network"
         }
       ]
     },
@@ -3239,14 +3134,6 @@
         {
           "key": "e-4000-brightness",
           "title": "E-4000 brightness control"
-        },
-        {
-          "key": "bi-amping",
-          "title": "Bi-amping"
-        },
-        {
-          "key": "design",
-          "title": "Crossover design"
         }
       ]
     }
