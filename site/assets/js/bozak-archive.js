@@ -7,6 +7,17 @@
   var tabs = document.querySelector(".bz-tabs");
   var here = tabs && tabs.querySelector("a.on");
   if (here && tabs.scrollWidth > tabs.clientWidth) tabs.scrollLeft = here.offsetLeft - tabs.offsetLeft - (tabs.clientWidth - here.offsetWidth) / 2;
+  // the row fades out at whichever end has more buttons past the screen's edge, so it reads as scrollable
+  if (tabs) {
+    var edges = function () {
+      var room = tabs.scrollWidth - tabs.clientWidth;
+      tabs.classList.toggle("more-left", room > 1 && tabs.scrollLeft > 4);
+      tabs.classList.toggle("more-right", room > 1 && tabs.scrollLeft < room - 4);
+    };
+    tabs.addEventListener("scroll", edges, { passive: true });
+    window.addEventListener("resize", edges);
+    edges();
+  }
 
   var bar = document.querySelector(".bz-filters");
   if (!bar) return;

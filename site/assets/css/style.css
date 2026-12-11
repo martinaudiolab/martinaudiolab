@@ -211,6 +211,11 @@ body:has(h1.post-title) .body>p,body:has(h1.post-title) .body>ul,body:has(h1.pos
 .lightbox .lb-nav:hover,.lightbox .lb-nav:focus-visible{background:rgba(0,0,0,.6)}
 .lightbox .lb-prev{left:.75rem;right:auto}
 .lightbox .lb-next{right:.75rem}
+/* a large picture can be tapped to its full size and panned (lightbox.js); tapping again fits it back */
+.lightbox img.lb-zoomable{cursor:zoom-in}
+.lightbox.lb-zoom{display:block;overflow:auto;padding:0;overscroll-behavior:contain;cursor:auto}
+.lightbox.lb-zoom img{max-width:none;max-height:none;margin:0 auto!important;display:block;cursor:zoom-out;border-radius:0}
+.lightbox.lb-zoom button{position:fixed;text-shadow:0 0 6px #000}
 
 /* Shop builder */
 .sb-toolbar{align-items:center}
@@ -479,11 +484,11 @@ h1.post-title{margin:.25rem 0 .9rem;font-size:clamp(1.5rem,3.6vw,2.2rem);line-he
 .shop-info h1{font-size:clamp(1.4rem,3vw,1.75rem);line-height:1.25;letter-spacing:2.5px;margin:0 0 .5rem}
 .sections h2,.h2,.post h2{letter-spacing:2px}
 
-/* Phones: the navigation folds behind a menu button (added by nav.js, which also sets header.has-menu; without
+/* Phones and tablets held upright: the navigation folds behind a menu button (added by nav.js, which also sets header.has-menu; without
    JavaScript the bar above stays as it is). The open menu is a full-width list under the header, with the blog
    sections listed under their heading instead of a second dropdown. */
 .menu-toggle{display:none}
-@media(max-width:700px){
+@media(max-width:900px){
   header.site.has-menu{flex-wrap:wrap;align-items:center;justify-content:space-between;transition:background-color .2s ease}
   header.site.has-menu.menu-open{background:#121212}
   header.site.has-menu .menu-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;height:40px;margin:0;padding:0;border:0;border-radius:0;background:rgba(0,0,0,.45);color:#fff;cursor:pointer}
@@ -656,6 +661,9 @@ body.info .next-step{max-width:44rem;margin-left:auto;margin-right:auto}
   /* the archive's menu: one row that scrolls sideways, edge to edge, instead of four rows of buttons */
   .bz-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-2rem;margin-right:-2rem;padding:0 2rem 2px;scroll-padding:0 2rem}
   .bz-tabs::-webkit-scrollbar{display:none}
+  .bz-tabs.more-right{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent)}
+  .bz-tabs.more-left{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 56px),transparent)}
+  .bz-tabs.more-left.more-right{-webkit-mask-image:linear-gradient(to right,transparent,#000 56px,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to right,transparent,#000 56px,#000 calc(100% - 56px),transparent)}
   .bz-tabs a{flex:none}
   .bz-grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:.7rem}
   .bz-shelves{grid-template-columns:1fr}
@@ -690,6 +698,8 @@ body.info .next-step{max-width:44rem;margin-left:auto;margin-right:auto}
 .bz-full .bz-reader{display:flex;flex-direction:column;height:100%;border:0}
 .bz-full .bz-bar{padding-top:max(.5rem,env(safe-area-inset-top));padding-left:max(.5rem,env(safe-area-inset-left));padding-right:max(.5rem,env(safe-area-inset-right))}
 .bz-full .bz-pages{flex:1;height:auto;padding-bottom:max(12px,env(safe-area-inset-bottom))}
+/* phones and short screens: the pages run down the page itself (bozak-viewer.js FLOW), only zoomed pages scroll sideways */
+.bz-flow .bz-pages{height:auto;overflow-x:auto;overflow-y:hidden;overscroll-behavior:auto}
 html.bz-locked,html.bz-locked body{overflow:hidden}
 @media(max-width:600px){
   /* edge to edge on a phone: every pixel of width goes to the page */

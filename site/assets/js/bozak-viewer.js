@@ -3,9 +3,12 @@
 // number, previous and next, zoom, full screen, download) over the pages, one under the other in a scrolling panel.
 // Pages are drawn as they come near the panel's visible part and dropped again once far away, so a long scan
 // never holds every page in memory at once (that matters on phones). If anything fails, the cover link stays.
+// On phones and short screens (FLOW) the pages are not a panel of their own: they run down the page itself, so one
+// swipe scrolls everything and the reader never traps the finger. Full screen is the panel again, filling the window.
 const BASE = "/assets/vendor/pdfjs/";
 const ZOOMS = [0.5, 0.75, 1, 1.25, 1.5, 2, 3];
 const MAX_PIXELS = 12e6;     // one page's canvas, at most (a phone's memory is the limit)
+const FLOW = "(max-width: 600px), (max-height: 500px)";
 
 const root = document.querySelector(".bz-viewer[data-pdf]");
 if (root) start(root);
@@ -100,7 +103,7 @@ async function start(root) {
    */
   let sizedFor = 0;
   function fitHeight(force) {
-    if (root.classList.contains("bz-full")) { panel.style.height = ""; sizedFor = 0; return; }
+    if (flow || root.classList.contains("bz-full")) { panel.style.height = ""; sizedFor = 0; return; }
     if (!force && sizedFor === window.innerWidth) return;
     sizedFor = window.innerWidth;
     panel.style.height = Math.max(320, Math.min(1150, Math.round(window.innerHeight * 0.82))) + "px";
@@ -155,24 +158,48 @@ async function start(root) {
     p.node.classList.remove("drawn");
   }
 
-  // pages within a screen of the visible part are drawn; past three screens they are dropped
-  const near = new IntersectionObserver((entries) => {
-    for (const entry of entries) if (entry.isIntersecting) draw(pages[Number(entry.target.dataset.page) - 1]);
-  }, { root: panel, rootMargin: "100% 0px" });
-  const far = new IntersectionObserver((entries) => {
-    for (const entry of entries) if (!entry.isIntersecting) drop(pages[Number(entry.target.dataset.page) - 1]);
-  }, { root: panel, rootMargin: "300% 0px" });
+  // pages within a screen of the visible part (the panel's, or in FLOW the window's) are drawn; past three screens
+  // they are dropped
+  let near = null;
+  let far = null;
+  function watch() {
+    if (near) { near.disconnect(); far.disconnect(); }
+    const root = flow ? null : panel;
+    near = new IntersectionObserver((entries) => {
+      for (const entry of entries) if (entry.isIntersecting) draw(pages[Number(entry.target.dataset.page) - 1]);
+    }, { root, rootMargin: "100% 0px" });
+    far = new IntersectionObserver((entries) => {
+      for (const entry of entries) if (!entry.isIntersecting) drop(pages[Number(entry.target.dataset.page) - 1]);
+    }, { root, rootMargin: "300% 0px" });
+    pages.forEach((p) => { near.observe(p.node); far.observe(p.node); });
+  }
 
-  /** The page at the top of the panel. */
+  // where the reading position is kept: the panel's scroll, or in FLOW the window's, under the fixed site header
+  function headerOffset() {
+    const header = document.querySelector("header.site");
+    if (!header) return 0;
+    const position = getComputedStyle(header).position;
+    return position === "fixed" || position === "sticky" ? header.getBoundingClientRect().height : 0;
+  }
+  function scrolled() { return flow ? window.scrollY : panel.scrollTop; }
+  function pageTop(i) {
+    return flow ? pages[i].node.getBoundingClientRect().top + window.scrollY - headerOffset() : pages[i].node.offsetTop - panel.offsetTop;
+  }
+  function scrollTo(top) {
+    if (flow) window.scrollTo({ top });
+    else panel.scrollTop = top;
+  }
+
+  /** The page at the top of the panel (in FLOW, at the top of the window). */
   function current() {
-    const top = panel.scrollTop + 40;
+    const top = scrolled() + 40;
     let found = 0;
-    pages.forEach((p, i) => { if (p.node.offsetTop - panel.offsetTop <= top) found = i; });
+    pages.forEach((p, i) => { if (pageTop(i) <= top) found = i; });
     return found;
   }
   function goTo(index) {
     const i = Math.max(0, Math.min(n - 1, index));
-    panel.scrollTo({ top: pages[i].node.offsetTop - panel.offsetTop - 8 });
+    scrollTo(pageTop(i) - 8);
   }
   function showNumber() {
     const i = current();
@@ -183,11 +210,11 @@ async function start(root) {
   /** Zoom keeps the page in view that was in view. */
   function setZoom(value) {
     const keep = current();
-    const offset = panel.scrollTop - (pages[keep].node.offsetTop - panel.offsetTop);
+    const offset = scrolled() - pageTop(keep);
     const before = layoutWidth;
     zoom = value;
     layout();
-    panel.scrollTop = pages[keep].node.offsetTop - panel.offsetTop + offset * (layoutWidth / before);
+    scrollTo(pageTop(keep) + offset * (layoutWidth / before));
     pages.forEach((p) => { if (p.canvas) draw(p); });
   }
 
@@ -199,15 +226,28 @@ async function start(root) {
   into.addEventListener("click", () => setZoom(ZOOMS.find((z) => z > zoom + 0.001) || zoom));
   level.addEventListener("click", () => setZoom(1));
   panel.addEventListener("scroll", showNumber, { passive: true });
+  window.addEventListener("scroll", () => { if (flow) showNumber(); }, { passive: true });
 
+  /** FLOW on phones and short screens, except in full screen, where the panel fills the window. */
+  const small = window.matchMedia(FLOW);
+  let flow = false;
+  function setFlow() {
+    const on = small.matches && !root.classList.contains("bz-full");
+    if (on === flow && near) return false;
+    flow = on;
+    root.classList.toggle("bz-flow", on);
+    watch();
+    return true;
+  }
   // Full screen: the reader covers the window (works on every phone, unlike the Fullscreen API on iPhones).
   function setFull(on) {
+    const keep = current();     // read in the mode being left, before the reader moves
     root.classList.toggle("bz-full", on);
     document.documentElement.classList.toggle("bz-locked", on);
     full.setAttribute("aria-pressed", on ? "true" : "false");
     full.textContent = on ? "Close" : "Full screen";
     full.setAttribute("aria-label", on ? "Close full screen" : "Full screen");
-    const keep = current();
+    setFlow();
     fitHeight(true);
     layout();
     goTo(keep);
@@ -223,6 +263,7 @@ async function start(root) {
   new ResizeObserver(() => {
     clearTimeout(resizeTimer);
     resizeTimer = setTimeout(() => {
+      if (setFlow()) fitHeight(true);
       fitHeight(false);
       const before = Math.round(layoutWidth);
       layout();
@@ -233,8 +274,8 @@ async function start(root) {
   root.replaceChildren(reader);
   root.classList.remove("bz-loading");
   root.classList.add("bz-ready");
+  setFlow();
   fitHeight(true);
   layout();
-  pages.forEach((p) => { near.observe(p.node); far.observe(p.node); });
   showNumber();
 }

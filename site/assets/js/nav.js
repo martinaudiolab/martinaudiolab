@@ -41,7 +41,7 @@
   });
   // a phone turned sideways (or a window widened) past the breakpoint shows the full bar again
   if (window.matchMedia) {
-    var wide = window.matchMedia("(min-width: 701px)");
+    var wide = window.matchMedia("(min-width: 901px)");
     var onChange = function () { if (wide.matches) setOpen(false); };
     if (wide.addEventListener) wide.addEventListener("change", onChange);
     else if (wide.addListener) wide.addListener(onChange);

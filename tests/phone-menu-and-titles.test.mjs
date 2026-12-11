@@ -52,7 +52,7 @@ console.log("ok 1: every page gets a menu button");
 {
   assert.match(css, /\.menu-toggle\{display:none\}/, "hidden on wider screens");
   const phone = css.slice(css.indexOf(".menu-toggle{display:none}"));
-  assert.match(phone, /@media\(max-width:700px\)\{[\s\S]*header\.site\.has-menu nav\{display:none\}/, "the bar hides only under the menu button, on phones");
+  assert.match(phone, /@media\(max-width:900px\)\{[\s\S]*header\.site\.has-menu nav\{display:none\}/, "the bar hides only under the menu button, on phones");
   assert.match(phone, /header\.site\.has-menu\.menu-open nav\{display:flex;flex-direction:column/);
   assert.match(phone, /header\.site\.has-menu\.menu-open \.dd-menu\{display:block;position:static/, "blog sections listed in place");
   assert.ok(!/(^|[}\s])header\.site nav\{display:none/.test(css), "never hidden without the button (no JavaScript)");

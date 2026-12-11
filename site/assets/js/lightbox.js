@@ -44,7 +44,31 @@
     closeButton.textContent = "×";
     overlay.append(image, closeButton);
 
+    // A picture bigger than the screen can show it (a brochure scan on a phone) is tapped to its full size, up to
+    // six screens wide, and panned by scrolling; tapping it again fits it back. Anything else closes the view.
+    function zoomable() { return image.naturalWidth > image.clientWidth * 1.3 || image.naturalHeight > image.clientHeight * 1.3; }
+    function unzoom() {
+      overlay.classList.remove("lb-zoom");
+      image.style.removeProperty("width");
+    }
+    image.addEventListener("load", function () { image.classList.toggle("lb-zoomable", zoomable()); });
+    image.addEventListener("click", function (event) {
+      if (overlay.classList.contains("lb-zoom")) { event.stopPropagation(); unzoom(); return; }
+      if (!zoomable()) return;      // the overlay closes
+      event.stopPropagation();
+      var box = image.getBoundingClientRect();
+      var fx = (event.clientX - box.left) / box.width;
+      var fy = (event.clientY - box.top) / box.height;
+      var width = Math.min(image.naturalWidth, window.innerWidth * 6);
+      overlay.classList.add("lb-zoom");
+      image.style.setProperty("width", width + "px", "important");    // over .lightbox img's width:auto!important
+      // keep the spot that was tapped under the finger
+      overlay.scrollLeft = fx * width - event.clientX;
+      overlay.scrollTop = fy * width * image.naturalHeight / image.naturalWidth - event.clientY;
+    });
+
     function show() {
+      unzoom();
       var current = group[index];
       // a small picture in a grid names its full-size file in data-full (the Bozak archive's photo sets)
       image.src = current.getAttribute("data-full") || current.currentSrc || current.src;

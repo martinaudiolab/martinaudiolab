@@ -25,7 +25,9 @@ A PDF is shown with [PDF.js](https://mozilla.github.io/pdf.js/) (Mozilla's PDF r
 
 - the pages one under the other in a scrolling panel, with the page number, previous and next, zoom (50% to 300%) and **Full screen**, which covers the whole window and works on every phone (Esc or **Close** leaves it);
 - pages are drawn as they come near the visible part and dropped again when far away, so a long scan never holds all its pages in memory;
-- on a phone the reader runs edge to edge;
+- on a phone the reader runs edge to edge, and on phones and short screens (up to 600 px wide or 500 px tall) the pages are not a panel of their own: they run down the page, so one swipe scrolls everything;
+- the archive's menu row scrolls sideways on a phone and fades at the end that has more buttons;
+- a large picture opened from the archive can be tapped to full size and panned (`lightbox.js`); tapping again fits it back;
 - without JavaScript, or if a file cannot be shown, the cover links to the PDF.
 
 Pictures and photo sets in a collection (building plans) are shown whole, one under the other, and open enlarged when selected. On the Crossovers and Drivers pages photos show as small pictures in rows, and open enlarged.
