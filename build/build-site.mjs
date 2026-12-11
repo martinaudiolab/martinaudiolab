@@ -2,6 +2,7 @@
 // Builds every page that depends on the editable site content.
 //   - site/index.html, site/request.html, site/about.html   (generated)
 //   - site/how-it-works.html, site/privacy.html              (generated: the admin's Pages tab)
+//   - site/bozak/**/*.html                                   (generated: the Bozak archive, from site-data/bozak.json)
 //   - site/shop/*.html                                       (generated from shop-data/items.json)
 //   - every other page under site/                           (site name and navigation applied)
 // Sources: site-data/site-content.json and shop-data/items.json.
@@ -16,8 +17,9 @@ import { INFO_PAGES } from "../shared/site-pages.mjs";
 import { isShopPage, renderShop, validateShop } from "../shared/shop-render.mjs";
 import { addPostHero, applyPostChrome, extractPostImages, lazyImages, listingsOf, normalizeCards, postBodyHtml, excerptOf, trimTrailingBlank } from "../shared/site-posts.mjs";
 import { BLOG_HUB, SECTIONS } from "../shared/sections.mjs";
-import { PUBLIC_SITE_URL } from "../shared/site-urls.mjs";
+import { PUBLIC_SITE_URL, pageUrl } from "../shared/site-urls.mjs";
 import { applyBlogHero, applyPostBar, renderBlogHub } from "../shared/site-blog.mjs";
+import { BOZAK_CATALOG_PATH, BOZAK_FOLDER, TRANSDUCER_INDEX_FILE, renderBozak, transducerIndex } from "../shared/bozak.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = path.join(ROOT, "site");
@@ -70,6 +72,25 @@ for (const [name, html] of Object.entries(shopFiles)) if (writeIfChanged(path.jo
 const generated = { "index.html": renderHome(content), "request.html": renderRequest(content), "about.html": renderAbout(content) };
 for (const p of INFO_PAGES) generated[p.file] = renderInfoPage(content, p.key);
 for (const [name, html] of Object.entries(generated)) if (writeIfChanged(path.join(SITE, name), html)) written++;
+
+// 2b. The Bozak archive: every page under site/bozak/ is generated, so a page whose document left the catalog goes
+const bozakCatalog = readJson(BOZAK_CATALOG_PATH, { items: [], transducers: [] });
+const bozakPages = renderBozak(content, bozakCatalog);
+const bozakDir = path.join(SITE, BOZAK_FOLDER);
+if (fs.existsSync(bozakDir)) {
+  for (const file of walk(bozakDir)) {
+    const rel = path.relative(SITE, file).split(path.sep).join("/");
+    if (!(rel in bozakPages)) fs.unlinkSync(file);
+  }
+}
+for (const [rel, html] of Object.entries(bozakPages)) {
+  fs.mkdirSync(path.dirname(path.join(SITE, rel)), { recursive: true });
+  if (writeIfChanged(path.join(SITE, rel), html)) written++;
+  GENERATED.add(rel);
+}
+// the driver versions, for the admin's Bozak Archive tab
+fs.mkdirSync(bozakDir, { recursive: true });
+if (writeIfChanged(path.join(SITE, TRANSDUCER_INDEX_FILE), JSON.stringify(transducerIndex(bozakCatalog), null, 2) + "\n")) written++;
 
 // 3. Blog: section pages, post pages, the Restoration Blog landing page, and the admin's section dropdowns
 const sectionIndexes = {};
@@ -168,7 +189,8 @@ const siteUrl = (process.env.SITE_URL ?? PUBLIC_SITE_URL).trim().replace(/\/+$/,
 const sectionFolders = SECTIONS.map((s) => s.folder);
 const clean = [
   "/", "/shop/", "/blog/", "/about", "/request", ...INFO_PAGES.map((p) => "/" + p.file.replace(/\.html$/, "")),
-  ...Object.keys(shopFiles).filter((n) => n.endsWith(".html") && n !== "index.html").map((n) => "/shop/" + n.replace(/\.html$/, ""))
+  ...Object.keys(shopFiles).filter((n) => n.endsWith(".html") && n !== "index.html").map((n) => "/shop/" + n.replace(/\.html$/, "")),
+  ...Object.keys(bozakPages).map((rel) => pageUrl(rel))
 ];
 for (const folder of sectionFolders) {
   const dir = path.join(SITE, folder);

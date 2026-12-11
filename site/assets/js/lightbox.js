@@ -46,7 +46,8 @@
 
     function show() {
       var current = group[index];
-      image.src = current.currentSrc || current.src;
+      // a small picture in a grid names its full-size file in data-full (the Bozak archive's photo sets)
+      image.src = current.getAttribute("data-full") || current.currentSrc || current.src;
       image.alt = current.alt || "";
     }
 
@@ -99,7 +100,11 @@
       showThumb(thumb);
       return;
     }
-    var image = event.target.closest && event.target.closest(".post .body img, .post-hero img, .shop-gallery .shop-photo");
-    if (image) open(image);
+    var image = event.target.closest && event.target.closest(".post .body img, .post-hero img, .shop-gallery .shop-photo, .bz-photos img");
+    if (image) {
+      // archive photos link to their full-size file for visitors without JavaScript; here they open enlarged
+      if (image.closest(".bz-photos")) event.preventDefault();
+      open(image);
+    }
   });
 })();

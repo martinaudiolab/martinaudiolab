@@ -36,6 +36,7 @@
 <button class="tab" type="button" role="tab" aria-selected="false" data-tab="request">Request</button>
 <button class="tab" type="button" role="tab" aria-selected="false" data-tab="about">About</button>
 <button class="tab" type="button" role="tab" aria-selected="false" data-tab="pages">Pages</button>
+<button class="tab" type="button" role="tab" aria-selected="false" data-tab="bozak">Bozak Archive</button>
 <button class="tab" type="button" role="tab" aria-selected="false" data-tab="shop">Shop</button>
 <button class="tab" type="button" role="tab" aria-selected="false" data-tab="blog">Blog</button>
 <button class="tab" type="button" role="tab" aria-selected="false" data-tab="shop-builder">Shop Builder</button>
@@ -158,6 +159,23 @@
 <textarea id="p-privacy-intro" rows="2" maxlength="600" data-path="pages.privacy.intro"></textarea>
 <div data-page-sections="privacy"></div>
 <div class="row"><button class="btn alt" type="button" data-add-page-section="privacy">Add section</button></div>
+</section>
+
+<!-- Bozak Archive -->
+<section class="admin-panel" data-panel="bozak" role="tabpanel" hidden>
+<h2>Bozak Archive</h2>
+<p class="hint">The archive at <a href="/bozak/" target="_blank" rel="noopener">/bozak/</a>, linked at the bottom of every page. Its documents and photos are added from the archive folders on the computer (see docs/BOZAK.md); this tab holds its text. Leave a blank line between paragraphs.</p>
+<label for="bz-title">Title</label>
+<input id="bz-title" type="text" maxlength="80" data-path="bozak.title">
+<p class="hint">The heading on the archive's first page, and its browser tab.</p>
+<label for="bz-intro">Introduction</label>
+<textarea id="bz-intro" rows="6" maxlength="3000" data-path="bozak.intro"></textarea>
+<p class="hint">Under the banner on the archive's first page. Its first line is also the description search engines show.</p>
+<h3>Transducers</h3>
+<p class="hint">At <a href="/bozak/transducers" target="_blank" rel="noopener">/bozak/transducers</a>: each driver version has a heading and its photos. The text you write for a version shows between the two; a version left empty shows its photos only.</p>
+<label for="bz-transducers-intro">Introduction</label>
+<textarea id="bz-transducers-intro" rows="3" maxlength="3000" data-path="bozak.transducers_intro"></textarea>
+<div id="bozak-versions"><p class="hint">Loading the driver versions...</p></div>
 </section>
 
 <!-- Shop -->

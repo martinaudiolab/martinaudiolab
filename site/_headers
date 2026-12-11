@@ -28,6 +28,18 @@
   ! Content-Security-Policy
   Content-Security-Policy: default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; connect-src 'self' https://martin-audio-labs-publisher.thealexandersound.workers.dev https://cdn.jsdelivr.net blob: data:; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'
 
+# The Bozak archive's reader (PDF.js, in /assets/vendor/pdfjs/, see bozak-viewer.js) decodes some scanned images
+# (JPEG 2000, JBIG2) with WebAssembly, which needs 'wasm-unsafe-eval': it allows compiling WebAssembly only, not
+# eval or new Function. The archive pages get it, and so do PDF.js's own files, because its worker runs under the
+# policy sent with the worker script, not the page's. Fonts and pictures PDF.js makes in memory are allowed too.
+/bozak/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://static.cloudflareinsights.com; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'
+
+/assets/vendor/pdfjs/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'
+
 # ---- Caching ----------------------------------------------------------------------------------------------------
 # Pages (.html), data files and pictures are re-checked with the server every time. The browser still keeps a
 # copy and the server answers "unchanged" (304) with no download, so this costs almost nothing, but a picture

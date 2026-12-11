@@ -13,7 +13,11 @@ let built = null;
 export function builtSite() {
   if (built) return built;
   const work = fs.mkdtempSync(path.join(os.tmpdir(), "mal-built-"));
-  for (const dir of ["site", "build", "shared", "site-data", "shop-data"]) fs.cpSync(path.join(ROOT, dir), path.join(work, dir), { recursive: true });
+  // the Bozak archive's documents (hundreds of MB) are left out: the build never reads them, and tests that check a
+  // link to one look in the repository's own site/ folder
+  const documents = path.join(ROOT, "site", "bozak", "files");
+  const filter = (src) => !path.resolve(src).startsWith(documents);
+  for (const dir of ["site", "build", "shared", "site-data", "shop-data"]) fs.cpSync(path.join(ROOT, dir), path.join(work, dir), { recursive: true, filter });
   execFileSync(process.execPath, [path.join(work, "build/build-site.mjs")], { cwd: work, stdio: "pipe" });
   process.on("exit", () => fs.rmSync(work, { recursive: true, force: true }));
   built = path.join(work, "site");

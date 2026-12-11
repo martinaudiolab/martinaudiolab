@@ -92,7 +92,9 @@ const canonical = (html) => (html.match(/<link rel="canonical" href="([^"]*)">/)
     assert.ok(img, rel + " has a share picture");
     if (img.startsWith(PUBLIC_SITE_URL + "/")) {
       const local = decodeURIComponent(img.slice(PUBLIC_SITE_URL.length + 1).split("?")[0]);
-      assert.ok(fs.existsSync(path.join(site, local)), rel + ": " + local + " exists");
+      // the Bozak archive's documents are not copied into the built site (_built-site.mjs): look in the repository's
+      const where = local.startsWith("bozak/files/") ? path.join(ROOT, "site") : site;
+      assert.ok(fs.existsSync(path.join(where, local)), rel + ": " + local + " exists");
     }
     assert.ok(html.indexOf("<!--meta-->") < html.indexOf("</head>"), rel + ": tags in the head");
     checked++;

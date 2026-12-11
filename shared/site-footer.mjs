@@ -38,7 +38,7 @@ export function footerHtml(content) {
     '<a class="foot-cta" href="' + pageUrl("request.html") + '">Request a Restoration</a></div>' +
     '</div><p class="foot-copy"><span>&copy; ' + new Date().getFullYear() + " " + esc(content.site_name) + "</span>" +
     // the Pages tab's pages (How it works, Privacy policy), on every page
-    '<span class="foot-links">' + INFO_PAGES.map((p) => '<a href="' + pageUrl(p.file) + '">' + esc(content.pages && content.pages[p.key] ? content.pages[p.key].title : p.label) + "</a>").join("") + "</span>" +
+    '<span class="foot-links"><a href="/bozak/">Bozak Archive</a>' + INFO_PAGES.map((p) => '<a href="' + pageUrl(p.file) + '">' + esc(content.pages && content.pages[p.key] ? content.pages[p.key].title : p.label) + "</a>").join("") + "</span>" +
     "</p></footer>" + analyticsHtml(content);
 }
 

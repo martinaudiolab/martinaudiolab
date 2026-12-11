@@ -50,7 +50,7 @@ const { isPaypalLink, normalizeShop, renderShop, validateShop } = await import(R
 {
   const content = normalizeContent({ pages: { privacy: { title: "Privacy & You" } } });
   const footer = footerHtml(content);
-  assert.match(footer, /<span class="foot-links"><a href="\/how-it-works">How It Works<\/a><a href="\/privacy">Privacy &amp; You<\/a><\/span>/);
+  assert.match(footer, /<span class="foot-links"><a href="\/bozak\/">Bozak Archive<\/a><a href="\/how-it-works">How It Works<\/a><a href="\/privacy">Privacy &amp; You<\/a><\/span>/);
   const request = renderRequest(content);
   assert.match(request, /<p class="request-how">New here\? <a href="\/how-it-works">How It Works<\/a>/);
   assert.match(request, /<p class="field-hint">Photos help: once I reply, send a few pictures of the unit back by email\.<\/p>/);

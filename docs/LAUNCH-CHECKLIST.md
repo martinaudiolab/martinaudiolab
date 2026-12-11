@@ -2,7 +2,8 @@
 
 Audit of 2026-12-09: the docs (`ADMIN.md`, `SHOP.md`), all source code, the 24 test suites (all pass), and a crawl and
 visual pass of both live addresses at desktop and phone widths. **Updated 2026-12-09** after the move to
-`martinaudiolab.com`, and again after the Pages tab and PayPal links (27 test suites, all pass).
+`martinaudiolab.com`, and again after the Pages tab and PayPal links (27 test suites, all pass). **Updated
+2026-12-10** with the Bozak Archive (28 test suites, all pass).
 
 **Done** items are marked ✅ with the date. **Who:** *You* = content, business decision or dashboard setting. *Code* = a change in this repository.
 **Size:** S = under an hour, M = half a day, L = a day or more.
@@ -18,6 +19,11 @@ Bing, and Web Analytics counts the domain. P0 items L1, L3, L5, L6, L7 and L8 ar
 (L11), both on the admin's new **Pages** tab and linked from every page's footer and from the request form; a
 photo note and a privacy line on the request form (S2); a **Buy with PayPal** button for any listing given a
 PayPal link (S5).
+
+**Built 2026-12-10, not yet published:** the **Bozak Archive** at `/bozak/` (see `BOZAK.md`): 136 documents in
+five collections by decade (brochures, price lists, interviews, manuals, the technical library), each readable on
+its own page, and a **Transducers** page with photos of each driver version. Linked from every page's footer. Your
+part: write each driver version's text on the admin's new **Bozak Archive** tab, and look over the titles and dates.
 
 **What still stops a launch (all yours):**
 - Real posts (L2: the blog is empty right now).
@@ -122,6 +128,8 @@ publishing (S17).
 | F5 | Admin session survives reload | The session is held in memory only, so reloading `/admin` signs you out. | Code | S |
 | F6 | Photo storage | Photos are committed to git (90 images, 26 MB; `.git` is 89 MB). Fine for now; move to R2 if the library grows into gigabytes. The publisher refuses to save once the repository tree is too large to list. | Code | L |
 | F7 | Web manifest and `theme-color` | Minor polish for phone home screens. | Code | S |
+| F8 | Searchable Bozak scans | The archive's PDFs are scanned pictures with no text, so search engines and the reader's own search see none of the words. Running OCR over them (adding a hidden text layer) would make every document findable by its contents. | Code | M |
+| F9 | Bozak archive rights | Most documents are Bozak's own literature. A few interviews and reviews are magazine pages (Audio, Billboard and others): decide whether to keep them in full, link to them, or ask. | You | S |
 
 ---
 

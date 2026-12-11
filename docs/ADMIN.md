@@ -1,10 +1,10 @@
 # Site Admin
 
-`/admin` is the one place to manage the site. It has ten tabs: **Global**, **Homepage**, **Request**, **About**, **Pages**, **Shop** and **Blog** edit the site content, and **Shop Builder**, **Post Builder** and **Manage Blog Posts** hold the shop listing manager, the blog post editor and the published-post manager. One GitHub sign-in covers all of them, through the publisher Worker.
+`/admin` is the one place to manage the site. It has eleven tabs: **Global**, **Homepage**, **Request**, **About**, **Pages**, **Bozak Archive**, **Shop** and **Blog** edit the site content, and **Shop Builder**, **Post Builder** and **Manage Blog Posts** hold the shop listing manager, the blog post editor and the published-post manager. One GitHub sign-in covers all of them, through the publisher Worker.
 
 ## Using it
 1. Open `/admin`, select **Connect GitHub** and sign in with the administrator account.
-2. Edit fields on the **Global**, **Homepage**, **Request**, **About**, **Pages**, **Shop** and **Blog** tabs.
+2. Edit fields on the **Global**, **Homepage**, **Request**, **About**, **Pages**, **Bozak Archive**, **Shop** and **Blog** tabs.
 3. Select **Save changes**. The edit is committed to GitHub and the site workflow rebuilds and deploys it, usually in under two minutes.
 
 If the content changed somewhere else after you opened the page, saving is refused so nothing is overwritten. Reload and repeat the edit.
@@ -34,7 +34,7 @@ Every post listed on a section page (Stereo Repair, Radio Repair, Test Equipment
 
 **Pages tab:** two text pages, **How it works** (`/how-it-works`) and **Privacy policy** (`/privacy`), each a title, an intro and sections of a heading and text. In the text a blank line starts a new paragraph and lines that start with "- " make a list. Each page ends with the contact email; How it works also ends with the Request a Restoration block. They start with drafted text (in `shared/site-pages.mjs`) until first saved; after that the saved text is used, an emptied section list included. The privacy policy's intro carries a *Last updated* date: change it when you change the policy. To put either page in the menu as well, add it on the **Global** tab (`how-it-works.html` or `privacy.html`).
 
-**Footer:** every public page ends with the same footer: the site name with the homepage subtitle under it, the menu (one column for the plain links and one per dropdown), the contact email and a Request a Restoration button, and on the bottom line the copyright and links to the **Pages** tab's pages. It is built from the **Global** and **Homepage** tabs, so renaming the site, changing the menu or the contact email updates it everywhere on the next build. The admin page has none.
+**Footer:** every public page ends with the same footer: the site name with the homepage subtitle under it, the menu (one column for the plain links and one per dropdown), the contact email and a Request a Restoration button, and on the bottom line the copyright, a link to the Bozak Archive and links to the **Pages** tab's pages. It is built from the **Global** and **Homepage** tabs, so renaming the site, changing the menu or the contact email updates it everywhere on the next build. The admin page has none.
 
 **Shop listings:** each listing page uses the same navigation bar as the blog posts, and shows one large photo with a row of thumbnails under it (selecting a thumbnail swaps the photo; selecting the photo enlarges it and steps through all of them). The name, price and buttons follow straight after (above the description), so on a phone they are on the first screen. With a PayPal link (Shop Builder) and the item available, the buttons are **Buy with PayPal** and **Ask a question** (email); otherwise **Inquire about this item**. See `SHOP.md`.
 
@@ -64,6 +64,7 @@ Every image field in the admin accepts HEIC/HEIF photos (for example straight fr
 | Request | `request_background.slides[]` (up to 4 slides, each `{image, alt}`), `request.{title,intro,form_action,subject,success_message}` |
 | About | `about.title`, `about.sections[]` (each card `{heading, body, image}`), `about.contact.{heading,email}`, `about.location`, `about.response_time` |
 | Pages | `pages.how_it_works` and `pages.privacy`, each `{title, intro, sections[]}` (each section `{heading, body}`, up to 20) |
+| Bozak Archive | `bozak.{title, intro, transducers_intro}`, and `bozak.versions` (each driver version's text, by its key in `site-data/bozak.json`). The archive's documents are not edited here: see `BOZAK.md` |
 
 Notes:
 - `trust_line`, `location` and `response_time` are empty until you fill them in, and are hidden while empty.
@@ -171,7 +172,9 @@ Never point the test Worker at `main`, and keep `ALLOW_NON_ADMIN_PUBLISHING = "f
 | `site/admin/` | The admin panel (`index.html` plus its scripts), served at `/admin/`. |
 | `site/images/` | Pictures: defaults at the root, `site/` (admin uploads), `shop/`, `posts/`. Paths are saved in the data files and in published pages, so the folder names are part of the content. |
 | `site/stereo/`, `radio/`, `test-equipment/`, `blog/`, `shop/` | Section pages and posts (published from the admin), the generated blog landing page, and the generated shop. |
-| `site-data/`, `shop-data/` | The editable content (JSON). |
+| `site-data/`, `shop-data/` | The editable content (JSON). `site-data/bozak.json` is the Bozak archive's catalog. |
+| `site/bozak/`, `site/images/bozak/`, `scripts/import-bozak.py` | The Bozak archive: its documents, covers and generated pages, and the script that imports them (see `BOZAK.md`). |
+| `site/assets/vendor/pdfjs/` | PDF.js, the archive's PDF reader (see the README there). |
 | `build/` | The build scripts (`build-site.mjs`, `build-shop.mjs`). |
 | `shared/` | Pure modules used by both the build and the Worker (`sections.mjs` is the sections list, `site-urls.mjs` the address helpers). |
 | `publisher/worker.js`, `publisher/src/` | The publisher Worker: `worker.js` routes requests; `src/` has `auth`, `content`, `shop`, `posts`, `github`, `repo`, `http`, `sanitize` and `uploads`. |
