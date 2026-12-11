@@ -7,34 +7,6 @@
   },
   "items": [
     {
-      "slug": "zenith-6d221",
-      "title": "Zenith 6D221",
-      "summary": "Fully restored.",
-      "category": "Radio",
-      "price": 500,
-      "status": "available",
-      "images": [
-        "images/shop/photo-mv1p8kwl-hb4x.jpg",
-        "images/shop/photo-mv1p8kul-slpl.jpg",
-        "images/shop/photo-mv1p8kp4-0sr1.jpg",
-        "images/shop/photo-mv1p8kr2-ikqe.jpg",
-        "images/shop/photo-mv1p8ksc-loy5.jpg"
-      ],
-      "description": [
-        "Fully restored.",
-        "test",
-        "Fully restored.",
-        "test Fully restored.",
-        "test Fully restored.",
-        "test Fully restored.",
-        "test Fully restored.",
-        "test Fully restored.",
-        "test Fully restored.",
-        "test Fully restored.",
-        "test"
-      ]
-    },
-    {
       "slug": "ba312-ic",
       "title": "BA312 IC for Marantz, Sansui, and more",
       "summary": "Tried and true IC replacement",
