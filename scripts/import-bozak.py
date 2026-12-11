@@ -169,6 +169,12 @@ OVERRIDES = {
     "Library/Rudy info and interviews/1959 The Billboard Rudy Bozak Interview.pdf": {"title": "Rudy Bozak Interview (The Billboard)"},
     "Library/Rudy info and interviews/1982 April Rudy Bozak Memoriam.pdf": {"title": "Rudy Bozak, In Memoriam", "date": "April 1982"},
     "Library/Rudy info and interviews/1982 Audio Interview Rudy Bozak.pdf": {"title": "Rudy Bozak Interview (Audio magazine)"},
+    # magazine pages found online (worldradiohistory.com), kept in site-data/bozak-additions
+    "Library/Rudy info and interviews/1956 Seven Years of Bozak (Audio).pdf": {"title": "Seven Uncompromising Years Behind Bozak (Audio magazine)", "date": "October 1956"},
+    "Library/Rudy info and interviews/1963 Whats New in Loudspeaker Design (HiFi Stereo Review).pdf": {"title": "New Directions in Loudspeaker Design, by Ken Gilmore (HiFi/Stereo Review)", "date": "April 1963"},
+    "Library/Rudy info and interviews/1965 The Vatican Pavilion by RT Bozak (Audio).pdf": {"title": "The Vatican Pavilion, by R. T. Bozak (Audio magazine)", "date": "April 1965"},
+    "Library/Rudy info and interviews/1967 Audio 20th Anniversary RT Bozak.pdf": {"title": "A 20th Anniversary Salute to Audio, and R. T. Bozak's Prognostications (Audio magazine)", "date": "May 1967"},
+    "Library/Rudy info and interviews/1982 Bozak Reopens (Stereo Review).pdf": {"title": "Bozak Reopens After Rudy Bozak's Death (Stereo Review)", "date": "July 1982"},
     "Technical Information/Operating Manuals and Schematics/1975 B-301B_F Tempo II.pdf": {"title": "B-301B/F Tempo II"},
     "Technical Information/Operating Manuals and Schematics/1975 B-401_402 Rhapsody.pdf": {"title": "B-401/402 Rhapsody"},
     "Technical Information/Operating Manuals and Schematics/1979_CMA_10_2DL_Manual.pdf": {"title": "CMA-10-2DL Manual"},
