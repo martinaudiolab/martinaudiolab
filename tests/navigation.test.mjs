@@ -66,7 +66,9 @@ assert.ok(about.querySelector(".about-cards .cat-row h1").textContent === "About
 const cards = Array.from(about.querySelectorAll(".about-cards .cat-row"));
 assert.deepEqual(cards.map((c) => c.querySelector("h1, h2").textContent), ["About Me", "Philosophy", "Quality", "Skillset", "Sound Quality"]);
 assert.ok(cards.every((c) => c.querySelector(".cat-media img")), "each card has a picture");
-assert.ok(cards[4].textContent.includes("Every single modern high end audio products embraces new technology"));
+// the text as saved on the admin's About tab
+const aboutText = JSON.parse(fs.readFileSync(ROOT + "site-data/site-content.json", "utf8")).about.sections;
+cards.forEach((c, i) => assert.ok(c.textContent.includes(aboutText[i].body.split("\n")[0].trim()), aboutText[i].heading + ": its text"));
 console.log("ok: nav, dropdown behavior, homepage, about");
 {
   const { renderHome } = await import(ROOT_URL + "shared/site-render.mjs");

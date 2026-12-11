@@ -17,6 +17,10 @@ function seed() {
   head.tree["shop-data/items.json"] = putBlob(fs.readFileSync(FIXTURES + "/items.json"));
   head.tree["site/images/banner.jpg"] = putBlob(Buffer.from("banner"));
   if (fs.existsSync(ROOT + "/site/images/shop")) for (const f of fs.readdirSync(ROOT + "/site/images/shop")) head.tree["site/images/shop/" + f] = putBlob(Buffer.from("img" + f));
+  // the fixture's listings keep their photos even after the real listing and its photos leave the site
+  for (const item of JSON.parse(fs.readFileSync(FIXTURES + "/items.json", "utf8")).items || []) {
+    for (const img of item.images || []) head.tree["site/" + img] = head.tree["site/" + img] || putBlob(Buffer.from("img" + img));
+  }
   for (const f of fs.readdirSync(ROOT + "/site/shop")) head.tree["site/shop/" + f] = putBlob(fs.readFileSync(ROOT + "/site/shop/" + f));
   head.tree["site/stereo/index.html"] = putBlob(Buffer.from("stereo"));
   head.tree["site-data/site-content.json"] = putBlob(fs.readFileSync(FIXTURES + "/site-content.json"));
