@@ -1,2 +1,21 @@
 /admin.html /admin/ 301
 /bozak/transducers /bozak/drivers 301
+# The crossover documents and photos moved from the Technical Library to the Crossovers page (2026-12-10)
+/bozak/library/n-101-crossover /bozak/crossovers/ 301
+/bozak/library/n-102-crossover-photos /bozak/crossovers/ 301
+/bozak/library/n-103-crossover-photos /bozak/crossovers/ 301
+/bozak/library/n-104-and-n-107-crossover-refresh /bozak/crossovers/n-104-and-n-107-crossover-refresh 301
+/bozak/library/n-104t-symphony-layout /bozak/crossovers/ 301
+/bozak/library/n-104-crossover-photos /bozak/crossovers/ 301
+/bozak/library/n-105-crossover-photos-and-schematics /bozak/crossovers/ 301
+/bozak/library/n-106a-schematic /bozak/crossovers/n-106a-schematic 301
+/bozak/library/n-106-crossover-photos-and-schematics /bozak/crossovers/ 301
+/bozak/library/n-107-crossover-photos /bozak/crossovers/ 301
+/bozak/library/n-10102-crossover /bozak/crossovers/n-10102-crossover 301
+/bozak/library/n-10102-crossover-photos /bozak/crossovers/ 301
+/bozak/library/symphony-crossover-network /bozak/crossovers/ 301
+/bozak/library/tobin-crossover-modification /bozak/crossovers/ 301
+/bozak/library/e-4000-brightness-control /bozak/crossovers/ 301
+/bozak/library/original-bi-amp-terminals /bozak/crossovers/ 301
+/bozak/library/passive-bi-amp-configuration /bozak/crossovers/ 301
+/bozak/library/passive-crossovers-made-easy /bozak/crossovers/passive-crossovers-made-easy 301

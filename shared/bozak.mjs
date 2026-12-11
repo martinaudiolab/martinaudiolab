@@ -1,6 +1,7 @@
 // The Bozak archive (/bozak/): a home page, one page per collection (brochures, price lists, interviews, manuals,
 // the technical library) with its documents grouped by decade, one page per document with the PDF readable in the
-// page (assets/js/bozak-viewer.js), and the Drivers page. Built from site-data/bozak.json, which
+// page (assets/js/bozak-viewer.js), the Crossovers page (each crossover model's documents and photos; its documents
+// have pages of their own) and the Drivers page. Built from site-data/bozak.json, which
 // scripts/import-bozak.py writes, and the archive's text in the site content (the admin's Bozak Archive tab).
 // Pure string code: the build supplies the data.
 
@@ -19,9 +20,13 @@ export const BOZAK_COLLECTIONS = [
   { key: "price-lists", title: "Price Lists", tab: "Price Lists", noun: ["price list", "price lists"], about: "Bozak price lists, year by year." },
   { key: "interviews", title: "Rudy Bozak: Interviews & Articles", tab: "Interviews", noun: ["article", "articles"], about: "Interviews with Rudy Bozak, and his own writing." },
   { key: "manuals", title: "Operating Manuals & Schematics", tab: "Manuals", noun: ["document", "documents"], about: "Operating and instruction manuals, schematics and wiring diagrams." },
-  { key: "library", title: "Technical Library", tab: "Technical Library", noun: ["document", "documents"], about: "Articles and papers, building plans, crossover networks, bi-amping and patents." }
+  { key: "library", title: "Technical Library", tab: "Technical Library", noun: ["document", "documents"], about: "Articles and papers, building plans, bi-amping and patents." }
 ];
+/** The Crossovers page, at /bozak/crossovers/: its documents are entries of the catalog, filed under its models. */
+export const CROSSOVERS_PAGE = { key: "crossovers", title: "Crossovers", tab: "Crossovers", noun: ["document", "documents"], about: "Bozak crossover networks, model by model: schematics, photos and modifications." };
 export const DRIVERS_PAGE = { key: "drivers", file: "bozak/drivers.html", title: "Drivers", tab: "Drivers" };
+/** The archive's menu, and the order of the home page's cards. */
+export const BOZAK_MENU = ["brochures", "crossovers", "drivers", "price-lists", "interviews", "manuals", "library"];
 
 /** The decade groups, in order. A document's decade comes from its date (or its folder in the archive). */
 export const DECADES = [
@@ -49,7 +54,17 @@ function picture(p) {
  */
 export function normalizeCatalog(input) {
   const data = input && typeof input === "object" ? input : {};
-  const keys = new Set(BOZAK_COLLECTIONS.map((c) => c.key));
+  const crossovers = (Array.isArray(data.crossovers) ? data.crossovers : []).map((f) => {
+    const fam = f && typeof f === "object" ? f : {};
+    if (!SLUG.test(fam.key || "")) return null;
+    const models = (Array.isArray(fam.models) ? fam.models : []).map((m) => {
+      const o = m && typeof m === "object" ? m : {};
+      return SLUG.test(o.key || "") ? { key: o.key, title: text(o.title, 80) || o.key } : null;
+    }).filter(Boolean);
+    return { key: fam.key, title: text(fam.title, 80) || fam.key, models };
+  }).filter(Boolean);
+  const modelKeys = new Set(crossovers.flatMap((f) => f.models.map((m) => m.key)));
+  const keys = new Set(BOZAK_COLLECTIONS.map((c) => c.key).concat(CROSSOVERS_PAGE.key));
   const seen = new Set();
   const items = (Array.isArray(data.items) ? data.items : []).map((raw) => {
     const o = raw && typeof raw === "object" ? raw : {};
@@ -63,6 +78,11 @@ export function normalizeCatalog(input) {
       date: text(o.date, 40), decade: DECADE_KEYS.has(o.decade) ? o.decade : "undated",
       topic: text(o.topic, 40), description: text(o.description, 4000), thumb: o.thumb, bytes: num(o.bytes)
     };
+    if (o.collection === CROSSOVERS_PAGE.key) {
+      // the models it is filed under; one that is under none would not show anywhere
+      item.models = [...new Set((Array.isArray(o.models) ? o.models : []).filter((k) => modelKeys.has(k)))];
+      if (!item.models.length) return null;
+    }
     if (type === "gallery") {
       item.pictures = (Array.isArray(o.pictures) ? o.pictures : []).map(picture).filter(Boolean).slice(0, 200);
       if (!item.pictures.length) return null;
@@ -85,13 +105,17 @@ export function normalizeCatalog(input) {
     }).filter(Boolean);
     return { key: fam.key, title: text(fam.title, 80) || fam.key, versions };
   }).filter(Boolean);
-  return { items, drivers };
+  return { items, drivers, crossovers };
 }
 
 /** Oldest first; undated last; then by title. */
 const byDate = (a, b) => (a.year ?? 9999) - (b.year ?? 9999) || a.title.localeCompare(b.title);
 
-const collectionOf = (key) => BOZAK_COLLECTIONS.find((c) => c.key === key);
+const collectionOf = (key) => (key === CROSSOVERS_PAGE.key ? CROSSOVERS_PAGE : BOZAK_COLLECTIONS.find((c) => c.key === key));
+/** A crossover document has a page of its own; the Crossovers page shows its pictures and photo sets. */
+const hasPage = (item) => item.collection !== CROSSOVERS_PAGE.key || item.type === "pdf";
+const crossoverItems = (catalog, model) => catalog.items.filter((i) => i.collection === CROSSOVERS_PAGE.key && (!model || i.models.includes(model)));
+const pictureCount = (items) => items.reduce((n, i) => n + (i.type === "image" ? 1 : i.type === "gallery" ? i.pictures.length : 0), 0);
 const itemPath = (item) => BOZAK_FOLDER + "/" + item.collection + "/" + item.slug + ".html";
 const collectionPath = (key) => BOZAK_FOLDER + "/" + key + "/index.html";
 const megabytes = (bytes) => (bytes >= 1048576 ? (bytes / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(bytes / 1024)) + " KB");
@@ -120,13 +144,14 @@ function extentOf(item) {
 const paragraphs = (value) => String(value || "").split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean)
   .map((p) => "<p>" + esc(p).replace(/\n/g, "<br>") + "</p>").join("");
 
-/** The archive's own menu: the home page, each collection and the Drivers page, with the current one marked. */
+/** The archive's own menu: the home page, then the collections and the Crossovers and Drivers pages (BOZAK_MENU). */
 function tabsHtml(active) {
   const tab = (href, label, on) => '<a href="' + esc(pageUrl(href)) + '"' + (on ? ' class="on" aria-current="page"' : "") + ">" + esc(label) + "</a>";
   return '<div class="blog-sections bz-tabs" role="navigation" aria-label="' + BOZAK_NAME + '">' +
     tab(BOZAK_FOLDER + "/index.html", "Archive", active === "home") +
-    BOZAK_COLLECTIONS.map((c) => tab(collectionPath(c.key), c.tab, active === c.key)).join("") +
-    tab(DRIVERS_PAGE.file, DRIVERS_PAGE.tab, active === DRIVERS_PAGE.key) + "</div>";
+    BOZAK_MENU.map((key) => key === DRIVERS_PAGE.key
+      ? tab(DRIVERS_PAGE.file, DRIVERS_PAGE.tab, active === key)
+      : tab(collectionPath(key), collectionOf(key).tab, active === key)).join("") + "</div>";
 }
 
 /** Home > Bozak Archive > ... ; the last entry is the current page. */
@@ -144,21 +169,21 @@ function cardHtml(item) {
     (item.topic ? ' data-topic="' + esc(item.topic) + '"' : "") + ' data-search="' + esc(search) + '">' +
     '<span class="bz-cover"><img src="' + esc(assetUrl(item.thumb)) + '" alt="" loading="lazy" decoding="async"></span>' +
     '<span class="bz-card-text"><span class="bz-card-title">' + esc(item.title) + "</span>" +
-    '<span class="bz-card-meta">' + esc(dateOf(item)) + " &middot; " + esc(extentOf(item)) + "</span>" +
+    '<span class="bz-card-meta">' + (item.collection === CROSSOVERS_PAGE.key && !item.year ? "" : esc(dateOf(item)) + " &middot; ") + esc(extentOf(item)) + "</span>" +
     (item.topic ? '<span class="bz-card-topic">' + esc(item.topic) + "</span>" : "") + "</span></a>";
 }
 
 /**
  * Photos that open enlarged (lightbox.js), each linking to its full-size file for visitors without JavaScript.
- * "grid": small pictures in rows (a driver's photos). "pages": each picture whole, one under the other, like the
- * pages of a document (a set of building plans or crossover photos, or a single picture).
+ * "grid": small pictures in rows (a driver's or a crossover's photos). "pages": each picture whole, one under the
+ * other, like the pages of a document (a set of building plans, or a single picture). A picture's own `alt` wins.
  */
 function photosHtml(pictures, label, layout) {
   const pages = layout === "pages";
   return '<figure class="bz-photos' + (pages ? " bz-column" : "") + '" data-gallery>' + pictures.map((p, i) => {
     const size = pages && p.width && p.height ? ' width="' + p.width + '" height="' + p.height + '"' : "";
     return '<a href="' + esc(assetUrl(p.file)) + '"><img src="' + esc(assetUrl(pages ? p.file : p.thumb || p.file)) + '" data-full="' + esc(assetUrl(p.file)) + '"' + size + ' alt="' +
-      esc(label + (pictures.length > 1 ? " (" + (i + 1) + " of " + pictures.length + ")" : "")) + '"' + (pages && i === 0 ? "" : ' loading="lazy"') + ' decoding="async"></a>';
+      esc(p.alt || label + (pictures.length > 1 ? " (" + (i + 1) + " of " + pictures.length + ")" : "")) + '"' + (pages && i === 0 ? "" : ' loading="lazy"') + ' decoding="async"></a>';
   }).join("") + "</figure>";
 }
 
@@ -175,26 +200,33 @@ export function renderBozakHome(content, catalog) {
     slides, title: b.title, subtitle: "Rudy Bozak and his loudspeakers" + (spanOf(items) ? ", " + spanOf(items) : ""), label: b.title,
     actions: [{ label: "Browse the brochures", href: collectionPath("brochures"), primary: true }, { label: "Drivers", href: DRIVERS_PAGE.file }]
   });
-  const covers = (list) => list.slice(0, 3).map((i) => '<img src="' + esc(assetUrl(i.thumb)) + '" alt="" loading="lazy" decoding="async">').join("");
-  const cards = BOZAK_COLLECTIONS.map((c) => {
-    const list = items.filter((i) => i.collection === c.key).sort(byDate);
+  // the cover stack shows three pictures spread across the list
+  const spread = (list) => (list.length > 3 ? [list[0], list[Math.floor(list.length / 2)], list[list.length - 1]] : list);
+  const shelf = (href, covers, title, about, meta) => '<a class="bz-shelf" href="' + esc(pageUrl(href)) + '"><span class="bz-stack">' +
+    spread(covers).map((src) => '<img src="' + esc(assetUrl(src)) + '" alt="" loading="lazy" decoding="async">').join("") + "</span>" +
+    '<span class="bz-shelf-text"><span class="bz-shelf-title">' + esc(title) + '</span><span class="bz-shelf-about">' + esc(about) + "</span>" +
+    '<span class="bz-shelf-meta">' + esc(meta) + "</span></span></a>";
+  const cards = BOZAK_MENU.map((key) => {
+    if (key === DRIVERS_PAGE.key) {
+      if (!catalog.drivers.length) return "";
+      const pics = catalog.drivers.flatMap((f) => f.versions.flatMap((v) => v.pictures)).filter((p) => p.width >= 600);
+      return shelf(DRIVERS_PAGE.file, pics.map((p) => p.thumb || p.file), DRIVERS_PAGE.title, b.drivers_intro,
+        count(catalog.drivers.reduce((n, f) => n + f.versions.length, 0), ["version", "versions"]));
+    }
+    if (key === CROSSOVERS_PAGE.key) {
+      const list = crossoverItems(catalog);
+      if (!catalog.crossovers.length || !list.length) return "";
+      const docs = list.filter((i) => i.type === "pdf").length;
+      return shelf(collectionPath(key), list.filter((i) => i.type !== "pdf").map((i) => i.thumb), CROSSOVERS_PAGE.title, b.crossovers_intro,
+        [docs ? count(docs, CROSSOVERS_PAGE.noun) : "", count(pictureCount(list), ["picture", "pictures"])].filter(Boolean).join(", "));
+    }
+    const c = collectionOf(key);
+    const list = items.filter((i) => i.collection === key).sort(byDate);
     if (!list.length) return "";
-    // the cover stack shows three documents spread across the collection's years
-    const picks = list.length > 3 ? [list[0], list[Math.floor(list.length / 2)], list[list.length - 1]] : list;
-    return '<a class="bz-shelf" href="' + esc(pageUrl(collectionPath(c.key))) + '"><span class="bz-stack">' + covers(picks) + "</span>" +
-      '<span class="bz-shelf-text"><span class="bz-shelf-title">' + esc(c.title) + "</span><span class=\"bz-shelf-about\">" + esc(c.about) + "</span>" +
-      '<span class="bz-shelf-meta">' + esc(count(list.length, c.noun)) + (spanOf(list) ? ", " + esc(spanOf(list)) : "") + "</span></span></a>";
+    return shelf(collectionPath(key), list.map((i) => i.thumb), c.title, c.about, count(list.length, c.noun) + (spanOf(list) ? ", " + spanOf(list) : ""));
   }).join("");
-  const driverPics = catalog.drivers.flatMap((f) => f.versions.flatMap((v) => v.pictures)).filter((p) => p.width >= 600);
-  const driverCard = catalog.drivers.length
-    ? '<a class="bz-shelf" href="' + esc(pageUrl(DRIVERS_PAGE.file)) + '"><span class="bz-stack">' +
-      [0, Math.floor(driverPics.length / 2), driverPics.length - 1].map((n) => driverPics[n]).filter(Boolean)
-        .map((p) => '<img src="' + esc(assetUrl(p.thumb || p.file)) + '" alt="" loading="lazy" decoding="async">').join("") + "</span>" +
-      '<span class="bz-shelf-text"><span class="bz-shelf-title">' + DRIVERS_PAGE.title + '</span><span class="bz-shelf-about">' + esc(b.drivers_intro) + "</span>" +
-      '<span class="bz-shelf-meta">' + count(catalog.drivers.reduce((n, f) => n + f.versions.length, 0), ["version", "versions"]) + "</span></span></a>"
-    : "";
   const inner = tabsHtml("home") + '<div class="bz-intro">' + paragraphs(b.intro) + "</div>" +
-    '<div class="bz-shelves">' + cards + driverCard + "</div>";
+    '<div class="bz-shelves">' + cards + "</div>";
   return shell(content, {
     bodyClass: "home bozak",
     title: b.title + " - " + content.site_name,
@@ -241,7 +273,7 @@ export function renderBozakCollection(content, catalog, key) {
 /** One document: its details, then the reader (a PDF), the picture, or the photo set; then the previous and next. */
 export function renderBozakItem(content, catalog, item) {
   const c = collectionOf(item.collection);
-  const list = catalog.items.filter((i) => i.collection === item.collection).sort(byDate);
+  const list = catalog.items.filter((i) => i.collection === item.collection && hasPage(i)).sort(byDate);
   const at = list.indexOf(item);
   const prev = list[at - 1];
   const next = list[at + 1];
@@ -261,12 +293,16 @@ export function renderBozakItem(content, catalog, item) {
   } else {
     body = photosHtml(item.pictures, item.title, "pages");
   }
+  // "brochure · 1955"; a crossover document: "Crossovers · N-104, N-107"
+  const models = item.models ? catalog.crossovers.flatMap((f) => f.models).filter((m) => item.models.includes(m.key)).map((m) => m.title) : [];
+  const kicker = models.length ? esc(c.title) + " &middot; " + esc(models.join(", ")) + (date !== "Undated" ? " &middot; " + esc(date) : "")
+    : esc(c.noun[0]) + " &middot; " + esc(date);
   const download = file ? '<a class="btn" href="' + esc(file) + '" download>Download ' + (item.type === "pdf" ? "PDF" : "picture") + "</a>" : "";
   const pager = '<nav class="bz-pager" aria-label="More ' + esc(c.noun[1]) + '">' +
     (prev ? '<a rel="prev" href="' + esc(pageUrl(itemPath(prev))) + '"><span>Previous</span>' + esc(prev.title) + " (" + esc(dateOf(prev)) + ")</a>" : "<span></span>") +
     (next ? '<a rel="next" href="' + esc(pageUrl(itemPath(next))) + '"><span>Next</span>' + esc(next.title) + " (" + esc(dateOf(next)) + ")</a>" : "<span></span>") + "</nav>";
   const inner = crumbsHtml([[collectionPath(item.collection), c.title], [itemPath(item), item.title]]) + tabsHtml(item.collection) +
-    '<article class="bz-item"><header class="bz-head"><p class="bz-kicker">' + esc(c.noun[0]) + " &middot; " + esc(date) + "</p>" +
+    '<article class="bz-item"><header class="bz-head"><p class="bz-kicker">' + kicker + "</p>" +
     "<h1>" + esc(item.title) + "</h1>" + '<p class="bz-meta">' + facts + "</p>" +
     (item.description ? '<div class="bz-description">' + paragraphs(item.description) + "</div>" : "") +
     (download ? '<div class="bz-actions">' + download + "</div>" : "") + "</header>" + body + pager + "</article>";
@@ -305,6 +341,61 @@ export function renderBozakDrivers(content, catalog) {
   });
 }
 
+/** A picture or photo set as pictures for photosHtml, each named for what it shows. */
+function picturesOf(item) {
+  if (item.type === "image") return [{ file: item.file, thumb: item.thumb, width: item.width, height: item.height, alt: item.title }];
+  return item.pictures.map((p, i, all) => Object.assign({}, p, { alt: item.title + (all.length > 1 ? " (" + (i + 1) + " of " + all.length + ")" : "") }));
+}
+
+/**
+ * The Crossovers page: each crossover model with its text (Bozak Archive tab), its documents (cards that open the
+ * document's page and reader) and its photos (opening enlarged). A document can be under more than one model.
+ */
+export function renderBozakCrossovers(content, catalog) {
+  const b = content.bozak;
+  const page = CROSSOVERS_PAGE;
+  const models = catalog.crossovers.flatMap((f) => f.models);
+  const jump = '<nav class="bz-jump" aria-label="Crossover models">' + models.map((m) => '<a href="#' + esc(m.key) + '">' + esc(m.title) + "</a>").join("") + "</nav>";
+  const modelHtml = (m) => {
+    const list = crossoverItems(catalog, m.key);
+    const docs = list.filter((i) => i.type === "pdf");
+    const pictures = list.filter((i) => i.type !== "pdf").flatMap(picturesOf);
+    return '<section class="bz-version" id="' + esc(m.key) + '"><h3>' + esc(m.title) + "</h3>" +
+      (b.crossovers[m.key] ? '<div class="bz-description">' + paragraphs(b.crossovers[m.key]) + "</div>" : "") +
+      (docs.length ? '<div class="bz-grid bz-docs">' + docs.map(cardHtml).join("") + "</div>" : "") +
+      (pictures.length ? photosHtml(pictures, m.title, "grid") : "") + "</section>";
+  };
+  const families = catalog.crossovers.map((f) =>
+    '<section class="bz-family" id="' + esc(f.key) + '" aria-labelledby="f-' + esc(f.key) + '"><h2 id="f-' + esc(f.key) + '">' + esc(f.title) + "</h2>" +
+    f.models.map(modelHtml).join("") + "</section>").join("");
+  const inner = crumbsHtml([[collectionPath(page.key), page.title]]) + tabsHtml(page.key) +
+    '<header class="bz-head"><h1>' + esc(page.title) + "</h1>" + paragraphs(b.crossovers_intro) + "</header>" + jump + families;
+  const first = crossoverItems(catalog).filter((i) => i.type !== "pdf").flatMap(picturesOf)[0];
+  return archiveShell(content, {
+    title: "Bozak Crossovers - " + BOZAK_NAME + " - " + content.site_name,
+    description: String(b.crossovers_intro || page.about).split("\n")[0].slice(0, 200),
+    inner,
+    active: collectionPath(page.key),
+    head: first ? '<link rel="preload" as="image" href="' + esc(assetUrl(first.thumb || first.file)) + '">' : "",
+    scripts: '<script src="' + jsUrl("lightbox.js") + '" defer></script>' + ARCHIVE_JS
+  });
+}
+
+/**
+ * The crossover models, for the admin's Bozak Archive tab, which shows a text box for each. The build writes it to
+ * site/bozak/crossovers.json.
+ */
+export function crossoverIndex(catalogInput) {
+  const catalog = normalizeCatalog(catalogInput);
+  return catalog.crossovers.map((f) => ({
+    key: f.key, title: f.title, models: f.models.map((m) => {
+      const list = crossoverItems(catalog, m.key);
+      return { key: m.key, title: m.title, documents: list.filter((i) => i.type === "pdf").length, pictures: pictureCount(list) };
+    })
+  }));
+}
+export const CROSSOVER_INDEX_FILE = BOZAK_FOLDER + "/crossovers.json";
+
 /**
  * The driver families and versions, for the admin's Bozak Archive tab, which shows a text box for each version.
  * The build writes it to site/bozak/drivers.json.
@@ -325,7 +416,8 @@ export function renderBozak(content, catalogInput) {
     if (!catalog.items.some((i) => i.collection === c.key)) continue;
     pages[collectionPath(c.key)] = renderBozakCollection(content, catalog, c.key);
   }
-  for (const item of catalog.items) pages[itemPath(item)] = renderBozakItem(content, catalog, item);
+  for (const item of catalog.items) if (hasPage(item)) pages[itemPath(item)] = renderBozakItem(content, catalog, item);
+  if (crossoverItems(catalog).length) pages[collectionPath(CROSSOVERS_PAGE.key)] = renderBozakCrossovers(content, catalog);
   if (catalog.drivers.length) pages[DRIVERS_PAGE.file] = renderBozakDrivers(content, catalog);
   return pages;
 }

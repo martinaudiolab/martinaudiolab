@@ -64,7 +64,7 @@ Every image field in the admin accepts HEIC/HEIF photos (for example straight fr
 | Request | `request_background.slides[]` (up to 4 slides, each `{image, alt}`), `request.{title,intro,form_action,subject,success_message}` |
 | About | `about.title`, `about.sections[]` (each card `{heading, body, image}`), `about.contact.{heading,email}`, `about.location`, `about.response_time` |
 | Pages | `pages.how_it_works` and `pages.privacy`, each `{title, intro, sections[]}` (each section `{heading, body}`, up to 20) |
-| Bozak Archive | `bozak.{title, intro, drivers_intro}`, and `bozak.versions` (each driver version's text, by its key in `site-data/bozak.json`). The archive's documents are not edited here: see `BOZAK.md` |
+| Bozak Archive | `bozak.{title, intro, crossovers_intro, drivers_intro}`, `bozak.crossovers` (each crossover model's text) and `bozak.versions` (each driver version's text), by their keys in `site-data/bozak.json`. The archive's documents are not edited here: see `BOZAK.md` |
 
 Notes:
 - `trust_line`, `location` and `response_time` are empty until you fill them in, and are hidden while empty.

@@ -52,6 +52,7 @@ const DEFAULT_CATEGORIES = SECTIONS.map((s) => ({
 
 const BOZAK_INTRO = "An archive of all things Rudy Bozak: brochures, price lists, operating manuals and schematics, interviews, and technical papers on Bozak loudspeakers.\n\n" +
   "Much of this material was shared in the Bozak Yahoo group, and a great deal of it was lost when Yahoo Groups closed. It is kept here so it stays available to everyone. Every document can be read right on the page, or downloaded.";
+const CROSSOVERS_INTRO = "The crossover networks in Bozak loudspeakers, model by model: schematics, photos and documents, then modifications and bi-amping.";
 const DRIVERS_INTRO = "The drivers Rudy Bozak designed and built: the B-200 tweeter, the B-209 midrange and the B-199 woofer, and the versions made over the years.";
 
 export const MAX = { nav: 8, navChildren: 8, categories: 6, sections: 12, heroSlides: 4, pageSections: 20 };
@@ -132,7 +133,12 @@ export function normalizeContent(input) {
   const ac = a.contact && typeof a.contact === "object" ? a.contact : {};
   const pg = c.pages && typeof c.pages === "object" ? c.pages : {};
   const bz = c.bozak && typeof c.bozak === "object" ? c.bozak : {};
-  const versions = bz.versions && typeof bz.versions === "object" ? bz.versions : {};
+  // a text for each driver version or crossover model, by its key in the catalog
+  const texts = (map) => {
+    const m = map && typeof map === "object" ? map : {};
+    return Object.fromEntries(Object.keys(m).filter((k) => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(k) && k.length <= 40 && typeof m[k] === "string" && m[k].trim())
+      .slice(0, 80).map((k) => [k, text(m[k], 8000)]));
+  };
 
   const contactEmail = /^[^\s@<>"']+@[^\s@<>"']+\.[^\s@<>"']+$/.test(String(c.contact_email || "").trim()) ? c.contact_email.trim().slice(0, 120) : "thealexandersound@gmail.com";
 
@@ -202,13 +208,14 @@ export function normalizeContent(input) {
     },
     pages: Object.fromEntries(INFO_PAGES.map((p) => [p.key, infoPage(pg[p.key], DEFAULT_PAGES[p.key])])),
     // the Bozak archive's text (its documents are in site-data/bozak.json): the home page's title and introduction,
-    // the Drivers page's introduction, and each driver version's text, by its key in the catalog
+    // the Crossovers and Drivers pages' introductions, and each crossover model's and driver version's text
     bozak: {
       title: str(bz.title, 80, "The Bozak Archive"),
       intro: typeof bz.intro === "string" ? text(bz.intro, 3000) : BOZAK_INTRO,
+      crossovers_intro: typeof bz.crossovers_intro === "string" ? text(bz.crossovers_intro, 3000) : CROSSOVERS_INTRO,
       drivers_intro: typeof bz.drivers_intro === "string" ? text(bz.drivers_intro, 3000) : DRIVERS_INTRO,
-      versions: Object.fromEntries(Object.keys(versions).filter((k) => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(k) && k.length <= 40 && typeof versions[k] === "string" && versions[k].trim())
-        .slice(0, 80).map((k) => [k, text(versions[k], 8000)]))
+      crossovers: texts(bz.crossovers),
+      versions: texts(bz.versions)
     }
   };
 }

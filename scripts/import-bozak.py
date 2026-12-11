@@ -82,6 +82,48 @@ EXCLUDE = {
     "Technical Information/Crossover Networks Active or Passive/N103/TopView_N103.jpg",  # same picture as SidebySide
 }
 
+# Entries taken out of the archive on purpose, by their source (a file, or a photo set's folder or name prefix).
+REMOVED = {
+    "Technical Information/1967 Damping Debate.pdf",
+    "Technical Information/1975 Damping Damping Factor and Damn Nonsense Floyd Toole.pdf",
+    "Technical Information/_Grouplbs_Bozak&McIntosh_System.pdf",
+    "Technical Information/mc7200perfcharts",
+    "Technical Information/Biamping/Bi-Amp Switching.jpg",
+    "Technical Information/Biamping/Judy_Biamped_B410_B4000_Hookup.pdf",
+    "Technical Information/Biamping/Bi-amp_B-4000.pdf",
+    "Technical Information/Biamping/Bi Amp N106B.pdf",
+    "Technical Information/Biamping/Convertible bi-singlewiring diagram.pdf",
+    "Technical Information/Biamping/BozakSingle_BiampTerms&#39;78.jpg",
+    "Technical Information/Building Plans/Grill Cloth Replacement.pdf",
+    "Technical Information/Crossover Networks Active or Passive/misc/n_a.jpg",
+    "Technical Information/Crossover Networks Active or Passive/misc/B-4000-circuit.gif",
+    "Technical Information/Crossover Networks Active or Passive/misc/1970s_BozakMultipleTerminal.pdf",
+    "Technical Information/Crossover Networks Active or Passive/N107/Convertible N107T.pdf",
+    "Technical Information/Crossover Networks Active or Passive/misc/IMG_1104.png",
+}
+
+# The Crossovers page: the crossover documents and photos, by model, instead of in the Technical Library. Each model
+# names its entries by their source (a file, or a photo set's folder or name prefix); an entry can be under several.
+# Its documents (PDFs) keep a page of their own; its pictures and photo sets are shown on the Crossovers page.
+_C = "Technical Information/Crossover Networks Active or Passive/"
+CROSSOVERS = [
+    {"key": "networks", "title": "Crossover networks", "models": [
+        ("n-101", "N-101", [_C + "N101/N101.jpg"]),
+        ("n-102", "N-102", [_C + "N102"]),
+        ("n-103", "N-103", [_C + "N103"]),
+        ("n-104", "N-104", [_C + "N104/N-104 & N-107 Crossover Refresh.pdf", "Technical Information/N-104T+Symphony+Visual+Layout+for+POST.jpg", _C + "N104"]),
+        ("n-105", "N-105", [_C + "N105"]),
+        ("n-106", "N-106", [_C + "N106/N-106A Schematic.pdf", _C + "N106"]),
+        ("n-107", "N-107", [_C + "N104/N-104 & N-107 Crossover Refresh.pdf", _C + "N107"]),
+        ("n-10102", "N-10102", [_C + "N10102/Bozak N-10102 Crossover.pdf", _C + "N10102"]),
+        ("symphony", "Symphony network", [_C + "misc/Symphony-p"])]},
+    {"key": "more", "title": "Modifications and more", "models": [
+        ("tobin", "Tobin modification", [_C + "Tobin"]),
+        ("e-4000-brightness", "E-4000 brightness control", [_C + "misc/Bozak+E-4000+BrightnessControl.jpg"]),
+        ("bi-amping", "Bi-amping", [_C + "misc/BozakOriginalBiTerm.jpg", _C + "misc/passive-biamp-configw.jpg"]),
+        ("design", "Crossover design", [_C + "misc/PassiveCrossoversMadeEasy.pdf"])]},
+]
+
 # Titles and dates the file names do not give well. Keyed by the path under the source folder.
 OVERRIDES = {
     "Brochures/1950-59/1949 First Bozak Published Brochure.jpg": {"title": "The first Bozak catalog"},
@@ -426,6 +468,8 @@ def main():
             entry["type"] = "pdf" if kind == "pdf" else "image"
             items.append(entry)
 
+    items = [item for item in items if item["source"] not in REMOVED]
+
     # hand edits in the catalog win; slugs are fixed once given
     for item in items:
         prev = kept.get(item["source"])
@@ -433,6 +477,18 @@ def main():
             for field in ("title", "year", "date", "decade", "topic", "description", "slug"):
                 if field in prev:
                     item[field] = prev[field]
+
+    # crossover entries go to the Crossovers page, under their models (in the order CROSSOVERS gives them)
+    for item in items:
+        models = [m[0] for family in CROSSOVERS for m in family["models"] if item["source"] in m[2]]
+        if models:
+            item.update(collection="crossovers", models=models, topic="")
+        elif item["topic"] == "Crossovers":
+            print("  ! Not on the Crossovers page (add it to CROSSOVERS): " + item["source"])
+    order = {}
+    for src in (src for family in CROSSOVERS for m in family["models"] for src in m[2]):
+        order.setdefault(src, len(order))
+    items.sort(key=lambda i: order.get(i["source"], -1) if i["collection"] == "crossovers" else -1)
     used = {}
     for item in items:
         taken = used.setdefault(item["collection"], set())
@@ -524,7 +580,8 @@ def main():
     make_banner(out_items)
     prune(out_items, drivers)
 
-    CATALOG.write_text(json.dumps({"items": out_items, "drivers": drivers}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    crossovers = [{"key": f["key"], "title": f["title"], "models": [{"key": k, "title": t} for k, t, _ in f["models"]]} for f in CROSSOVERS]
+    CATALOG.write_text(json.dumps({"items": out_items, "drivers": drivers, "crossovers": crossovers}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     total = sum(i["bytes"] for i in out_items)
     print("Imported", len(out_items), "entries,", round(total / 1048576, 1), "MB, and",
           sum(len(v["pictures"]) for f in drivers for v in f["versions"]), "driver pictures. Catalog:", CATALOG.relative_to(REPO))

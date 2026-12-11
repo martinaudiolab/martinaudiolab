@@ -1256,42 +1256,6 @@
     },
     {
       "collection": "library",
-      "title": "Damping Debate",
-      "year": 1967,
-      "date": "1967",
-      "decade": "1960s",
-      "topic": "Articles & papers",
-      "description": "",
-      "source": "Technical Information/1967 Damping Debate.pdf",
-      "type": "pdf",
-      "slug": "1967-damping-debate",
-      "file": "bozak/files/library/1967-damping-debate.pdf",
-      "pages": 3,
-      "bytes": 2093567,
-      "width": 1471,
-      "height": 968,
-      "thumb": "images/bozak/library/1967-damping-debate.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Damping, Damping Factor and Damn Nonsense (Floyd Toole)",
-      "year": 1975,
-      "date": "1975",
-      "decade": "1970s",
-      "topic": "Articles & papers",
-      "description": "",
-      "source": "Technical Information/1975 Damping Damping Factor and Damn Nonsense Floyd Toole.pdf",
-      "type": "pdf",
-      "slug": "1975-damping-damping-factor-and-damn-nonsense-floyd-toole",
-      "file": "bozak/files/library/1975-damping-damping-factor-and-damn-nonsense-floyd-toole.pdf",
-      "pages": 2,
-      "bytes": 1357441,
-      "width": 612,
-      "height": 792,
-      "thumb": "images/bozak/library/1975-damping-damping-factor-and-damn-nonsense-floyd-toole.jpg"
-    },
-    {
-      "collection": "library",
       "title": "Round Bozak Cabinet",
       "year": null,
       "date": "",
@@ -1381,24 +1345,6 @@
     },
     {
       "collection": "library",
-      "title": "A Bozak and McIntosh System",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Articles & papers",
-      "description": "",
-      "source": "Technical Information/_Grouplbs_Bozak&McIntosh_System.pdf",
-      "type": "pdf",
-      "slug": "a-bozak-and-mcintosh-system",
-      "file": "bozak/files/library/a-bozak-and-mcintosh-system.pdf",
-      "pages": 4,
-      "bytes": 349900,
-      "width": 612,
-      "height": 792,
-      "thumb": "images/bozak/library/a-bozak-and-mcintosh-system.jpg"
-    },
-    {
-      "collection": "library",
       "title": "B-4000 Review",
       "year": null,
       "date": "",
@@ -1416,59 +1362,6 @@
     },
     {
       "collection": "library",
-      "title": "Bi-amping the N-106B",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Bi-amping",
-      "description": "",
-      "source": "Technical Information/Biamping/Bi Amp N106B.pdf",
-      "type": "pdf",
-      "slug": "bi-amping-the-n-106b",
-      "file": "bozak/files/library/bi-amping-the-n-106b.pdf",
-      "pages": 1,
-      "bytes": 217112,
-      "width": 612,
-      "height": 792,
-      "thumb": "images/bozak/library/bi-amping-the-n-106b.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Bi-Amp Switching",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Bi-amping",
-      "description": "",
-      "source": "Technical Information/Biamping/Bi-Amp Switching.jpg",
-      "type": "image",
-      "slug": "bi-amp-switching",
-      "file": "bozak/files/library/bi-amp-switching.jpg",
-      "bytes": 83631,
-      "width": 815,
-      "height": 1049,
-      "thumb": "images/bozak/library/bi-amp-switching.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Bi-amping the B-4000",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Bi-amping",
-      "description": "",
-      "source": "Technical Information/Biamping/Bi-amp_B-4000.pdf",
-      "type": "pdf",
-      "slug": "bi-amping-the-b-4000",
-      "file": "bozak/files/library/bi-amping-the-b-4000.pdf",
-      "pages": 2,
-      "bytes": 1458524,
-      "width": 792,
-      "height": 612,
-      "thumb": "images/bozak/library/bi-amping-the-b-4000.jpg"
-    },
-    {
-      "collection": "library",
       "title": "Original Single and Bi-amp Terminals",
       "year": null,
       "date": "",
@@ -1483,59 +1376,6 @@
       "width": 800,
       "height": 600,
       "thumb": "images/bozak/library/original-single-and-bi-amp-terminals.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Single and Bi-amp Terminals, 1978",
-      "year": 1978,
-      "date": "1978",
-      "decade": "1970s",
-      "topic": "Bi-amping",
-      "description": "",
-      "source": "Technical Information/Biamping/BozakSingle_BiampTerms&#39;78.jpg",
-      "type": "image",
-      "slug": "single-and-bi-amp-terminals-1978",
-      "file": "bozak/files/library/single-and-bi-amp-terminals-1978.jpg",
-      "bytes": 52281,
-      "width": 450,
-      "height": 600,
-      "thumb": "images/bozak/library/single-and-bi-amp-terminals-1978.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Convertible Bi-amp and Single Wiring Diagram",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Bi-amping",
-      "description": "",
-      "source": "Technical Information/Biamping/Convertible bi-singlewiring diagram.pdf",
-      "type": "pdf",
-      "slug": "convertible-bi-amp-and-single-wiring-diagram",
-      "file": "bozak/files/library/convertible-bi-amp-and-single-wiring-diagram.pdf",
-      "pages": 1,
-      "bytes": 229585,
-      "width": 792,
-      "height": 612,
-      "thumb": "images/bozak/library/convertible-bi-amp-and-single-wiring-diagram.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Bi-amped B-410 and B-4000 Hookup",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Bi-amping",
-      "description": "",
-      "source": "Technical Information/Biamping/Judy_Biamped_B410_B4000_Hookup.pdf",
-      "type": "pdf",
-      "slug": "bi-amped-b-410-and-b-4000-hookup",
-      "file": "bozak/files/library/bi-amped-b-410-and-b-4000-hookup.pdf",
-      "pages": 1,
-      "bytes": 264126,
-      "width": 612,
-      "height": 792,
-      "thumb": "images/bozak/library/bi-amped-b-410-and-b-4000-hookup.jpg"
     },
     {
       "collection": "library",
@@ -1842,911 +1682,6 @@
     },
     {
       "collection": "library",
-      "title": "Grill Cloth Replacement",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Building plans",
-      "description": "",
-      "source": "Technical Information/Building Plans/Grill Cloth Replacement.pdf",
-      "type": "pdf",
-      "slug": "grill-cloth-replacement",
-      "file": "bozak/files/library/grill-cloth-replacement.pdf",
-      "pages": 1,
-      "bytes": 190714,
-      "width": 612,
-      "height": 792,
-      "thumb": "images/bozak/library/grill-cloth-replacement.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Bozak Multiple Terminals",
-      "year": 1970,
-      "date": "1970s",
-      "decade": "1970s",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/misc/1970s_BozakMultipleTerminal.pdf",
-      "type": "pdf",
-      "slug": "1970s-bozak-multiple-terminals",
-      "file": "bozak/files/library/1970s-bozak-multiple-terminals.pdf",
-      "pages": 2,
-      "bytes": 1093207,
-      "width": 612,
-      "height": 792,
-      "thumb": "images/bozak/library/1970s-bozak-multiple-terminals.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "B-4000 Crossover Circuit",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/misc/B-4000-circuit.gif",
-      "type": "image",
-      "slug": "b-4000-crossover-circuit",
-      "file": "bozak/files/library/b-4000-crossover-circuit.png",
-      "bytes": 125600,
-      "width": 1024,
-      "height": 768,
-      "thumb": "images/bozak/library/b-4000-crossover-circuit.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "E-4000 Brightness Control",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/misc/Bozak+E-4000+BrightnessControl.jpg",
-      "type": "image",
-      "slug": "e-4000-brightness-control",
-      "file": "bozak/files/library/e-4000-brightness-control.jpg",
-      "bytes": 367892,
-      "width": 1225,
-      "height": 1585,
-      "thumb": "images/bozak/library/e-4000-brightness-control.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Original Bi-amp Terminals",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/misc/BozakOriginalBiTerm.jpg",
-      "type": "image",
-      "slug": "original-bi-amp-terminals",
-      "file": "bozak/files/library/original-bi-amp-terminals.jpg",
-      "bytes": 119339,
-      "width": 800,
-      "height": 600,
-      "thumb": "images/bozak/library/original-bi-amp-terminals.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Horizontal 2-Way Bi-amping with the N-107T",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/misc/IMG_1104.png",
-      "type": "image",
-      "slug": "horizontal-2-way-bi-amping-with-the-n-107t",
-      "file": "bozak/files/library/horizontal-2-way-bi-amping-with-the-n-107t.png",
-      "bytes": 484568,
-      "width": 2048,
-      "height": 1536,
-      "thumb": "images/bozak/library/horizontal-2-way-bi-amping-with-the-n-107t.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "B-301A Tempo Crossover",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/misc/n_a.jpg",
-      "type": "image",
-      "slug": "b-301a-tempo-crossover",
-      "file": "bozak/files/library/b-301a-tempo-crossover.jpg",
-      "bytes": 113760,
-      "width": 800,
-      "height": 559,
-      "thumb": "images/bozak/library/b-301a-tempo-crossover.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Passive Bi-amp Configuration",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/misc/passive-biamp-configw.jpg",
-      "type": "image",
-      "slug": "passive-bi-amp-configuration",
-      "file": "bozak/files/library/passive-bi-amp-configuration.jpg",
-      "bytes": 287287,
-      "width": 1274,
-      "height": 1453,
-      "thumb": "images/bozak/library/passive-bi-amp-configuration.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Passive Crossovers Made Easy",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/misc/PassiveCrossoversMadeEasy.pdf",
-      "type": "pdf",
-      "slug": "passive-crossovers-made-easy",
-      "file": "bozak/files/library/passive-crossovers-made-easy.pdf",
-      "pages": 17,
-      "bytes": 256042,
-      "width": 612,
-      "height": 792,
-      "thumb": "images/bozak/library/passive-crossovers-made-easy.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Symphony crossover network",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/misc/Symphony-p",
-      "type": "gallery",
-      "slug": "symphony-crossover-network",
-      "pictures": [
-        {
-          "file": "bozak/files/library/symphony-crossover-network/1.png",
-          "thumb": "images/bozak/library/symphony-crossover-network/1.jpg",
-          "width": 612,
-          "height": 795,
-          "source": "Technical Information/Crossover Networks Active or Passive/misc/Symphony-p1.gif"
-        },
-        {
-          "file": "bozak/files/library/symphony-crossover-network/2.png",
-          "thumb": "images/bozak/library/symphony-crossover-network/2.jpg",
-          "width": 612,
-          "height": 791,
-          "source": "Technical Information/Crossover Networks Active or Passive/misc/Symphony-p2.gif"
-        },
-        {
-          "file": "bozak/files/library/symphony-crossover-network/3.png",
-          "thumb": "images/bozak/library/symphony-crossover-network/3.jpg",
-          "width": 612,
-          "height": 791,
-          "source": "Technical Information/Crossover Networks Active or Passive/misc/Symphony-p3.gif"
-        }
-      ],
-      "bytes": 764549,
-      "thumb": "images/bozak/library/symphony-crossover-network.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "N-10102 Crossover",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/N10102/Bozak N-10102 Crossover.pdf",
-      "type": "pdf",
-      "slug": "n-10102-crossover",
-      "file": "bozak/files/library/n-10102-crossover.pdf",
-      "pages": 2,
-      "bytes": 2957913,
-      "width": 612,
-      "height": 792,
-      "thumb": "images/bozak/library/n-10102-crossover.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "N-10102 crossover photos",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/N10102",
-      "type": "gallery",
-      "slug": "n-10102-crossover-photos",
-      "pictures": [
-        {
-          "file": "bozak/files/library/n-10102-crossover-photos/1.jpg",
-          "thumb": "images/bozak/library/n-10102-crossover-photos/1.jpg",
-          "width": 253,
-          "height": 450,
-          "source": "Technical Information/Crossover Networks Active or Passive/N10102/Bozak+2.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-10102-crossover-photos/2.jpg",
-          "thumb": "images/bozak/library/n-10102-crossover-photos/2.jpg",
-          "width": 1674,
-          "height": 2204,
-          "source": "Technical Information/Crossover Networks Active or Passive/N10102/N10102.jpg"
-        }
-      ],
-      "bytes": 1035531,
-      "thumb": "images/bozak/library/n-10102-crossover-photos.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "N-101 Crossover",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/N101/N101.jpg",
-      "type": "image",
-      "slug": "n-101-crossover",
-      "file": "bozak/files/library/n-101-crossover.jpg",
-      "bytes": 346302,
-      "width": 1667,
-      "height": 1884,
-      "thumb": "images/bozak/library/n-101-crossover.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "N-102 crossover photos",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/N102",
-      "type": "gallery",
-      "slug": "n-102-crossover-photos",
-      "pictures": [
-        {
-          "file": "bozak/files/library/n-102-crossover-photos/1.jpg",
-          "thumb": "images/bozak/library/n-102-crossover-photos/1.jpg",
-          "width": 2000,
-          "height": 1517,
-          "source": "Technical Information/Crossover Networks Active or Passive/N102/N-102T_800_2500.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-102-crossover-photos/2.jpg",
-          "thumb": "images/bozak/library/n-102-crossover-photos/2.jpg",
-          "width": 1694,
-          "height": 2281,
-          "source": "Technical Information/Crossover Networks Active or Passive/N102/N102.jpg"
-        }
-      ],
-      "bytes": 744776,
-      "thumb": "images/bozak/library/n-102-crossover-photos.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "N-103 crossover photos",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/N103",
-      "type": "gallery",
-      "slug": "n-103-crossover-photos",
-      "pictures": [
-        {
-          "file": "bozak/files/library/n-103-crossover-photos/1.jpg",
-          "thumb": "images/bozak/library/n-103-crossover-photos/1.jpg",
-          "width": 2560,
-          "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N103/LargeCoil_Dimension1.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-103-crossover-photos/2.jpg",
-          "thumb": "images/bozak/library/n-103-crossover-photos/2.jpg",
-          "width": 2560,
-          "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N103/LargeCoil_Dimension2.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-103-crossover-photos/3.jpg",
-          "thumb": "images/bozak/library/n-103-crossover-photos/3.jpg",
-          "width": 1500,
-          "height": 1125,
-          "source": "Technical Information/Crossover Networks Active or Passive/N103/N-103T_400_2500hz.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-103-crossover-photos/4.jpg",
-          "thumb": "images/bozak/library/n-103-crossover-photos/4.jpg",
-          "width": 2560,
-          "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N103/N103_6mH_Coil.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-103-crossover-photos/5.jpg",
-          "thumb": "images/bozak/library/n-103-crossover-photos/5.jpg",
-          "width": 2560,
-          "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N103/N103_Caps.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-103-crossover-photos/6.jpg",
-          "thumb": "images/bozak/library/n-103-crossover-photos/6.jpg",
-          "width": 2560,
-          "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N103/N103_Factory.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-103-crossover-photos/7.jpg",
-          "thumb": "images/bozak/library/n-103-crossover-photos/7.jpg",
-          "width": 2560,
-          "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N103/SidebySide.jpg"
-        }
-      ],
-      "bytes": 3800745,
-      "thumb": "images/bozak/library/n-103-crossover-photos.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "N-104 crossover photos",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/N104",
-      "type": "gallery",
-      "slug": "n-104-crossover-photos",
-      "pictures": [
-        {
-          "file": "bozak/files/library/n-104-crossover-photos/1.jpg",
-          "thumb": "images/bozak/library/n-104-crossover-photos/1.jpg",
-          "width": 2250,
-          "height": 3000,
-          "source": "Technical Information/Crossover Networks Active or Passive/N104/IMG_0540.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-104-crossover-photos/2.jpg",
-          "thumb": "images/bozak/library/n-104-crossover-photos/2.jpg",
-          "width": 2560,
-          "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N104/Judy_N-104_7409Topview.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-104-crossover-photos/3.jpg",
-          "thumb": "images/bozak/library/n-104-crossover-photos/3.jpg",
-          "width": 2560,
-          "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N104/Judy_N-104inputside.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-104-crossover-photos/4.jpg",
-          "thumb": "images/bozak/library/n-104-crossover-photos/4.jpg",
-          "width": 2560,
-          "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N104/JudyN104outputside.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-104-crossover-photos/5.jpg",
-          "thumb": "images/bozak/library/n-104-crossover-photos/5.jpg",
-          "width": 400,
-          "height": 300,
-          "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104_1.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-104-crossover-photos/6.jpg",
-          "thumb": "images/bozak/library/n-104-crossover-photos/6.jpg",
-          "width": 512,
-          "height": 510,
-          "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104T.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-104-crossover-photos/7.jpg",
-          "thumb": "images/bozak/library/n-104-crossover-photos/7.jpg",
-          "width": 1212,
-          "height": 923,
-          "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104T Photo.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-104-crossover-photos/8.jpg",
-          "thumb": "images/bozak/library/n-104-crossover-photos/8.jpg",
-          "width": 400,
-          "height": 300,
-          "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104topview.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-104-crossover-photos/9.jpg",
-          "thumb": "images/bozak/library/n-104-crossover-photos/9.jpg",
-          "width": 1638,
-          "height": 1968,
-          "source": "Technical Information/Crossover Networks Active or Passive/N104/N104.jpg"
-        }
-      ],
-      "bytes": 3018861,
-      "thumb": "images/bozak/library/n-104-crossover-photos.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "N-104 and N-107 Crossover Refresh",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104 & N-107 Crossover Refresh.pdf",
-      "type": "pdf",
-      "slug": "n-104-and-n-107-crossover-refresh",
-      "file": "bozak/files/library/n-104-and-n-107-crossover-refresh.pdf",
-      "pages": 6,
-      "bytes": 820141,
-      "width": 612,
-      "height": 792,
-      "thumb": "images/bozak/library/n-104-and-n-107-crossover-refresh.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "N-105 crossover photos and schematics",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/N105",
-      "type": "gallery",
-      "slug": "n-105-crossover-photos-and-schematics",
-      "pictures": [
-        {
-          "file": "bozak/files/library/n-105-crossover-photos-and-schematics/1.jpg",
-          "thumb": "images/bozak/library/n-105-crossover-photos-and-schematics/1.jpg",
-          "width": 1488,
-          "height": 2240,
-          "source": "Technical Information/Crossover Networks Active or Passive/N105/InsideN105Cap+Box+.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-105-crossover-photos-and-schematics/2.jpg",
-          "thumb": "images/bozak/library/n-105-crossover-photos-and-schematics/2.jpg",
-          "width": 2560,
-          "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N105/Judy&#39;sOrigN105XO.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-105-crossover-photos-and-schematics/3.jpg",
-          "thumb": "images/bozak/library/n-105-crossover-photos-and-schematics/3.jpg",
-          "width": 1699,
-          "height": 2237,
-          "source": "Technical Information/Crossover Networks Active or Passive/N105/N-105 Schematic 1964.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-105-crossover-photos-and-schematics/4.jpg",
-          "thumb": "images/bozak/library/n-105-crossover-photos-and-schematics/4.jpg",
-          "width": 1600,
-          "height": 1066,
-          "source": "Technical Information/Crossover Networks Active or Passive/N105/N105_200_1500_XO.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-105-crossover-photos-and-schematics/5.jpg",
-          "thumb": "images/bozak/library/n-105-crossover-photos-and-schematics/5.jpg",
-          "width": 1500,
-          "height": 1125,
-          "source": "Technical Information/Crossover Networks Active or Passive/N105/N105A_Factoryw.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-105-crossover-photos-and-schematics/6.jpg",
-          "thumb": "images/bozak/library/n-105-crossover-photos-and-schematics/6.jpg",
-          "width": 2560,
-          "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N105/N105A_resistorsw.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-105-crossover-photos-and-schematics/7.jpg",
-          "thumb": "images/bozak/library/n-105-crossover-photos-and-schematics/7.jpg",
-          "width": 1488,
-          "height": 2240,
-          "source": "Technical Information/Crossover Networks Active or Passive/N105/N105sideviewcapbox.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-105-crossover-photos-and-schematics/8.jpg",
-          "thumb": "images/bozak/library/n-105-crossover-photos-and-schematics/8.jpg",
-          "width": 2318,
-          "height": 3000,
-          "source": "Technical Information/Crossover Networks Active or Passive/N105/N105Tobinschem.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-105-crossover-photos-and-schematics/9.jpg",
-          "thumb": "images/bozak/library/n-105-crossover-photos-and-schematics/9.jpg",
-          "width": 2240,
-          "height": 1488,
-          "source": "Technical Information/Crossover Networks Active or Passive/N105/TopviewN105capboxw.jpg"
-        }
-      ],
-      "bytes": 4492947,
-      "thumb": "images/bozak/library/n-105-crossover-photos-and-schematics.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "N-106 crossover photos and schematics",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/N106",
-      "type": "gallery",
-      "slug": "n-106-crossover-photos-and-schematics",
-      "pictures": [
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/1.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/1.jpg",
-          "width": 400,
-          "height": 300,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/c0_1.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/2.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/2.jpg",
-          "width": 860,
-          "height": 1279,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/DSCN0843.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/3.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/3.jpg",
-          "width": 1279,
-          "height": 754,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/DSCN0844.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/4.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/4.jpg",
-          "width": 1278,
-          "height": 936,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/DSCN0845.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/5.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/5.jpg",
-          "width": 1279,
-          "height": 776,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/DSCN0846.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/6.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/6.jpg",
-          "width": 1279,
-          "height": 1278,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/DSCN0848.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/7.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/7.jpg",
-          "width": 2250,
-          "height": 3000,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/IMG_20180104_215900.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/8.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/8.jpg",
-          "width": 800,
-          "height": 600,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/jumper+panel.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/9.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/9.jpg",
-          "width": 1151,
-          "height": 548,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106_CapRefresh.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/10.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/10.jpg",
-          "width": 1605,
-          "height": 2154,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106_litw.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/11.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/11.jpg",
-          "width": 1690,
-          "height": 2043,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106_Schemw.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/12.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/12.jpg",
-          "width": 3000,
-          "height": 1995,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106c.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/13.png",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/13.jpg",
-          "width": 3000,
-          "height": 2265,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106c+bit+map.bmp"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/14.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/14.jpg",
-          "width": 2040,
-          "height": 1540,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106C-tjm-rwb-MOD.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/15.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/15.jpg",
-          "width": 3000,
-          "height": 1995,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106C_Photo.JPG"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/16.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/16.jpg",
-          "width": 3000,
-          "height": 2265,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106C_Schematic.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/17.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/17.jpg",
-          "width": 400,
-          "height": 300,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/n10625kfnt.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/18.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/18.jpg",
-          "width": 400,
-          "height": 300,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/n106400fnt.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-106-crossover-photos-and-schematics/19.jpg",
-          "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics/19.jpg",
-          "width": 1279,
-          "height": 1001,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/N106B+.jpg"
-        }
-      ],
-      "bytes": 5278911,
-      "thumb": "images/bozak/library/n-106-crossover-photos-and-schematics.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "N-106A Schematic",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106A Schematic.pdf",
-      "type": "pdf",
-      "slug": "n-106a-schematic",
-      "file": "bozak/files/library/n-106a-schematic.pdf",
-      "pages": 1,
-      "bytes": 1970233,
-      "width": 612,
-      "height": 792,
-      "thumb": "images/bozak/library/n-106a-schematic.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Convertible N-107T",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/N107/Convertible N107T.pdf",
-      "type": "pdf",
-      "slug": "convertible-n-107t",
-      "file": "bozak/files/library/convertible-n-107t.pdf",
-      "pages": 1,
-      "bytes": 3292898,
-      "width": 792,
-      "height": 612,
-      "thumb": "images/bozak/library/convertible-n-107t.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "N-107 crossover photos",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/N107",
-      "type": "gallery",
-      "slug": "n-107-crossover-photos",
-      "pictures": [
-        {
-          "file": "bozak/files/library/n-107-crossover-photos/1.jpg",
-          "thumb": "images/bozak/library/n-107-crossover-photos/1.jpg",
-          "width": 2200,
-          "height": 1319,
-          "source": "Technical Information/Crossover Networks Active or Passive/N107/Judy&#39;s N-107T&#39;s.jpg"
-        },
-        {
-          "file": "bozak/files/library/n-107-crossover-photos/2.jpg",
-          "thumb": "images/bozak/library/n-107-crossover-photos/2.jpg",
-          "width": 1483,
-          "height": 1395,
-          "source": "Technical Information/Crossover Networks Active or Passive/N107/Judy(N107_&#39;77).jpg"
-        },
-        {
-          "file": "bozak/files/library/n-107-crossover-photos/3.jpg",
-          "thumb": "images/bozak/library/n-107-crossover-photos/3.jpg",
-          "width": 459,
-          "height": 576,
-          "source": "Technical Information/Crossover Networks Active or Passive/N107/N107A.jpg"
-        }
-      ],
-      "bytes": 791191,
-      "thumb": "images/bozak/library/n-107-crossover-photos.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Tobin crossover modification",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Crossovers",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/Tobin",
-      "type": "gallery",
-      "slug": "tobin-crossover-modification",
-      "pictures": [
-        {
-          "file": "bozak/files/library/tobin-crossover-modification/1.jpg",
-          "thumb": "images/bozak/library/tobin-crossover-modification/1.jpg",
-          "width": 512,
-          "height": 510,
-          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/Bozak-Tobin Crossover Schematic for B-302A.jpg"
-        },
-        {
-          "file": "bozak/files/library/tobin-crossover-modification/2.jpg",
-          "thumb": "images/bozak/library/tobin-crossover-modification/2.jpg",
-          "width": 800,
-          "height": 600,
-          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/N10102T+back.jpg"
-        },
-        {
-          "file": "bozak/files/library/tobin-crossover-modification/3.jpg",
-          "thumb": "images/bozak/library/tobin-crossover-modification/3.jpg",
-          "width": 800,
-          "height": 600,
-          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/N10102T+right.jpg"
-        },
-        {
-          "file": "bozak/files/library/tobin-crossover-modification/4.jpg",
-          "thumb": "images/bozak/library/tobin-crossover-modification/4.jpg",
-          "width": 612,
-          "height": 788,
-          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/N10102T+schematic.jpg"
-        },
-        {
-          "file": "bozak/files/library/tobin-crossover-modification/5.jpg",
-          "thumb": "images/bozak/library/tobin-crossover-modification/5.jpg",
-          "width": 1280,
-          "height": 960,
-          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/Network with Tobin Mod.jpg"
-        },
-        {
-          "file": "bozak/files/library/tobin-crossover-modification/6.jpg",
-          "thumb": "images/bozak/library/tobin-crossover-modification/6.jpg",
-          "width": 1280,
-          "height": 960,
-          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/Network with Tobin Mod Closeup.jpg"
-        },
-        {
-          "file": "bozak/files/library/tobin-crossover-modification/7.jpg",
-          "thumb": "images/bozak/library/tobin-crossover-modification/7.jpg",
-          "width": 595,
-          "height": 500,
-          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/Pat+Tobin+10102T+.jpg"
-        },
-        {
-          "file": "bozak/files/library/tobin-crossover-modification/8.jpg",
-          "thumb": "images/bozak/library/tobin-crossover-modification/8.jpg",
-          "width": 1280,
-          "height": 960,
-          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/Tobin Modified Crossover Network Wired in Place - View #2.jpg"
-        },
-        {
-          "file": "bozak/files/library/tobin-crossover-modification/9.jpg",
-          "thumb": "images/bozak/library/tobin-crossover-modification/9.jpg",
-          "width": 720,
-          "height": 763,
-          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/TobinBuild1.jpg"
-        },
-        {
-          "file": "bozak/files/library/tobin-crossover-modification/10.jpg",
-          "thumb": "images/bozak/library/tobin-crossover-modification/10.jpg",
-          "width": 720,
-          "height": 795,
-          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/TobinBuild2.jpg"
-        },
-        {
-          "file": "bozak/files/library/tobin-crossover-modification/11.jpg",
-          "thumb": "images/bozak/library/tobin-crossover-modification/11.jpg",
-          "width": 711,
-          "height": 900,
-          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/TobinBuild3.jpg"
-        },
-        {
-          "file": "bozak/files/library/tobin-crossover-modification/12.jpg",
-          "thumb": "images/bozak/library/tobin-crossover-modification/12.jpg",
-          "width": 718,
-          "height": 900,
-          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/TobinBuild4.jpg"
-        },
-        {
-          "file": "bozak/files/library/tobin-crossover-modification/13.jpg",
-          "thumb": "images/bozak/library/tobin-crossover-modification/13.jpg",
-          "width": 720,
-          "height": 664,
-          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/TobinBuild5.jpg"
-        }
-      ],
-      "bytes": 1495992,
-      "thumb": "images/bozak/library/tobin-crossover-modification.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "McIntosh MC7200 performance charts",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Articles & papers",
-      "description": "",
-      "source": "Technical Information/mc7200perfcharts",
-      "type": "gallery",
-      "slug": "mcintosh-mc7200-performance-charts",
-      "pictures": [
-        {
-          "file": "bozak/files/library/mcintosh-mc7200-performance-charts/1.jpg",
-          "thumb": "images/bozak/library/mcintosh-mc7200-performance-charts/1.jpg",
-          "width": 1701,
-          "height": 2109,
-          "source": "Technical Information/mc7200perfcharts1.jpg"
-        },
-        {
-          "file": "bozak/files/library/mcintosh-mc7200-performance-charts/2.jpg",
-          "thumb": "images/bozak/library/mcintosh-mc7200-performance-charts/2.jpg",
-          "width": 1701,
-          "height": 2204,
-          "source": "Technical Information/mc7200perfcharts2.jpg"
-        }
-      ],
-      "bytes": 549626,
-      "thumb": "images/bozak/library/mcintosh-mc7200-performance-charts.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "N-104T Symphony Layout",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Articles & papers",
-      "description": "",
-      "source": "Technical Information/N-104T+Symphony+Visual+Layout+for+POST.jpg",
-      "type": "image",
-      "slug": "n-104t-symphony-layout",
-      "file": "bozak/files/library/n-104t-symphony-layout.jpg",
-      "bytes": 404722,
-      "width": 1726,
-      "height": 2395,
-      "thumb": "images/bozak/library/n-104t-symphony-layout.jpg"
-    },
-    {
-      "collection": "library",
       "title": "U.S. Patent 2,563,452: Loudspeaker Unit",
       "year": 1951,
       "date": "1951",
@@ -2924,6 +1859,831 @@
       "width": 1275,
       "height": 1650,
       "thumb": "images/bozak/library/1978-time-delay-and-concert-hall-sound.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "N-101 Crossover",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/N101/N101.jpg",
+      "type": "image",
+      "slug": "n-101-crossover",
+      "models": [
+        "n-101"
+      ],
+      "file": "bozak/files/crossovers/n-101-crossover.jpg",
+      "bytes": 346302,
+      "width": 1667,
+      "height": 1884,
+      "thumb": "images/bozak/crossovers/n-101-crossover.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "N-102 crossover photos",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/N102",
+      "type": "gallery",
+      "slug": "n-102-crossover-photos",
+      "models": [
+        "n-102"
+      ],
+      "pictures": [
+        {
+          "file": "bozak/files/crossovers/n-102-crossover-photos/1.jpg",
+          "thumb": "images/bozak/crossovers/n-102-crossover-photos/1.jpg",
+          "width": 2000,
+          "height": 1517,
+          "source": "Technical Information/Crossover Networks Active or Passive/N102/N-102T_800_2500.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-102-crossover-photos/2.jpg",
+          "thumb": "images/bozak/crossovers/n-102-crossover-photos/2.jpg",
+          "width": 1694,
+          "height": 2281,
+          "source": "Technical Information/Crossover Networks Active or Passive/N102/N102.jpg"
+        }
+      ],
+      "bytes": 744776,
+      "thumb": "images/bozak/crossovers/n-102-crossover-photos.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "N-103 crossover photos",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/N103",
+      "type": "gallery",
+      "slug": "n-103-crossover-photos",
+      "models": [
+        "n-103"
+      ],
+      "pictures": [
+        {
+          "file": "bozak/files/crossovers/n-103-crossover-photos/1.jpg",
+          "thumb": "images/bozak/crossovers/n-103-crossover-photos/1.jpg",
+          "width": 2560,
+          "height": 1920,
+          "source": "Technical Information/Crossover Networks Active or Passive/N103/LargeCoil_Dimension1.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-103-crossover-photos/2.jpg",
+          "thumb": "images/bozak/crossovers/n-103-crossover-photos/2.jpg",
+          "width": 2560,
+          "height": 1920,
+          "source": "Technical Information/Crossover Networks Active or Passive/N103/LargeCoil_Dimension2.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-103-crossover-photos/3.jpg",
+          "thumb": "images/bozak/crossovers/n-103-crossover-photos/3.jpg",
+          "width": 1500,
+          "height": 1125,
+          "source": "Technical Information/Crossover Networks Active or Passive/N103/N-103T_400_2500hz.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-103-crossover-photos/4.jpg",
+          "thumb": "images/bozak/crossovers/n-103-crossover-photos/4.jpg",
+          "width": 2560,
+          "height": 1920,
+          "source": "Technical Information/Crossover Networks Active or Passive/N103/N103_6mH_Coil.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-103-crossover-photos/5.jpg",
+          "thumb": "images/bozak/crossovers/n-103-crossover-photos/5.jpg",
+          "width": 2560,
+          "height": 1920,
+          "source": "Technical Information/Crossover Networks Active or Passive/N103/N103_Caps.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-103-crossover-photos/6.jpg",
+          "thumb": "images/bozak/crossovers/n-103-crossover-photos/6.jpg",
+          "width": 2560,
+          "height": 1920,
+          "source": "Technical Information/Crossover Networks Active or Passive/N103/N103_Factory.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-103-crossover-photos/7.jpg",
+          "thumb": "images/bozak/crossovers/n-103-crossover-photos/7.jpg",
+          "width": 2560,
+          "height": 1920,
+          "source": "Technical Information/Crossover Networks Active or Passive/N103/SidebySide.jpg"
+        }
+      ],
+      "bytes": 3800745,
+      "thumb": "images/bozak/crossovers/n-103-crossover-photos.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "N-104 and N-107 Crossover Refresh",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104 & N-107 Crossover Refresh.pdf",
+      "type": "pdf",
+      "slug": "n-104-and-n-107-crossover-refresh",
+      "models": [
+        "n-104",
+        "n-107"
+      ],
+      "file": "bozak/files/crossovers/n-104-and-n-107-crossover-refresh.pdf",
+      "pages": 6,
+      "bytes": 820141,
+      "width": 612,
+      "height": 792,
+      "thumb": "images/bozak/crossovers/n-104-and-n-107-crossover-refresh.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "N-104T Symphony Layout",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/N-104T+Symphony+Visual+Layout+for+POST.jpg",
+      "type": "image",
+      "slug": "n-104t-symphony-layout",
+      "models": [
+        "n-104"
+      ],
+      "file": "bozak/files/crossovers/n-104t-symphony-layout.jpg",
+      "bytes": 404722,
+      "width": 1726,
+      "height": 2395,
+      "thumb": "images/bozak/crossovers/n-104t-symphony-layout.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "N-104 crossover photos",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/N104",
+      "type": "gallery",
+      "slug": "n-104-crossover-photos",
+      "models": [
+        "n-104"
+      ],
+      "pictures": [
+        {
+          "file": "bozak/files/crossovers/n-104-crossover-photos/1.jpg",
+          "thumb": "images/bozak/crossovers/n-104-crossover-photos/1.jpg",
+          "width": 2250,
+          "height": 3000,
+          "source": "Technical Information/Crossover Networks Active or Passive/N104/IMG_0540.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-104-crossover-photos/2.jpg",
+          "thumb": "images/bozak/crossovers/n-104-crossover-photos/2.jpg",
+          "width": 2560,
+          "height": 1920,
+          "source": "Technical Information/Crossover Networks Active or Passive/N104/Judy_N-104_7409Topview.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-104-crossover-photos/3.jpg",
+          "thumb": "images/bozak/crossovers/n-104-crossover-photos/3.jpg",
+          "width": 2560,
+          "height": 1920,
+          "source": "Technical Information/Crossover Networks Active or Passive/N104/Judy_N-104inputside.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-104-crossover-photos/4.jpg",
+          "thumb": "images/bozak/crossovers/n-104-crossover-photos/4.jpg",
+          "width": 2560,
+          "height": 1920,
+          "source": "Technical Information/Crossover Networks Active or Passive/N104/JudyN104outputside.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-104-crossover-photos/5.jpg",
+          "thumb": "images/bozak/crossovers/n-104-crossover-photos/5.jpg",
+          "width": 400,
+          "height": 300,
+          "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104_1.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-104-crossover-photos/6.jpg",
+          "thumb": "images/bozak/crossovers/n-104-crossover-photos/6.jpg",
+          "width": 512,
+          "height": 510,
+          "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104T.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-104-crossover-photos/7.jpg",
+          "thumb": "images/bozak/crossovers/n-104-crossover-photos/7.jpg",
+          "width": 1212,
+          "height": 923,
+          "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104T Photo.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-104-crossover-photos/8.jpg",
+          "thumb": "images/bozak/crossovers/n-104-crossover-photos/8.jpg",
+          "width": 400,
+          "height": 300,
+          "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104topview.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-104-crossover-photos/9.jpg",
+          "thumb": "images/bozak/crossovers/n-104-crossover-photos/9.jpg",
+          "width": 1638,
+          "height": 1968,
+          "source": "Technical Information/Crossover Networks Active or Passive/N104/N104.jpg"
+        }
+      ],
+      "bytes": 3018861,
+      "thumb": "images/bozak/crossovers/n-104-crossover-photos.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "N-105 crossover photos and schematics",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/N105",
+      "type": "gallery",
+      "slug": "n-105-crossover-photos-and-schematics",
+      "models": [
+        "n-105"
+      ],
+      "pictures": [
+        {
+          "file": "bozak/files/crossovers/n-105-crossover-photos-and-schematics/1.jpg",
+          "thumb": "images/bozak/crossovers/n-105-crossover-photos-and-schematics/1.jpg",
+          "width": 1488,
+          "height": 2240,
+          "source": "Technical Information/Crossover Networks Active or Passive/N105/InsideN105Cap+Box+.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-105-crossover-photos-and-schematics/2.jpg",
+          "thumb": "images/bozak/crossovers/n-105-crossover-photos-and-schematics/2.jpg",
+          "width": 2560,
+          "height": 1920,
+          "source": "Technical Information/Crossover Networks Active or Passive/N105/Judy&#39;sOrigN105XO.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-105-crossover-photos-and-schematics/3.jpg",
+          "thumb": "images/bozak/crossovers/n-105-crossover-photos-and-schematics/3.jpg",
+          "width": 1699,
+          "height": 2237,
+          "source": "Technical Information/Crossover Networks Active or Passive/N105/N-105 Schematic 1964.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-105-crossover-photos-and-schematics/4.jpg",
+          "thumb": "images/bozak/crossovers/n-105-crossover-photos-and-schematics/4.jpg",
+          "width": 1600,
+          "height": 1066,
+          "source": "Technical Information/Crossover Networks Active or Passive/N105/N105_200_1500_XO.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-105-crossover-photos-and-schematics/5.jpg",
+          "thumb": "images/bozak/crossovers/n-105-crossover-photos-and-schematics/5.jpg",
+          "width": 1500,
+          "height": 1125,
+          "source": "Technical Information/Crossover Networks Active or Passive/N105/N105A_Factoryw.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-105-crossover-photos-and-schematics/6.jpg",
+          "thumb": "images/bozak/crossovers/n-105-crossover-photos-and-schematics/6.jpg",
+          "width": 2560,
+          "height": 1920,
+          "source": "Technical Information/Crossover Networks Active or Passive/N105/N105A_resistorsw.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-105-crossover-photos-and-schematics/7.jpg",
+          "thumb": "images/bozak/crossovers/n-105-crossover-photos-and-schematics/7.jpg",
+          "width": 1488,
+          "height": 2240,
+          "source": "Technical Information/Crossover Networks Active or Passive/N105/N105sideviewcapbox.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-105-crossover-photos-and-schematics/8.jpg",
+          "thumb": "images/bozak/crossovers/n-105-crossover-photos-and-schematics/8.jpg",
+          "width": 2318,
+          "height": 3000,
+          "source": "Technical Information/Crossover Networks Active or Passive/N105/N105Tobinschem.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-105-crossover-photos-and-schematics/9.jpg",
+          "thumb": "images/bozak/crossovers/n-105-crossover-photos-and-schematics/9.jpg",
+          "width": 2240,
+          "height": 1488,
+          "source": "Technical Information/Crossover Networks Active or Passive/N105/TopviewN105capboxw.jpg"
+        }
+      ],
+      "bytes": 4492947,
+      "thumb": "images/bozak/crossovers/n-105-crossover-photos-and-schematics.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "N-106A Schematic",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106A Schematic.pdf",
+      "type": "pdf",
+      "slug": "n-106a-schematic",
+      "models": [
+        "n-106"
+      ],
+      "file": "bozak/files/crossovers/n-106a-schematic.pdf",
+      "pages": 1,
+      "bytes": 1970233,
+      "width": 612,
+      "height": 792,
+      "thumb": "images/bozak/crossovers/n-106a-schematic.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "N-106 crossover photos and schematics",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/N106",
+      "type": "gallery",
+      "slug": "n-106-crossover-photos-and-schematics",
+      "models": [
+        "n-106"
+      ],
+      "pictures": [
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/1.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/1.jpg",
+          "width": 400,
+          "height": 300,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/c0_1.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/2.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/2.jpg",
+          "width": 860,
+          "height": 1279,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/DSCN0843.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/3.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/3.jpg",
+          "width": 1279,
+          "height": 754,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/DSCN0844.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/4.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/4.jpg",
+          "width": 1278,
+          "height": 936,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/DSCN0845.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/5.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/5.jpg",
+          "width": 1279,
+          "height": 776,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/DSCN0846.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/6.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/6.jpg",
+          "width": 1279,
+          "height": 1278,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/DSCN0848.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/7.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/7.jpg",
+          "width": 2250,
+          "height": 3000,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/IMG_20180104_215900.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/8.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/8.jpg",
+          "width": 800,
+          "height": 600,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/jumper+panel.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/9.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/9.jpg",
+          "width": 1151,
+          "height": 548,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106_CapRefresh.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/10.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/10.jpg",
+          "width": 1605,
+          "height": 2154,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106_litw.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/11.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/11.jpg",
+          "width": 1690,
+          "height": 2043,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106_Schemw.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/12.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/12.jpg",
+          "width": 3000,
+          "height": 1995,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106c.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/13.png",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/13.jpg",
+          "width": 3000,
+          "height": 2265,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106c+bit+map.bmp"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/14.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/14.jpg",
+          "width": 2040,
+          "height": 1540,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106C-tjm-rwb-MOD.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/15.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/15.jpg",
+          "width": 3000,
+          "height": 1995,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106C_Photo.JPG"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/16.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/16.jpg",
+          "width": 3000,
+          "height": 2265,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106C_Schematic.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/17.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/17.jpg",
+          "width": 400,
+          "height": 300,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/n10625kfnt.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/18.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/18.jpg",
+          "width": 400,
+          "height": 300,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/n106400fnt.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/19.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/19.jpg",
+          "width": 1279,
+          "height": 1001,
+          "source": "Technical Information/Crossover Networks Active or Passive/N106/N106B+.jpg"
+        }
+      ],
+      "bytes": 5278911,
+      "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "N-107 crossover photos",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/N107",
+      "type": "gallery",
+      "slug": "n-107-crossover-photos",
+      "models": [
+        "n-107"
+      ],
+      "pictures": [
+        {
+          "file": "bozak/files/crossovers/n-107-crossover-photos/1.jpg",
+          "thumb": "images/bozak/crossovers/n-107-crossover-photos/1.jpg",
+          "width": 2200,
+          "height": 1319,
+          "source": "Technical Information/Crossover Networks Active or Passive/N107/Judy&#39;s N-107T&#39;s.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-107-crossover-photos/2.jpg",
+          "thumb": "images/bozak/crossovers/n-107-crossover-photos/2.jpg",
+          "width": 1483,
+          "height": 1395,
+          "source": "Technical Information/Crossover Networks Active or Passive/N107/Judy(N107_&#39;77).jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-107-crossover-photos/3.jpg",
+          "thumb": "images/bozak/crossovers/n-107-crossover-photos/3.jpg",
+          "width": 459,
+          "height": 576,
+          "source": "Technical Information/Crossover Networks Active or Passive/N107/N107A.jpg"
+        }
+      ],
+      "bytes": 791191,
+      "thumb": "images/bozak/crossovers/n-107-crossover-photos.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "N-10102 Crossover",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/N10102/Bozak N-10102 Crossover.pdf",
+      "type": "pdf",
+      "slug": "n-10102-crossover",
+      "models": [
+        "n-10102"
+      ],
+      "file": "bozak/files/crossovers/n-10102-crossover.pdf",
+      "pages": 2,
+      "bytes": 2957913,
+      "width": 612,
+      "height": 792,
+      "thumb": "images/bozak/crossovers/n-10102-crossover.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "N-10102 crossover photos",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/N10102",
+      "type": "gallery",
+      "slug": "n-10102-crossover-photos",
+      "models": [
+        "n-10102"
+      ],
+      "pictures": [
+        {
+          "file": "bozak/files/crossovers/n-10102-crossover-photos/1.jpg",
+          "thumb": "images/bozak/crossovers/n-10102-crossover-photos/1.jpg",
+          "width": 253,
+          "height": 450,
+          "source": "Technical Information/Crossover Networks Active or Passive/N10102/Bozak+2.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-10102-crossover-photos/2.jpg",
+          "thumb": "images/bozak/crossovers/n-10102-crossover-photos/2.jpg",
+          "width": 1674,
+          "height": 2204,
+          "source": "Technical Information/Crossover Networks Active or Passive/N10102/N10102.jpg"
+        }
+      ],
+      "bytes": 1035531,
+      "thumb": "images/bozak/crossovers/n-10102-crossover-photos.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "Symphony crossover network",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/misc/Symphony-p",
+      "type": "gallery",
+      "slug": "symphony-crossover-network",
+      "models": [
+        "symphony"
+      ],
+      "pictures": [
+        {
+          "file": "bozak/files/crossovers/symphony-crossover-network/1.png",
+          "thumb": "images/bozak/crossovers/symphony-crossover-network/1.jpg",
+          "width": 612,
+          "height": 795,
+          "source": "Technical Information/Crossover Networks Active or Passive/misc/Symphony-p1.gif"
+        },
+        {
+          "file": "bozak/files/crossovers/symphony-crossover-network/2.png",
+          "thumb": "images/bozak/crossovers/symphony-crossover-network/2.jpg",
+          "width": 612,
+          "height": 791,
+          "source": "Technical Information/Crossover Networks Active or Passive/misc/Symphony-p2.gif"
+        },
+        {
+          "file": "bozak/files/crossovers/symphony-crossover-network/3.png",
+          "thumb": "images/bozak/crossovers/symphony-crossover-network/3.jpg",
+          "width": 612,
+          "height": 791,
+          "source": "Technical Information/Crossover Networks Active or Passive/misc/Symphony-p3.gif"
+        }
+      ],
+      "bytes": 764549,
+      "thumb": "images/bozak/crossovers/symphony-crossover-network.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "Tobin crossover modification",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/Tobin",
+      "type": "gallery",
+      "slug": "tobin-crossover-modification",
+      "models": [
+        "tobin"
+      ],
+      "pictures": [
+        {
+          "file": "bozak/files/crossovers/tobin-crossover-modification/1.jpg",
+          "thumb": "images/bozak/crossovers/tobin-crossover-modification/1.jpg",
+          "width": 512,
+          "height": 510,
+          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/Bozak-Tobin Crossover Schematic for B-302A.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/tobin-crossover-modification/2.jpg",
+          "thumb": "images/bozak/crossovers/tobin-crossover-modification/2.jpg",
+          "width": 800,
+          "height": 600,
+          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/N10102T+back.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/tobin-crossover-modification/3.jpg",
+          "thumb": "images/bozak/crossovers/tobin-crossover-modification/3.jpg",
+          "width": 800,
+          "height": 600,
+          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/N10102T+right.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/tobin-crossover-modification/4.jpg",
+          "thumb": "images/bozak/crossovers/tobin-crossover-modification/4.jpg",
+          "width": 612,
+          "height": 788,
+          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/N10102T+schematic.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/tobin-crossover-modification/5.jpg",
+          "thumb": "images/bozak/crossovers/tobin-crossover-modification/5.jpg",
+          "width": 1280,
+          "height": 960,
+          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/Network with Tobin Mod.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/tobin-crossover-modification/6.jpg",
+          "thumb": "images/bozak/crossovers/tobin-crossover-modification/6.jpg",
+          "width": 1280,
+          "height": 960,
+          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/Network with Tobin Mod Closeup.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/tobin-crossover-modification/7.jpg",
+          "thumb": "images/bozak/crossovers/tobin-crossover-modification/7.jpg",
+          "width": 595,
+          "height": 500,
+          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/Pat+Tobin+10102T+.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/tobin-crossover-modification/8.jpg",
+          "thumb": "images/bozak/crossovers/tobin-crossover-modification/8.jpg",
+          "width": 1280,
+          "height": 960,
+          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/Tobin Modified Crossover Network Wired in Place - View #2.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/tobin-crossover-modification/9.jpg",
+          "thumb": "images/bozak/crossovers/tobin-crossover-modification/9.jpg",
+          "width": 720,
+          "height": 763,
+          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/TobinBuild1.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/tobin-crossover-modification/10.jpg",
+          "thumb": "images/bozak/crossovers/tobin-crossover-modification/10.jpg",
+          "width": 720,
+          "height": 795,
+          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/TobinBuild2.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/tobin-crossover-modification/11.jpg",
+          "thumb": "images/bozak/crossovers/tobin-crossover-modification/11.jpg",
+          "width": 711,
+          "height": 900,
+          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/TobinBuild3.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/tobin-crossover-modification/12.jpg",
+          "thumb": "images/bozak/crossovers/tobin-crossover-modification/12.jpg",
+          "width": 718,
+          "height": 900,
+          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/TobinBuild4.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/tobin-crossover-modification/13.jpg",
+          "thumb": "images/bozak/crossovers/tobin-crossover-modification/13.jpg",
+          "width": 720,
+          "height": 664,
+          "source": "Technical Information/Crossover Networks Active or Passive/Tobin/TobinBuild5.jpg"
+        }
+      ],
+      "bytes": 1495992,
+      "thumb": "images/bozak/crossovers/tobin-crossover-modification.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "E-4000 Brightness Control",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/misc/Bozak+E-4000+BrightnessControl.jpg",
+      "type": "image",
+      "slug": "e-4000-brightness-control",
+      "models": [
+        "e-4000-brightness"
+      ],
+      "file": "bozak/files/crossovers/e-4000-brightness-control.jpg",
+      "bytes": 367892,
+      "width": 1225,
+      "height": 1585,
+      "thumb": "images/bozak/crossovers/e-4000-brightness-control.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "Original Bi-amp Terminals",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/misc/BozakOriginalBiTerm.jpg",
+      "type": "image",
+      "slug": "original-bi-amp-terminals",
+      "models": [
+        "bi-amping"
+      ],
+      "file": "bozak/files/crossovers/original-bi-amp-terminals.jpg",
+      "bytes": 119339,
+      "width": 800,
+      "height": 600,
+      "thumb": "images/bozak/crossovers/original-bi-amp-terminals.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "Passive Bi-amp Configuration",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/misc/passive-biamp-configw.jpg",
+      "type": "image",
+      "slug": "passive-bi-amp-configuration",
+      "models": [
+        "bi-amping"
+      ],
+      "file": "bozak/files/crossovers/passive-bi-amp-configuration.jpg",
+      "bytes": 287287,
+      "width": 1274,
+      "height": 1453,
+      "thumb": "images/bozak/crossovers/passive-bi-amp-configuration.jpg"
+    },
+    {
+      "collection": "crossovers",
+      "title": "Passive Crossovers Made Easy",
+      "year": null,
+      "date": "",
+      "decade": "undated",
+      "topic": "",
+      "description": "",
+      "source": "Technical Information/Crossover Networks Active or Passive/misc/PassiveCrossoversMadeEasy.pdf",
+      "type": "pdf",
+      "slug": "passive-crossovers-made-easy",
+      "models": [
+        "design"
+      ],
+      "file": "bozak/files/crossovers/passive-crossovers-made-easy.pdf",
+      "pages": 17,
+      "bytes": 256042,
+      "width": 612,
+      "height": 792,
+      "thumb": "images/bozak/crossovers/passive-crossovers-made-easy.jpg"
     }
   ],
   "drivers": [
@@ -3421,6 +3181,72 @@
               "source": "Technical Information/Driver Information/Woofers/B199Bc/Reconed+199s+Pair.jpg"
             }
           ]
+        }
+      ]
+    }
+  ],
+  "crossovers": [
+    {
+      "key": "networks",
+      "title": "Crossover networks",
+      "models": [
+        {
+          "key": "n-101",
+          "title": "N-101"
+        },
+        {
+          "key": "n-102",
+          "title": "N-102"
+        },
+        {
+          "key": "n-103",
+          "title": "N-103"
+        },
+        {
+          "key": "n-104",
+          "title": "N-104"
+        },
+        {
+          "key": "n-105",
+          "title": "N-105"
+        },
+        {
+          "key": "n-106",
+          "title": "N-106"
+        },
+        {
+          "key": "n-107",
+          "title": "N-107"
+        },
+        {
+          "key": "n-10102",
+          "title": "N-10102"
+        },
+        {
+          "key": "symphony",
+          "title": "Symphony network"
+        }
+      ]
+    },
+    {
+      "key": "more",
+      "title": "Modifications and more",
+      "models": [
+        {
+          "key": "tobin",
+          "title": "Tobin modification"
+        },
+        {
+          "key": "e-4000-brightness",
+          "title": "E-4000 brightness control"
+        },
+        {
+          "key": "bi-amping",
+          "title": "Bi-amping"
+        },
+        {
+          "key": "design",
+          "title": "Crossover design"
         }
       ]
     }

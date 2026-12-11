@@ -19,7 +19,7 @@ import { addPostHero, applyPostChrome, extractPostImages, lazyImages, listingsOf
 import { BLOG_HUB, SECTIONS } from "../shared/sections.mjs";
 import { PUBLIC_SITE_URL, pageUrl } from "../shared/site-urls.mjs";
 import { applyBlogHero, applyPostBar, renderBlogHub } from "../shared/site-blog.mjs";
-import { BOZAK_CATALOG_PATH, BOZAK_FOLDER, DRIVER_INDEX_FILE, renderBozak, driverIndex } from "../shared/bozak.mjs";
+import { BOZAK_CATALOG_PATH, BOZAK_FOLDER, CROSSOVER_INDEX_FILE, DRIVER_INDEX_FILE, renderBozak, crossoverIndex, driverIndex } from "../shared/bozak.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = path.join(ROOT, "site");
@@ -74,7 +74,7 @@ for (const p of INFO_PAGES) generated[p.file] = renderInfoPage(content, p.key);
 for (const [name, html] of Object.entries(generated)) if (writeIfChanged(path.join(SITE, name), html)) written++;
 
 // 2b. The Bozak archive: every page under site/bozak/ is generated, so a page whose document left the catalog goes
-const bozakCatalog = readJson(BOZAK_CATALOG_PATH, { items: [], drivers: [] });
+const bozakCatalog = readJson(BOZAK_CATALOG_PATH, { items: [], drivers: [], crossovers: [] });
 const bozakPages = renderBozak(content, bozakCatalog);
 const bozakDir = path.join(SITE, BOZAK_FOLDER);
 if (fs.existsSync(bozakDir)) {
@@ -88,9 +88,10 @@ for (const [rel, html] of Object.entries(bozakPages)) {
   if (writeIfChanged(path.join(SITE, rel), html)) written++;
   GENERATED.add(rel);
 }
-// the driver versions, for the admin's Bozak Archive tab
+// the driver versions and crossover models, for the admin's Bozak Archive tab
 fs.mkdirSync(bozakDir, { recursive: true });
 if (writeIfChanged(path.join(SITE, DRIVER_INDEX_FILE), JSON.stringify(driverIndex(bozakCatalog), null, 2) + "\n")) written++;
+if (writeIfChanged(path.join(SITE, CROSSOVER_INDEX_FILE), JSON.stringify(crossoverIndex(bozakCatalog), null, 2) + "\n")) written++;
 
 // 3. Blog: section pages, post pages, the Restoration Blog landing page, and the admin's section dropdowns
 const sectionIndexes = {};

@@ -456,44 +456,59 @@
     });
   }
 
-  // The Bozak Archive tab: a text for each driver version on the Drivers page. The versions come from the archive's
-  // catalog (the build lists them in /bozak/drivers.json); the texts are kept in the site content.
-  var bozakFamilies = null;
-  var bozakLoading = false;
+  // The Bozak Archive tab: a text for each crossover model on the Crossovers page and each driver version on the
+  // Drivers page. The models and versions come from the archive's catalog (the build lists them in
+  // /bozak/crossovers.json and /bozak/drivers.json); the texts are kept in the site content.
+  var BOZAK_LISTS = [
+    { holder: "bozak-models", url: "/bozak/crossovers.json", texts: "crossovers", entries: "models", id: "bz-x-", what: "crossover models" },
+    { holder: "bozak-versions", url: "/bozak/drivers.json", texts: "versions", entries: "versions", id: "bz-v-", what: "driver versions" }
+  ];
+  var bozakFamilies = {};
+  var bozakLoading = {};
   // An older publisher Worker does not know the archive's text yet (on load, and in what a save returns).
   function ensureBozak() {
-    content.bozak = content.bozak || { title: "The Bozak Archive", intro: "", drivers_intro: "", versions: {} };
-    if (!content.bozak.versions || typeof content.bozak.versions !== "object") content.bozak.versions = {};
+    content.bozak = content.bozak || { title: "The Bozak Archive", intro: "", crossovers_intro: "", drivers_intro: "", crossovers: {}, versions: {} };
+    BOZAK_LISTS.forEach(function (list) {
+      if (!content.bozak[list.texts] || typeof content.bozak[list.texts] !== "object") content.bozak[list.texts] = {};
+    });
   }
 
-  function renderBozakVersions() {
-    var holder = $("bozak-versions");
+  function renderBozakTexts() {
+    BOZAK_LISTS.forEach(renderBozakList);
+  }
+
+  function renderBozakList(list) {
+    var holder = $(list.holder);
     if (!holder) return;
-    if (!bozakFamilies) {
-      if (bozakLoading) return;
-      bozakLoading = true;
-      fetch("/bozak/drivers.json", { cache: "no-store" })
+    var families = bozakFamilies[list.url];
+    if (!families) {
+      if (bozakLoading[list.url]) return;
+      bozakLoading[list.url] = true;
+      fetch(list.url, { cache: "no-store" })
         .then(function (response) { if (!response.ok) throw new Error("HTTP " + response.status); return response.json(); })
-        .then(function (list) { bozakFamilies = Array.isArray(list) ? list : []; renderBozakVersions(); })
-        .catch(function () { holder.replaceChildren(el("p", { class: "hint", text: "The driver versions could not be loaded. Reload the page to try again." })); })
-        .finally(function () { bozakLoading = false; });
+        .then(function (data) { bozakFamilies[list.url] = Array.isArray(data) ? data : []; renderBozakList(list); })
+        .catch(function () { holder.replaceChildren(el("p", { class: "hint", text: "The " + list.what + " could not be loaded. Reload the page to try again." })); })
+        .finally(function () { bozakLoading[list.url] = false; });
       return;
     }
-    var texts = content.bozak.versions;
+    var texts = content.bozak[list.texts];
     holder.replaceChildren();
-    bozakFamilies.forEach(function (family) {
+    families.forEach(function (family) {
       holder.appendChild(el("h4", { class: "bz-admin-family", text: family.title }));
-      (family.versions || []).forEach(function (version) {
-        var id = "bz-v-" + version.key;
-        var area = el("textarea", { id: id, rows: "5", maxlength: "8000", placeholder: "History and notes on the " + version.title + "." });
-        area.value = texts[version.key] || "";
+      (family[list.entries] || []).forEach(function (entry) {
+        var id = list.id + entry.key;
+        var area = el("textarea", { id: id, rows: "5", maxlength: "8000", placeholder: "History and notes on the " + entry.title + "." });
+        area.value = texts[entry.key] || "";
         area.addEventListener("input", function () {
-          if (area.value.trim()) texts[version.key] = area.value;
-          else delete texts[version.key];
+          if (area.value.trim()) texts[entry.key] = area.value;
+          else delete texts[entry.key];
           markDirty();
         });
-        var photos = !version.pictures ? "no photos" : version.pictures === 1 ? "1 photo" : version.pictures + " photos";
-        holder.append(el("label", { for: id, text: version.title + " (" + photos + ")" }), area);
+        // "(2 documents, 9 photos)"
+        var has = [];
+        if (entry.documents) has.push(entry.documents === 1 ? "1 document" : entry.documents + " documents");
+        if (entry.pictures || !has.length) has.push(!entry.pictures ? "no photos" : entry.pictures === 1 ? "1 photo" : entry.pictures + " photos");
+        holder.append(el("label", { for: id, text: entry.title + " (" + has.join(", ") + ")" }), area);
       });
     });
   }
@@ -506,7 +521,7 @@
     renderCategories();
     renderSections();
     renderPageSections();
-    renderBozakVersions();
+    renderBozakTexts();
   }
 
   async function load() {

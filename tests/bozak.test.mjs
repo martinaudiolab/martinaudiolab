@@ -1,6 +1,6 @@
-// The Bozak archive (/bozak/): the catalog's checks, the pages built from it, the archive's text in the site content
-// and the admin's Bozak Archive tab, the built site (footer link, sitemap, driver list), the security policy that
-// lets the reader decode scans, and the collection filters.
+// The Bozak archive (/bozak/): the catalog's checks, the pages built from it (the Crossovers page among them), the
+// archive's text in the site content and the admin's Bozak Archive tab, the built site (footer link, sitemap, the
+// lists for the admin, redirects), the security policy that lets the reader decode scans, and the collection filters.
 import { ROOT, ROOT_URL, FIXTURES } from "./_root.mjs";
 import { builtSite } from "./_built-site.mjs";
 import assert from "node:assert/strict";
@@ -12,6 +12,14 @@ const bz = await import(ROOT_URL + "shared/bozak.mjs");
 const { normalizeContent } = await import(ROOT_URL + "shared/site-content.mjs");
 const catalog = JSON.parse(fs.readFileSync(ROOT + "site-data/bozak.json", "utf8"));
 const content = normalizeContent({});
+// a crossover document has a page of its own; the Crossovers page shows its pictures and photo sets
+const hasPage = (i) => i.collection !== "crossovers" || i.type === "pdf";
+const crossoverItems = catalog.items.filter((i) => i.collection === "crossovers");
+// taken out of the archive on purpose (scripts/import-bozak.py, REMOVED)
+const REMOVED = ["Damping Debate", "Bozak Multiple Terminals", "Single and Bi-amp Terminals, 1978", "Damn Nonsense", "B-301A Tempo Crossover",
+  "A Bozak and McIntosh System", "B-4000 Crossover Circuit", "Bi-Amp Switching", "Bi-amped B-410 and B-4000 Hookup", "Bi-amping the B-4000",
+  "Bi-amping the N-106B", "Convertible Bi-amp and Single Wiring Diagram", "Convertible N-107T", "Grill Cloth Replacement",
+  "Horizontal 2-Way Bi-amping", "McIntosh MC7200"];
 
 // ---- 1. the catalog: what the import wrote is whole, and a bad hand edit costs one entry, never a page ---------------
 {
@@ -27,6 +35,9 @@ const content = normalizeContent({});
   }
   for (const f of clean.drivers) for (const v of f.versions) for (const p of v.pictures) assert.ok(onDisk(p.file) && onDisk(p.thumb), v.key + ": " + p.file);
   assert.ok(clean.drivers.length >= 3, "driver families");
+  assert.ok(clean.crossovers.length >= 1 && crossoverItems.length >= 10, "crossover models and their entries");
+  for (const title of REMOVED) assert.ok(!catalog.items.some((i) => i.title.includes(title)), title + " is out of the archive");
+  assert.ok(!catalog.items.some((i) => i.collection === "library" && /crossover|^N-1/i.test(i.title)), "no crossover entries left in the library");
 
   const good = { collection: "brochures", slug: "1960-test", type: "pdf", title: "Test", year: 1960, decade: "1960s", file: "bozak/files/brochures/1960-test.pdf", thumb: "images/bozak/brochures/1960-test.jpg", pages: 4 };
   const bad = [
@@ -46,7 +57,13 @@ const content = normalizeContent({});
   assert.deepEqual(out.items.map((i) => i.slug), ["1960-test"], "only the good entry is kept");
   assert.equal(out.items[0].decade, "1960s");
   assert.equal(bz.normalizeCatalog({ items: [Object.assign({}, good, { decade: "2090s", year: 3000 })] }).items[0].decade, "undated");
-  assert.deepEqual(bz.normalizeCatalog(null), { items: [], drivers: [] });
+  assert.deepEqual(bz.normalizeCatalog(null), { items: [], drivers: [], crossovers: [] });
+  // a crossover entry is kept only under models the catalog lists
+  const fams = [{ key: "networks", title: "Networks", models: [{ key: "n-101", title: "N-101" }] }];
+  const xo = Object.assign({}, good, { collection: "crossovers", slug: "x", file: "bozak/files/crossovers/x.pdf", thumb: "images/bozak/crossovers/x.jpg" });
+  const kept = bz.normalizeCatalog({ crossovers: fams, items: [
+    Object.assign({}, xo, { models: ["n-101", "n-999", "n-101"] }), Object.assign({}, xo, { slug: "y", models: ["n-999"] }), Object.assign({}, xo, { slug: "z" })] });
+  assert.deepEqual(kept.items.map((i) => [i.slug, i.models]), [["x", ["n-101"]]]);
   console.log("ok 1: catalog entries are whole on disk, and bad entries are dropped one by one");
 }
 
@@ -55,8 +72,15 @@ const content = normalizeContent({});
   const pages = bz.renderBozak(content, catalog);
   const keys = Object.keys(pages);
   const collections = bz.BOZAK_COLLECTIONS.filter((c) => catalog.items.some((i) => i.collection === c.key));
-  assert.equal(keys.length, 1 + collections.length + catalog.items.length + 1, "home, collections, one page per document, Drivers");
-  assert.ok(keys.includes("bozak/index.html") && keys.includes("bozak/drivers.html") && keys.includes("bozak/brochures/index.html"));
+  assert.equal(keys.length, 1 + collections.length + catalog.items.filter(hasPage).length + 2, "home, collections, a page per document, Crossovers, Drivers");
+  assert.ok(keys.includes("bozak/index.html") && keys.includes("bozak/drivers.html") && keys.includes("bozak/brochures/index.html") && keys.includes("bozak/crossovers/index.html"));
+  for (const item of crossoverItems) assert.equal(keys.includes("bozak/crossovers/" + item.slug + ".html"), item.type === "pdf", item.slug);
+  // the menu: Crossovers and Drivers right after Brochures; the home page's cards in the same order
+  const tabs = [...pages["bozak/library/index.html"].match(/<div class="blog-sections bz-tabs"[\s\S]*?<\/div>/)[0].matchAll(/>([^<]+)<\/a>/g)].map((m) => m[1]);
+  assert.deepEqual(tabs, ["Archive", "Brochures", "Crossovers", "Drivers", "Price Lists", "Interviews", "Manuals", "Technical Library"]);
+  const shelves = [...pages["bozak/index.html"].matchAll(/<span class="bz-shelf-title">([^<]+)</g)].map((m) => m[1]);
+  assert.deepEqual(shelves, ["Brochures", "Crossovers", "Drivers", "Price Lists", "Rudy Bozak: Interviews &amp; Articles", "Operating Manuals &amp; Schematics", "Technical Library"]);
+  for (const [rel, html] of Object.entries(pages)) for (const title of REMOVED) assert.ok(!html.includes(title), rel + " does not name " + title);
   for (const [rel, html] of Object.entries(pages)) {
     assert.match(html, /<div class="blog-sections bz-tabs" role="navigation" aria-label="Bozak Archive">/, rel + ": archive menu");
     assert.equal((html.match(/aria-current="page"/g) || []).length, rel === "bozak/index.html" ? 1 : 2, rel + ": its menu button and breadcrumb are marked");
@@ -73,6 +97,7 @@ const content = normalizeContent({});
   assert.match(brochures, /<div class="bz-filters" hidden>/);
   const library = pages["bozak/library/index.html"];
   assert.match(library, /data-topic="Patents"/, "the library filters by topic");
+  assert.doesNotMatch(library, /data-topic="Crossovers"/, "the crossovers have a page of their own");
 
   // a PDF: the reader, with its cover linking to the file when JavaScript is off; prev/next within the collection
   const pdf = catalog.items.find((i) => i.type === "pdf" && i.collection === "brochures");
@@ -83,7 +108,7 @@ const content = normalizeContent({});
   assert.match(page, /<link rel="preload" as="image" href="\/images\/bozak\/brochures\//, "the cover is the share picture");
   assert.match(page, /<nav class="bz-pager"/);
   // a photo set: every picture whole, opening enlarged
-  const gallery = catalog.items.find((i) => i.type === "gallery");
+  const gallery = catalog.items.find((i) => i.type === "gallery" && hasPage(i));
   const gpage = pages["bozak/" + gallery.collection + "/" + gallery.slug + ".html"];
   assert.equal((gpage.match(/<img [^>]*data-full=/g) || []).length, gallery.pictures.length);
   assert.match(gpage, /<figure class="bz-photos bz-column" data-gallery>/);
@@ -93,9 +118,28 @@ const content = normalizeContent({});
   const evil = bz.renderBozak(content, { items: [{ collection: "brochures", slug: "x", type: "pdf", title: '<script>alert("x")</script>', file: "bozak/files/brochures/x.pdf", thumb: "images/bozak/brochures/x.jpg", pages: 1, description: "<b>bold</b>" }] });
   assert.doesNotMatch(evil["bozak/brochures/x.html"], /<script>alert/);
   assert.match(evil["bozak/brochures/x.html"], /&lt;b&gt;bold&lt;\/b&gt;/);
-  // an empty catalog still makes the home page, and no collection or Drivers page
+  // the Crossovers page: a section per model, its documents as cards to their pages, its pictures opening enlarged
+  const xpage = pages["bozak/crossovers/index.html"];
+  const models = catalog.crossovers.flatMap((f) => f.models);
+  for (const m of models) assert.match(xpage, new RegExp('<section class="bz-version" id="' + m.key + '"><h3>' + m.title + "</h3>"), m.key);
+  assert.deepEqual([...xpage.matchAll(/<nav class="bz-jump"[\s\S]*?<\/nav>/g)][0][0].match(/href="#[^"]+"/g).length, models.length, "a jump link per model");
+  const docs = crossoverItems.filter((i) => i.type === "pdf");
+  const cardsShown = docs.reduce((n, d) => n + d.models.length, 0);
+  assert.equal((xpage.match(/class="bz-card"/g) || []).length, cardsShown, "a card for each document under each of its models");
+  for (const d of docs) assert.ok(xpage.includes('href="/bozak/crossovers/' + d.slug + '"'), d.slug);
+  const pics = crossoverItems.filter((i) => i.type !== "pdf").reduce((n, i) => n + i.models.length * (i.type === "image" ? 1 : i.pictures.length), 0);
+  assert.equal((xpage.match(/<img [^>]*data-full=/g) || []).length, pics, "every picture, under each of its models");
+  assert.match(xpage, /alt="N-104T Symphony Layout"/, "a picture is named for what it shows");
+  // a crossover document: its models, back to the Crossovers page, and prev/next among the crossover documents only
+  const refresh = pages["bozak/crossovers/n-104-and-n-107-crossover-refresh.html"];
+  assert.match(refresh, /<p class="bz-kicker">Crossovers &middot; N-104, N-107<\/p>/);
+  assert.match(refresh, /<a href="\/bozak\/crossovers\/">Crossovers<\/a>/);
+  for (const m of refresh.match(/<nav class="bz-pager"[\s\S]*?<\/nav>/)[0].matchAll(/href="([^"]+)"/g)) assert.match(m[1], /^\/bozak\/crossovers\/[a-z0-9-]+$/);
+  assert.ok(Object.keys(pages).filter((k) => k.startsWith("bozak/crossovers/") && k !== "bozak/crossovers/index.html").every((k) => /class="on" aria-current="page">Crossovers</.test(pages[k])), "the menu marks Crossovers");
+
+  // an empty catalog still makes the home page, and no collection, Crossovers or Drivers page
   assert.deepEqual(Object.keys(bz.renderBozak(content, {})), ["bozak/index.html"]);
-  console.log("ok 2: home, collection, document and Drivers pages");
+  console.log("ok 2: home, collection, document, Crossovers and Drivers pages");
 }
 
 // ---- 3. the archive's text: defaults, the admin's versions, and the Drivers page -----------------------------
@@ -103,14 +147,19 @@ const content = normalizeContent({});
   assert.equal(content.bozak.title, "The Bozak Archive");
   assert.match(content.bozak.intro, /Yahoo Groups/);
   assert.deepEqual(content.bozak.versions, {});
-  const edited = normalizeContent({ bozak: { title: "  Bozak  ", intro: "", versions: { "b-200x": "First tweeter.\n\nSecond paragraph.", "Bad Key": "x", "b-209": "   ", "b-450": 5 } } });
+  assert.deepEqual(content.bozak.crossovers, {});
+  assert.match(content.bozak.crossovers_intro, /crossover networks/);
+  const edited = normalizeContent({ bozak: { title: "  Bozak  ", intro: "", versions: { "b-200x": "First tweeter.\n\nSecond paragraph.", "Bad Key": "x", "b-209": "   ", "b-450": 5 },
+    crossovers: { "n-104": "The N-104.", "N 104": "x", "n-105": "" } } });
+  assert.deepEqual(edited.bozak.crossovers, { "n-104": "The N-104." }, "the same rules for the crossover texts");
+  assert.match(bz.renderBozakCrossovers(edited, bz.normalizeCatalog(catalog)), /<section class="bz-version" id="n-104"><h3>N-104<\/h3><div class="bz-description"><p>The N-104\.<\/p><\/div>/);
   assert.equal(edited.bozak.title, "Bozak");
   assert.equal(edited.bozak.intro, "", "an emptied introduction stays empty");
   assert.deepEqual(Object.keys(edited.bozak.versions), ["b-200x"], "only real version keys with text are kept");
   const html = bz.renderBozakDrivers(edited, bz.normalizeCatalog(catalog));
   assert.match(html, /<section class="bz-version" id="b-200x"><h3>B-200X<\/h3><div class="bz-description"><p>First tweeter\.<\/p><p>Second paragraph\.<\/p><\/div>/);
   for (const f of catalog.drivers) for (const v of f.versions) assert.match(html, new RegExp('id="' + v.key + '"'), v.key);
-  console.log("ok 3: archive text defaults and driver texts");
+  console.log("ok 3: archive text defaults, driver and crossover texts");
 }
 
 // ---- 4. the built site ----------------------------------------------------------------------------------------
@@ -119,6 +168,8 @@ const content = normalizeContent({});
   const sitemap = fs.readFileSync(path.join(site, "sitemap.xml"), "utf8");
   assert.match(sitemap, /<loc>https:\/\/martinaudiolab\.com\/bozak\/<\/loc>/);
   assert.match(sitemap, /<loc>https:\/\/martinaudiolab\.com\/bozak\/drivers<\/loc>/);
+  assert.match(sitemap, /<loc>https:\/\/martinaudiolab\.com\/bozak\/crossovers\/<\/loc>/);
+  assert.doesNotMatch(sitemap, /bozak\/library\/(n-1|1967-damping)/, "moved and removed entries leave the sitemap");
   const item = catalog.items[0];
   assert.ok(sitemap.includes("<loc>https://martinaudiolab.com/bozak/" + item.collection + "/" + item.slug + "</loc>"));
   for (const rel of ["index.html", "about.html", "shop/index.html", "bozak/index.html", "bozak/library/index.html"]) {
@@ -128,10 +179,17 @@ const content = normalizeContent({});
   assert.doesNotMatch(fs.readFileSync(path.join(site, "index.html"), "utf8").match(/<nav[\s\S]*?<\/nav>/)[0], /\/bozak\//);
   const index = JSON.parse(fs.readFileSync(path.join(site, "bozak/drivers.json"), "utf8"));
   assert.deepEqual(index, bz.driverIndex(catalog));
+  assert.deepEqual(JSON.parse(fs.readFileSync(path.join(site, "bozak/crossovers.json"), "utf8")), bz.crossoverIndex(catalog));
+  // the crossover entries were first published in the Technical Library
+  const redirects = fs.readFileSync(ROOT + "site/_redirects", "utf8");
+  for (const item of crossoverItems) {
+    assert.match(redirects, new RegExp("^/bozak/library/" + item.slug + " /bozak/crossovers/" + (item.type === "pdf" ? item.slug : "") + " 301$", "m"), item.slug);
+    assert.ok(!fs.existsSync(path.join(site, "bozak/library/" + item.slug + ".html")), item.slug + ": the old page is gone");
+  }
   // the page was first published as /bozak/transducers
   assert.match(fs.readFileSync(ROOT + "site/_redirects", "utf8"), /^\/bozak\/transducers \/bozak\/drivers 301$/m);
   assert.ok(!fs.existsSync(path.join(site, "bozak/transducers.html")) && !fs.existsSync(path.join(site, "bozak/transducers.json")), "the old page is gone");
-  console.log("ok 4: footer link on every page, sitemap, driver list for the admin");
+  console.log("ok 4: footer link on every page, sitemap, driver and crossover lists for the admin, redirects");
 }
 
 // ---- 5. the security policy: the reader's WebAssembly decoders run on the archive only ---------------------------
@@ -174,9 +232,9 @@ const content = normalizeContent({});
   assert.equal(doc.querySelector('[data-topic="Patents"]').getAttribute("aria-pressed"), "true");
   doc.querySelector('[data-topic="all"]').click();
   const search = doc.querySelector(".bz-search input");
-  search.value = "n10";
+  search.value = "b-400";
   search.dispatchEvent(new w.Event("input"));
-  assert.ok(shown().length > 0 && shown().every((c) => /n-?10/.test(c.dataset.search)), "typing N10 finds the N-10x crossovers");
+  assert.ok(shown().length > 0 && shown().every((c) => /b-400/.test(c.dataset.search)), "typing B-400 finds the B-400 and B-4000 plans");
   assert.match(doc.querySelector('.bz-decade:not([hidden]) .bz-decade-count').textContent, /^\d+ of \d+ documents?$/);
   search.value = "zzzz";
   search.dispatchEvent(new w.Event("input"));
@@ -201,6 +259,7 @@ const content = normalizeContent({});
     if (p === "/api/me") return ok({ role: "administrator" });
     if (p === "/api/content") return ok({ content: Object.assign(structuredClone(seed), { bozak: structuredClone(normalizeContent(seed).bozak) }), contentSha: "a".repeat(40), shop: { title: "Shop", intro: "" }, shopSha: "b".repeat(40) });
     if (p === "/bozak/drivers.json") return ok(bz.driverIndex(catalog));
+    if (p === "/bozak/crossovers.json") return ok(bz.crossoverIndex(catalog));
     if (p === "/api/content/publish") return ok({ contentSha: "c".repeat(40), shopSha: "d".repeat(40), content: body.content, shop: body.shop });
     throw new Error("unexpected " + p);
   };
@@ -231,5 +290,20 @@ const content = normalizeContent({});
   await tick(60);
   const pub2 = calls.filter((c) => c.path === "/api/content/publish")[1];
   assert.equal(versions[1].key in pub2.body.content.bozak.versions, false);
-  console.log("ok 7: admin Bozak Archive tab edits the driver texts");
+
+  // the crossover models: a box each, labelled with what the model has
+  const models = bz.crossoverIndex(catalog).flatMap((f) => f.models);
+  assert.equal($("bozak-models").querySelectorAll("textarea").length, models.length, "a text box per crossover model");
+  assert.match(w.document.querySelector('label[for="bz-x-n-104"]').textContent, /^N-104 \(1 document, \d+ photos\)$/);
+  $("bz-crossovers-intro").value = "Crossovers.";
+  $("bz-crossovers-intro").dispatchEvent(new w.Event("input", { bubbles: true }));
+  $("bz-x-n-104").value = "The N-104.";
+  $("bz-x-n-104").dispatchEvent(new w.Event("input", { bubbles: true }));
+  $("save").click();
+  await tick(60);
+  const pub3 = calls.filter((c) => c.path === "/api/content/publish")[2];
+  assert.equal(pub3.body.content.bozak.crossovers["n-104"], "The N-104.");
+  assert.equal(pub3.body.content.bozak.crossovers_intro, "Crossovers.");
+  assert.equal(normalizeContent(pub3.body.content).bozak.crossovers["n-104"], "The N-104.", "the publisher keeps it");
+  console.log("ok 7: admin Bozak Archive tab edits the driver and crossover texts");
 }
