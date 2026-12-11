@@ -183,27 +183,27 @@
     "sections": [
       {
         "heading": "About Me",
-        "body": "I'm Alexander Martin, a technician who specializes in detailed, full restorations of stereo equipment, radio equipment, test equipment, and more. I have been tinkering with electronics since I was 16 years old, and have spent many of those years between then and now honing my skills, designing products, and improving my workflow and bench equipment.",
+        "body": "My name is Alexander Martin, I am a technician who specializes in detailed, full restorations of stereo equipment, radio equipment, test equipment, and more. I have been tinkering with electronics since I was 16 years old, and have spent many of those years between then and now honing my skills, designing products, and improving my workflow and bench equipment. I have had a passion in high end audio playback for as long as I can remember, my secondary passion being engineering. These two passions culminated to produce Martin Audio Lab.",
         "image": "images/banner.jpg"
       },
       {
         "heading": "Philosophy",
-        "body": "Martin Audio Labs is a company I built from the ground up as a single person operation. Every single aspect of this company is controlled by me, and meets my personal standards. Every tool, every component, and every process has been tailored to my standards and quality. I control all aspects of Martin Audio Labs.",
+        "body": "Martin Audio Labs is a company I built from the ground up as a single person operation. Every single aspect of this company is controlled by me, and meets my personal standards. Every tool, every component, and every process has been tailored to my standards and quality. All parameters of this business are controlled by me and as a result, I focus on maximizing quality, my skills, and sound quality, all in that order.",
         "image": "images/site/requestbg-boards.jpg"
       },
       {
         "heading": "Quality",
-        "body": "Restorations to me are not just a functional service performed to make something more reliable. They are an art unto themselves. I take pride in my work and units do not leave my home unless I am personally satisfied with the end result. Many shops specialize in high output, quickly shuffled restorations as they are focused primarily on profit and moving things as quickly as possible. I do not focus on moving things as fast as possible, I focus on doing things right.",
+        "body": "Restorations to me are not just a functional service performed to make something more reliable. They are an art unto themselves. I take pride in my work and units do not leave my home unless I am personally satisfied with the end result. Many shops specialize in high output, quickly shuffled restorations as they are focused primarily on profit and moving things as quickly as possible. I do not focus on moving things as fast as possible, I focus on doing things right the first time. I do not need to focus on pure efficiency or speed like other shops do, as I have multiple revenue streams. This allows to me do restorations my way.",
         "image": "images/site/requestbg-heatsinks.jpg"
       },
       {
         "heading": "Skillset",
-        "body": "My desire to do things right has caused me to branch out and build on a multiplicity of skill sets commonly divided up to different people. I offer complete woodworking options, custom circuit boards, and full scale troubleshooting and restorations. Martin Audio Labs was actually founded after I began engineering products, my earliest venture being a replacement for the BA312 IC found in Sansui and Marantz products. This wide range of applied skills gives me some advantages that other shops fundamentally lack. In fact, I regularly sell my own products to my competitors.",
+        "body": "My desire to do things right has caused me to branch out and build on a multiplicity of skill sets commonly divided up to different people. I offer complete woodworking options, custom circuit boards, and full scale troubleshooting and restorations. Martin Audio Lab was actually founded after I began engineering products, my earliest venture being a replacement for the BA312 IC found in Sansui and Marantz products. This wide range of applied skills gives me some advantages that other shops fundamentally lack. In fact, I regularly sell my own products to my competitors.",
         "image": "images/site/about-skillset.jpg"
       },
       {
         "heading": "Sound Quality",
-        "body": "I do not see restorations as just a reliability improvement. I firmly believe through my long experience, that a proper high quality restoration makes a noticeable improvement in fidelity. I reject many of the assertions pushed today about the superiority of vintage parts, I believe the best parts are made now and if you use them right, you will improve the component. I wholeheartedly embrace and believe in the technology available to us today to deliver repeatable, noticeable improvements in sound quality, and I believe a unit should sound better leaving my home than when it entered my home. Every single modern high end audio products embraces new technology, so it only follows a high end restoration should do the same.",
+        "body": "I do not see restorations as just a reliability improvement. I firmly believe through my long experience, that a proper high quality restoration makes a noticeable improvement in fidelity. I reject many of the assertions pushed today about the superiority of vintage parts, I believe the best parts are made now and if you use them right, you will improve the component. I wholeheartedly embrace and believe in the technology available to us today to deliver repeatable, noticeable improvements in sound quality, and I believe a unit should sound better leaving my home than when it entered my home. Every single modern high end audio product today embraces new technology, so it only follows a high end restoration should do the same.",
         "image": "images/site/requestbg-capacitors.jpg"
       }
     ],
@@ -211,10 +211,81 @@
       "heading": "Questions or comments?",
       "email": "thealexandersound@gmail.com"
     },
-    "location": "",
-    "response_time": ""
+    "location": "Based in the Quad Cities area.",
+    "response_time": "Reply time is normally 1-3 days."
+  },
+  "pages": {
+    "how_it_works": {
+      "title": "How It Works",
+      "intro": "What happens between sending a request and getting your unit back.",
+      "sections": [
+        {
+          "heading": "1. Send a request",
+          "body": "Fill in the request form with the make and model, what the unit is doing (or not doing), and any work done on it before.\n\nPhotos help. Once I reply, send a few pictures back by email: the front, the back, and anything broken or missing."
+        },
+        {
+          "heading": "2. I reply",
+          "body": "I look over the details and reply by email: whether it is something I can take on, any questions I have, and how to get the unit to me."
+        },
+        {
+          "heading": "3. Getting the unit to me",
+          "body": "Ship it with a tracked, insured service (see the packing tips below), or, if you are nearby, we can arrange a drop-off."
+        },
+        {
+          "heading": "4. Evaluation",
+          "body": "Every restoration starts with a bench evaluation for a fixed fee. I test the unit, find out what it needs, and send you a quote before any work begins. I confirm the fee when I reply to your request.\n\nIf you go ahead, the evaluation fee is credited toward the restoration."
+        },
+        {
+          "heading": "5. Restoration",
+          "body": "Once you approve the quote, I do the work. How long it takes depends on the unit, on parts, and on how many units are ahead of yours; I give you an estimate with the quote.\n\nIf I find something the quote did not cover, I check with you before doing it."
+        },
+        {
+          "heading": "6. Getting it back",
+          "body": "When the work is done and the unit has been tested, I send you the final invoice. Then it is packed carefully and shipped back to you, or you can pick it up."
+        },
+        {
+          "heading": "Packing a unit for shipping",
+          "body": "- Double box it: the unit in a box with at least 2 to 3 inches of padding on every side, inside a second, larger box.\n- Use foam or tightly packed bubble wrap. Loose packing peanuts settle in transit and let the unit move.\n- Tube equipment: take the tubes out, wrap each one, mark where it goes, and pack them in the same box.\n- Protect the front panel, knobs, glass dial covers and wooden cabinets from scratches and knocks.\n- Put a note inside with your name, email address and the model.\n- Insure the package for the unit's value and send me the tracking number."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "intro": "What this site collects and what happens to it. Last updated December 9, 2026.",
+      "sections": [
+        {
+          "heading": "What I collect",
+          "body": "Only what you send me. The request form asks for your name, email address, location, the unit's model and a description, and, if you choose, a phone number. When you email me, about a request or a shop item, I receive your email address and what you write."
+        },
+        {
+          "heading": "How it is used",
+          "body": "To reply to you, to quote and carry out the work, to arrange shipping or a drop-off, and to keep a record of the job. I do not sell your details, share them for marketing, or add you to a mailing list. A shipping carrier gets your name and address when I send something to you."
+        },
+        {
+          "heading": "Services that handle it",
+          "body": "- The request form is delivered by Formspree, which passes your request on to my email.\n- The site is hosted by Cloudflare.\n- Shop purchases are paid through PayPal. I never see or store your card details."
+        },
+        {
+          "heading": "Visitor statistics and cookies",
+          "body": "The site counts visits with Cloudflare Web Analytics. It does not use cookies, does not follow you to other sites, and does not collect personal information: it records things like which pages are viewed, the site that linked to this one, and the country.\n\nThis site sets no cookies of its own. Cloudflare, which hosts it, may set a strictly necessary security cookie to tell people from automated traffic."
+        },
+        {
+          "heading": "How long I keep it",
+          "body": "Requests and emails are kept while they are useful for the job and for my records. Ask, and I will delete your details, apart from what I have to keep as a record of a sale."
+        },
+        {
+          "heading": "Your choices",
+          "body": "Email me to see, correct or delete the information I have about you. If this policy changes, the new version will be on this page with a new date."
+        }
+      ]
+    }
   },
   "bozak": {
+    "title": "The Bozak Archive",
+    "intro": "An archive of all things Rudy Bozak: brochures, price lists, operating manuals and schematics, interviews, and technical papers on Bozak loudspeakers.\n\nMuch of this material was shared in the Bozak Yahoo group, and a great deal of it was lost when Yahoo Groups closed. It is kept here so it stays available to everyone. Every document can be read right on the page, or downloaded.",
+    "crossovers_intro": "The crossover networks in Bozak loudspeakers, model by model: schematics, photos and documents, then modifications and bi-amping.",
+    "drivers_intro": "The drivers Rudy Bozak designed and built: the B-200 tweeter, the B-209 midrange and the B-199 woofer, and the versions made over the years.",
+    "crossovers": {},
     "versions": {
       "early-drivers": "Very early drivers from the Bozak company featured blueish grey baskets with black painted-on lettering. The driver technology in terms of cone construction appears the same as later driver variants. These predate the black wrinkled finish that would be standard on all Bozak drivers for decades to come.",
       "b-200x": "The first variant of the cone tweeter used extensively by Rudy in his designs spanning decades. This is the earliest known variant. Features a paper cone with an aluminum dust cap and a fairly large alnico motor.",
