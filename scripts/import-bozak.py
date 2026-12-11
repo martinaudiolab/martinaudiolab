@@ -33,6 +33,9 @@ BOZAK_SOURCE = Path(r"C:/Users/MartinLabs/OneDrive/Documents/Bozak Speakers/Docu
 CATALOG = REPO / "site-data" / "bozak.json"
 FILES = REPO / "site" / "bozak" / "files"
 THUMBS = REPO / "site" / "images" / "bozak"
+# Pictures added here rather than in the archive folders on the computer, laid out like them
+# (site-data/bozak-additions/Technical Information/...). In a photo set they come first.
+ADDITIONS = REPO / "site-data" / "bozak-additions"
 MAX_SIDE = 3000
 THUMB_WIDTH = 600
 
@@ -78,6 +81,20 @@ GALLERY_PREFIXES = [
 ]
 # Files left out: duplicates under another name, and stray files.
 EXCLUDE = {
+    # crossover photos taken off the Crossovers page (2026-12-10)
+    "Technical Information/Crossover Networks Active or Passive/N102/N-102T_800_2500.jpg",
+    "Technical Information/Crossover Networks Active or Passive/N103/LargeCoil_Dimension1.jpg",
+    "Technical Information/Crossover Networks Active or Passive/N103/LargeCoil_Dimension2.jpg",
+    "Technical Information/Crossover Networks Active or Passive/N103/N-103T_400_2500hz.jpg",
+    "Technical Information/Crossover Networks Active or Passive/N103/N103_6mH_Coil.jpg",
+    "Technical Information/Crossover Networks Active or Passive/N104/N-104T.jpg",
+    "Technical Information/Crossover Networks Active or Passive/N104/N-104T Photo.jpg",
+    "Technical Information/Crossover Networks Active or Passive/N106/c0_1.jpg",
+    "Technical Information/Crossover Networks Active or Passive/N106/DSCN0848.jpg",
+    "Technical Information/Crossover Networks Active or Passive/N106/jumper+panel.jpg",
+    "Technical Information/Crossover Networks Active or Passive/N106/N-106c.jpg",
+    "Technical Information/Crossover Networks Active or Passive/N106/N-106C_Photo.JPG",
+    "Technical Information/Crossover Networks Active or Passive/N107/Judy&#39;s N-107T&#39;s.jpg",
     "Technical Information/Bozak+E-4000+Assembly.pdf",            # the same document is in Building Plans
     "Technical Information/Crossover Networks Active or Passive/N103/TopView_N103.jpg",  # same picture as SidebySide
 }
@@ -105,6 +122,7 @@ REMOVED = {
     "Technical Information/Crossover Networks Active or Passive/misc/passive-biamp-configw.jpg",
     "Technical Information/Crossover Networks Active or Passive/misc/PassiveCrossoversMadeEasy.pdf",
     "Technical Information/Crossover Networks Active or Passive/misc/Symphony-p",
+    "Technical Information/Crossover Networks Active or Passive/N104/N-104 & N-107 Crossover Refresh.pdf",
 }
 
 # The Crossovers page: the crossover documents and photos, by model, instead of in the Technical Library. Each model
@@ -116,10 +134,10 @@ CROSSOVERS = [
         ("n-101", "N-101", [_C + "N101/N101.jpg"]),
         ("n-102", "N-102", [_C + "N102"]),
         ("n-103", "N-103", [_C + "N103"]),
-        ("n-104", "N-104", [_C + "N104/N-104 & N-107 Crossover Refresh.pdf", "Technical Information/N-104T+Symphony+Visual+Layout+for+POST.jpg", _C + "N104"]),
+        ("n-104", "N-104", ["Technical Information/N-104T+Symphony+Visual+Layout+for+POST.jpg", _C + "N104"]),
         ("n-105", "N-105", [_C + "N105"]),
         ("n-106", "N-106", [_C + "N106/N-106A Schematic.pdf", _C + "N106"]),
-        ("n-107", "N-107", [_C + "N104/N-104 & N-107 Crossover Refresh.pdf", _C + "N107"]),
+        ("n-107", "N-107", [_C + "N107"]),
         ("n-10102", "N-10102", [_C + "N10102/Bozak N-10102 Crossover.pdf", _C + "N10102"])]},
     {"key": "more", "title": "Modifications and more", "models": [
         ("tobin", "Tobin modification", [_C + "Tobin"]),
@@ -290,12 +308,13 @@ def walk(source, collection):
     """Every file of a collection, as (relative path, Path), in a stable order."""
     out = []
     for folder, only_top in collection["sources"]:
-        base = source / folder
+      for root in (source, ADDITIONS):
+        base = root / folder
         files = base.glob("*") if only_top else base.rglob("*")
         for p in sorted(files, key=lambda x: str(x).lower()):
             if not p.is_file():
                 continue
-            rel = p.relative_to(source).as_posix()
+            rel = p.relative_to(root).as_posix()
             if any(rel.startswith(s + "/") for s in collection.get("skip", [])) or rel in EXCLUDE:
                 continue
             out.append((rel, p))
@@ -536,7 +555,8 @@ def main():
             pictures = []
             (FILES / col / item["slug"]).mkdir(parents=True, exist_ok=True)
             (THUMBS / col / item["slug"]).mkdir(parents=True, exist_ok=True)
-            members = sorted(item["_members"], key=lambda m: Path(m[0]).stem.lower())   # "Plan" before "Plan-2"
+            # additions first, then by name ("Plan" before "Plan-2")
+            members = sorted(item["_members"], key=lambda m: (ADDITIONS not in m[1].parents, Path(m[0]).stem.lower()))
             for n, (rel, path, kind) in enumerate(members, 1):
                 dest, w, h = save_picture(path, kind, FILES / col / item["slug"] / str(n))
                 small = THUMBS / col / item["slug"] / (str(n) + ".jpg")

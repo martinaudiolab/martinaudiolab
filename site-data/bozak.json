@@ -1898,19 +1898,12 @@
         {
           "file": "bozak/files/crossovers/n-102-crossover-photos/1.jpg",
           "thumb": "images/bozak/crossovers/n-102-crossover-photos/1.jpg",
-          "width": 2000,
-          "height": 1517,
-          "source": "Technical Information/Crossover Networks Active or Passive/N102/N-102T_800_2500.jpg"
-        },
-        {
-          "file": "bozak/files/crossovers/n-102-crossover-photos/2.jpg",
-          "thumb": "images/bozak/crossovers/n-102-crossover-photos/2.jpg",
           "width": 1694,
           "height": 2281,
           "source": "Technical Information/Crossover Networks Active or Passive/N102/N102.jpg"
         }
       ],
-      "bytes": 744776,
+      "bytes": 371501,
       "thumb": "images/bozak/crossovers/n-102-crossover-photos.jpg"
     },
     {
@@ -1929,79 +1922,36 @@
       ],
       "pictures": [
         {
-          "file": "bozak/files/crossovers/n-103-crossover-photos/1.jpg",
+          "file": "bozak/files/crossovers/n-103-crossover-photos/1.png",
           "thumb": "images/bozak/crossovers/n-103-crossover-photos/1.jpg",
-          "width": 2560,
-          "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N103/LargeCoil_Dimension1.jpg"
+          "width": 1059,
+          "height": 468,
+          "source": "Technical Information/Crossover Networks Active or Passive/N103/N-103 brochure.png"
         },
         {
           "file": "bozak/files/crossovers/n-103-crossover-photos/2.jpg",
           "thumb": "images/bozak/crossovers/n-103-crossover-photos/2.jpg",
           "width": 2560,
           "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N103/LargeCoil_Dimension2.jpg"
+          "source": "Technical Information/Crossover Networks Active or Passive/N103/N103_Caps.jpg"
         },
         {
           "file": "bozak/files/crossovers/n-103-crossover-photos/3.jpg",
           "thumb": "images/bozak/crossovers/n-103-crossover-photos/3.jpg",
-          "width": 1500,
-          "height": 1125,
-          "source": "Technical Information/Crossover Networks Active or Passive/N103/N-103T_400_2500hz.jpg"
+          "width": 2560,
+          "height": 1920,
+          "source": "Technical Information/Crossover Networks Active or Passive/N103/N103_Factory.jpg"
         },
         {
           "file": "bozak/files/crossovers/n-103-crossover-photos/4.jpg",
           "thumb": "images/bozak/crossovers/n-103-crossover-photos/4.jpg",
           "width": 2560,
           "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N103/N103_6mH_Coil.jpg"
-        },
-        {
-          "file": "bozak/files/crossovers/n-103-crossover-photos/5.jpg",
-          "thumb": "images/bozak/crossovers/n-103-crossover-photos/5.jpg",
-          "width": 2560,
-          "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N103/N103_Caps.jpg"
-        },
-        {
-          "file": "bozak/files/crossovers/n-103-crossover-photos/6.jpg",
-          "thumb": "images/bozak/crossovers/n-103-crossover-photos/6.jpg",
-          "width": 2560,
-          "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N103/N103_Factory.jpg"
-        },
-        {
-          "file": "bozak/files/crossovers/n-103-crossover-photos/7.jpg",
-          "thumb": "images/bozak/crossovers/n-103-crossover-photos/7.jpg",
-          "width": 2560,
-          "height": 1920,
           "source": "Technical Information/Crossover Networks Active or Passive/N103/SidebySide.jpg"
         }
       ],
-      "bytes": 3800745,
+      "bytes": 2665711,
       "thumb": "images/bozak/crossovers/n-103-crossover-photos.jpg"
-    },
-    {
-      "collection": "crossovers",
-      "title": "N-104 and N-107 Crossover Refresh",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "",
-      "description": "",
-      "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104 & N-107 Crossover Refresh.pdf",
-      "type": "pdf",
-      "slug": "n-104-and-n-107-crossover-refresh",
-      "models": [
-        "n-104",
-        "n-107"
-      ],
-      "file": "bozak/files/crossovers/n-104-and-n-107-crossover-refresh.pdf",
-      "pages": 6,
-      "bytes": 820141,
-      "width": 612,
-      "height": 792,
-      "thumb": "images/bozak/crossovers/n-104-and-n-107-crossover-refresh.jpg"
     },
     {
       "collection": "crossovers",
@@ -2039,70 +1989,63 @@
       ],
       "pictures": [
         {
-          "file": "bozak/files/crossovers/n-104-crossover-photos/1.jpg",
+          "file": "bozak/files/crossovers/n-104-crossover-photos/1.png",
           "thumb": "images/bozak/crossovers/n-104-crossover-photos/1.jpg",
-          "width": 2250,
-          "height": 3000,
-          "source": "Technical Information/Crossover Networks Active or Passive/N104/IMG_0540.jpg"
+          "width": 1077,
+          "height": 556,
+          "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104 brochure.png"
         },
         {
           "file": "bozak/files/crossovers/n-104-crossover-photos/2.jpg",
           "thumb": "images/bozak/crossovers/n-104-crossover-photos/2.jpg",
-          "width": 2560,
-          "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N104/Judy_N-104_7409Topview.jpg"
+          "width": 2250,
+          "height": 3000,
+          "source": "Technical Information/Crossover Networks Active or Passive/N104/IMG_0540.jpg"
         },
         {
           "file": "bozak/files/crossovers/n-104-crossover-photos/3.jpg",
           "thumb": "images/bozak/crossovers/n-104-crossover-photos/3.jpg",
           "width": 2560,
           "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N104/Judy_N-104inputside.jpg"
+          "source": "Technical Information/Crossover Networks Active or Passive/N104/Judy_N-104_7409Topview.jpg"
         },
         {
           "file": "bozak/files/crossovers/n-104-crossover-photos/4.jpg",
           "thumb": "images/bozak/crossovers/n-104-crossover-photos/4.jpg",
           "width": 2560,
           "height": 1920,
-          "source": "Technical Information/Crossover Networks Active or Passive/N104/JudyN104outputside.jpg"
+          "source": "Technical Information/Crossover Networks Active or Passive/N104/Judy_N-104inputside.jpg"
         },
         {
           "file": "bozak/files/crossovers/n-104-crossover-photos/5.jpg",
           "thumb": "images/bozak/crossovers/n-104-crossover-photos/5.jpg",
+          "width": 2560,
+          "height": 1920,
+          "source": "Technical Information/Crossover Networks Active or Passive/N104/JudyN104outputside.jpg"
+        },
+        {
+          "file": "bozak/files/crossovers/n-104-crossover-photos/6.jpg",
+          "thumb": "images/bozak/crossovers/n-104-crossover-photos/6.jpg",
           "width": 400,
           "height": 300,
           "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104_1.jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-104-crossover-photos/6.jpg",
-          "thumb": "images/bozak/crossovers/n-104-crossover-photos/6.jpg",
-          "width": 512,
-          "height": 510,
-          "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104T.jpg"
-        },
-        {
           "file": "bozak/files/crossovers/n-104-crossover-photos/7.jpg",
           "thumb": "images/bozak/crossovers/n-104-crossover-photos/7.jpg",
-          "width": 1212,
-          "height": 923,
-          "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104T Photo.jpg"
-        },
-        {
-          "file": "bozak/files/crossovers/n-104-crossover-photos/8.jpg",
-          "thumb": "images/bozak/crossovers/n-104-crossover-photos/8.jpg",
           "width": 400,
           "height": 300,
           "source": "Technical Information/Crossover Networks Active or Passive/N104/N-104topview.jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-104-crossover-photos/9.jpg",
-          "thumb": "images/bozak/crossovers/n-104-crossover-photos/9.jpg",
+          "file": "bozak/files/crossovers/n-104-crossover-photos/8.jpg",
+          "thumb": "images/bozak/crossovers/n-104-crossover-photos/8.jpg",
           "width": 1638,
           "height": 1968,
           "source": "Technical Information/Crossover Networks Active or Passive/N104/N104.jpg"
         }
       ],
-      "bytes": 3018861,
+      "bytes": 3525779,
       "thumb": "images/bozak/crossovers/n-104-crossover-photos.jpg"
     },
     {
@@ -2226,138 +2169,103 @@
         {
           "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/1.jpg",
           "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/1.jpg",
-          "width": 400,
-          "height": 300,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/c0_1.jpg"
-        },
-        {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/2.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/2.jpg",
           "width": 860,
           "height": 1279,
           "source": "Technical Information/Crossover Networks Active or Passive/N106/DSCN0843.jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/3.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/3.jpg",
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/2.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/2.jpg",
           "width": 1279,
           "height": 754,
           "source": "Technical Information/Crossover Networks Active or Passive/N106/DSCN0844.jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/4.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/4.jpg",
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/3.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/3.jpg",
           "width": 1278,
           "height": 936,
           "source": "Technical Information/Crossover Networks Active or Passive/N106/DSCN0845.jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/5.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/5.jpg",
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/4.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/4.jpg",
           "width": 1279,
           "height": 776,
           "source": "Technical Information/Crossover Networks Active or Passive/N106/DSCN0846.jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/6.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/6.jpg",
-          "width": 1279,
-          "height": 1278,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/DSCN0848.jpg"
-        },
-        {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/7.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/7.jpg",
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/5.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/5.jpg",
           "width": 2250,
           "height": 3000,
           "source": "Technical Information/Crossover Networks Active or Passive/N106/IMG_20180104_215900.jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/8.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/8.jpg",
-          "width": 800,
-          "height": 600,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/jumper+panel.jpg"
-        },
-        {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/9.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/9.jpg",
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/6.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/6.jpg",
           "width": 1151,
           "height": 548,
           "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106_CapRefresh.jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/10.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/10.jpg",
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/7.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/7.jpg",
           "width": 1605,
           "height": 2154,
           "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106_litw.jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/11.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/11.jpg",
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/8.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/8.jpg",
           "width": 1690,
           "height": 2043,
           "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106_Schemw.jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/12.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/12.jpg",
-          "width": 3000,
-          "height": 1995,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106c.jpg"
-        },
-        {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/13.png",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/13.jpg",
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/9.png",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/9.jpg",
           "width": 3000,
           "height": 2265,
           "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106c+bit+map.bmp"
         },
         {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/14.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/14.jpg",
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/10.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/10.jpg",
           "width": 2040,
           "height": 1540,
           "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106C-tjm-rwb-MOD.jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/15.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/15.jpg",
-          "width": 3000,
-          "height": 1995,
-          "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106C_Photo.JPG"
-        },
-        {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/16.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/16.jpg",
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/11.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/11.jpg",
           "width": 3000,
           "height": 2265,
           "source": "Technical Information/Crossover Networks Active or Passive/N106/N-106C_Schematic.jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/17.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/17.jpg",
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/12.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/12.jpg",
           "width": 400,
           "height": 300,
           "source": "Technical Information/Crossover Networks Active or Passive/N106/n10625kfnt.jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/18.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/18.jpg",
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/13.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/13.jpg",
           "width": 400,
           "height": 300,
           "source": "Technical Information/Crossover Networks Active or Passive/N106/n106400fnt.jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/19.jpg",
-          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/19.jpg",
+          "file": "bozak/files/crossovers/n-106-crossover-photos-and-schematics/14.jpg",
+          "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics/14.jpg",
           "width": 1279,
           "height": 1001,
           "source": "Technical Information/Crossover Networks Active or Passive/N106/N106B+.jpg"
         }
       ],
-      "bytes": 5278911,
+      "bytes": 3370594,
       "thumb": "images/bozak/crossovers/n-106-crossover-photos-and-schematics.jpg"
     },
     {
@@ -2378,26 +2286,19 @@
         {
           "file": "bozak/files/crossovers/n-107-crossover-photos/1.jpg",
           "thumb": "images/bozak/crossovers/n-107-crossover-photos/1.jpg",
-          "width": 2200,
-          "height": 1319,
-          "source": "Technical Information/Crossover Networks Active or Passive/N107/Judy&#39;s N-107T&#39;s.jpg"
-        },
-        {
-          "file": "bozak/files/crossovers/n-107-crossover-photos/2.jpg",
-          "thumb": "images/bozak/crossovers/n-107-crossover-photos/2.jpg",
           "width": 1483,
           "height": 1395,
           "source": "Technical Information/Crossover Networks Active or Passive/N107/Judy(N107_&#39;77).jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-107-crossover-photos/3.jpg",
-          "thumb": "images/bozak/crossovers/n-107-crossover-photos/3.jpg",
+          "file": "bozak/files/crossovers/n-107-crossover-photos/2.jpg",
+          "thumb": "images/bozak/crossovers/n-107-crossover-photos/2.jpg",
           "width": 459,
           "height": 576,
           "source": "Technical Information/Crossover Networks Active or Passive/N107/N107A.jpg"
         }
       ],
-      "bytes": 791191,
+      "bytes": 482685,
       "thumb": "images/bozak/crossovers/n-107-crossover-photos.jpg"
     },
     {
@@ -2437,21 +2338,28 @@
       ],
       "pictures": [
         {
-          "file": "bozak/files/crossovers/n-10102-crossover-photos/1.jpg",
+          "file": "bozak/files/crossovers/n-10102-crossover-photos/1.png",
           "thumb": "images/bozak/crossovers/n-10102-crossover-photos/1.jpg",
+          "width": 1065,
+          "height": 798,
+          "source": "Technical Information/Crossover Networks Active or Passive/N10102/N-10102 brochure.png"
+        },
+        {
+          "file": "bozak/files/crossovers/n-10102-crossover-photos/2.jpg",
+          "thumb": "images/bozak/crossovers/n-10102-crossover-photos/2.jpg",
           "width": 253,
           "height": 450,
           "source": "Technical Information/Crossover Networks Active or Passive/N10102/Bozak+2.jpg"
         },
         {
-          "file": "bozak/files/crossovers/n-10102-crossover-photos/2.jpg",
-          "thumb": "images/bozak/crossovers/n-10102-crossover-photos/2.jpg",
+          "file": "bozak/files/crossovers/n-10102-crossover-photos/3.jpg",
+          "thumb": "images/bozak/crossovers/n-10102-crossover-photos/3.jpg",
           "width": 1674,
           "height": 2204,
           "source": "Technical Information/Crossover Networks Active or Passive/N10102/N10102.jpg"
         }
       ],
-      "bytes": 1035531,
+      "bytes": 2215140,
       "thumb": "images/bozak/crossovers/n-10102-crossover-photos.jpg"
     },
     {

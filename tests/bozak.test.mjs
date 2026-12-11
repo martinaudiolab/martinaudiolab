@@ -21,7 +21,7 @@ const REMOVED = ["Damping Debate", "Bozak Multiple Terminals", "Single and Bi-am
   "Bi-amping the N-106B", "Convertible Bi-amp and Single Wiring Diagram", "Convertible N-107T", "Grill Cloth Replacement",
   "Horizontal 2-Way Bi-amping", "McIntosh MC7200",
   // and from the Crossovers page
-  "Original Bi-amp Terminals", "Passive Bi-amp Configuration", "Passive Crossovers Made Easy", "Symphony crossover network"];
+  "Original Bi-amp Terminals", "Passive Bi-amp Configuration", "Passive Crossovers Made Easy", "Symphony crossover network", "N-104 and N-107 Crossover Refresh"];
 
 // ---- 1. the catalog: what the import wrote is whole, and a bad hand edit costs one entry, never a page ---------------
 {
@@ -133,8 +133,8 @@ const REMOVED = ["Damping Debate", "Bozak Multiple Terminals", "Single and Bi-am
   assert.equal((xpage.match(/<img [^>]*data-full=/g) || []).length, pics, "every picture, under each of its models");
   assert.match(xpage, /alt="N-104T Symphony Layout"/, "a picture is named for what it shows");
   // a crossover document: its models, back to the Crossovers page, and prev/next among the crossover documents only
-  const refresh = pages["bozak/crossovers/n-104-and-n-107-crossover-refresh.html"];
-  assert.match(refresh, /<p class="bz-kicker">Crossovers &middot; N-104, N-107<\/p>/);
+  const refresh = pages["bozak/crossovers/n-10102-crossover.html"];
+  assert.match(refresh, /<p class="bz-kicker">Crossovers &middot; N-10102<\/p>/);
   assert.match(refresh, /<a href="\/bozak\/crossovers\/">Crossovers<\/a>/);
   for (const m of refresh.match(/<nav class="bz-pager"[\s\S]*?<\/nav>/)[0].matchAll(/href="([^"]+)"/g)) assert.match(m[1], /^\/bozak\/crossovers\/[a-z0-9-]+$/);
   assert.ok(Object.keys(pages).filter((k) => k.startsWith("bozak/crossovers/") && k !== "bozak/crossovers/index.html").every((k) => /class="on" aria-current="page">Crossovers</.test(pages[k])), "the menu marks Crossovers");
@@ -297,7 +297,7 @@ const REMOVED = ["Damping Debate", "Bozak Multiple Terminals", "Single and Bi-am
   // the crossover models: a box each, labelled with what the model has
   const models = bz.crossoverIndex(catalog).flatMap((f) => f.models);
   assert.equal($("bozak-models").querySelectorAll("textarea").length, models.length, "a text box per crossover model");
-  assert.match(w.document.querySelector('label[for="bz-x-n-104"]').textContent, /^N-104 \(1 document, \d+ photos\)$/);
+  assert.match(w.document.querySelector('label[for="bz-x-n-106"]').textContent, /^N-106 \(1 document, \d+ photos\)$/);
   $("bz-crossovers-intro").value = "Crossovers.";
   $("bz-crossovers-intro").dispatchEvent(new w.Event("input", { bubbles: true }));
   $("bz-x-n-104").value = "The N-104.";
