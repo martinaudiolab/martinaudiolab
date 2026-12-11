@@ -123,6 +123,10 @@ REMOVED = {
     "Technical Information/Crossover Networks Active or Passive/misc/PassiveCrossoversMadeEasy.pdf",
     "Technical Information/Crossover Networks Active or Passive/misc/Symphony-p",
     "Technical Information/Crossover Networks Active or Passive/N104/N-104 & N-107 Crossover Refresh.pdf",
+    # taken out of the Technical Library
+    "Technical Information/Tweeter+goldwood-gt-322-more-info.pdf",
+    "Technical Information/Biamping/BozakOriginalSingle_BiampTerms.jpg",
+    "Technical Information/_23_1.jpg",
 }
 
 # The Crossovers page: the crossover documents and photos, by model, instead of in the Technical Library. Each model
@@ -186,8 +190,6 @@ OVERRIDES = {
     "Technical Information/1975 Damping Damping Factor and Damn Nonsense Floyd Toole.pdf": {"title": "Damping, Damping Factor and Damn Nonsense (Floyd Toole)"},
     "Technical Information/B4000_Review.jpg": {"title": "B-4000 Review"},
     "Technical Information/N-104T+Symphony+Visual+Layout+for+POST.jpg": {"title": "N-104T Symphony Layout"},
-    "Technical Information/Tweeter+goldwood-gt-322-more-info.pdf": {"title": "Goldwood GT-322 Tweeter"},
-    "Technical Information/_23_1.jpg": {"title": "Round Bozak Cabinet"},
     "Technical Information/_Bozak_CM-109-23.pdf": {"title": "CM-109-23"},
     "Technical Information/_Bozak_CM-450.pdf": {"title": "CM-450"},
     "Technical Information/_Bozak_Dealer_May_1970.pdf": {"title": "Bozak Dealer, May 1970", "year": 1970},
@@ -195,7 +197,6 @@ OVERRIDES = {
     "Technical Information/_Grouplbs_Bozak&McIntosh_System.pdf": {"title": "A Bozak and McIntosh System"},
     "Technical Information/Biamping/Bi Amp N106B.pdf": {"title": "Bi-amping the N-106B"},
     "Technical Information/Biamping/Bi-amp_B-4000.pdf": {"title": "Bi-amping the B-4000"},
-    "Technical Information/Biamping/BozakOriginalSingle_BiampTerms.jpg": {"title": "Original Single and Bi-amp Terminals"},
     "Technical Information/Biamping/BozakSingle_BiampTerms&#39;78.jpg": {"title": "Single and Bi-amp Terminals, 1978", "year": 1978},
     "Technical Information/Biamping/Convertible bi-singlewiring diagram.pdf": {"title": "Convertible Bi-amp and Single Wiring Diagram"},
     "Technical Information/Biamping/Judy_Biamped_B410_B4000_Hookup.pdf": {"title": "Bi-amped B-410 and B-4000 Hookup"},

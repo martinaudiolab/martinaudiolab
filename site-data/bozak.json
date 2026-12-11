@@ -1364,23 +1364,6 @@
     },
     {
       "collection": "library",
-      "title": "Round Bozak Cabinet",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Articles & papers",
-      "description": "",
-      "source": "Technical Information/_23_1.jpg",
-      "type": "image",
-      "slug": "round-bozak-cabinet",
-      "file": "bozak/files/library/round-bozak-cabinet.jpg",
-      "bytes": 22808,
-      "width": 400,
-      "height": 300,
-      "thumb": "images/bozak/library/round-bozak-cabinet.jpg"
-    },
-    {
-      "collection": "library",
       "title": "CM-109-23",
       "year": null,
       "date": "",
@@ -1467,23 +1450,6 @@
       "width": 1690,
       "height": 2168,
       "thumb": "images/bozak/library/b-4000-review.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Original Single and Bi-amp Terminals",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Bi-amping",
-      "description": "",
-      "source": "Technical Information/Biamping/BozakOriginalSingle_BiampTerms.jpg",
-      "type": "image",
-      "slug": "original-single-and-bi-amp-terminals",
-      "file": "bozak/files/library/original-single-and-bi-amp-terminals.jpg",
-      "bytes": 119426,
-      "width": 800,
-      "height": 600,
-      "thumb": "images/bozak/library/original-single-and-bi-amp-terminals.jpg"
     },
     {
       "collection": "library",
@@ -1859,24 +1825,6 @@
       "width": 557,
       "height": 818,
       "thumb": "images/bozak/library/1974-u-s-patent-3-837-425-edge-damped-diaphragm.jpg"
-    },
-    {
-      "collection": "library",
-      "title": "Goldwood GT-322 Tweeter",
-      "year": null,
-      "date": "",
-      "decade": "undated",
-      "topic": "Articles & papers",
-      "description": "",
-      "source": "Technical Information/Tweeter+goldwood-gt-322-more-info.pdf",
-      "type": "pdf",
-      "slug": "goldwood-gt-322-tweeter",
-      "file": "bozak/files/library/goldwood-gt-322-tweeter.pdf",
-      "pages": 1,
-      "bytes": 326317,
-      "width": 612,
-      "height": 792,
-      "thumb": "images/bozak/library/goldwood-gt-322-tweeter.jpg"
     },
     {
       "collection": "library",

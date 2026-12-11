@@ -16,7 +16,7 @@ const content = normalizeContent({});
 const hasPage = (i) => i.collection !== "crossovers" || i.type === "pdf";
 const crossoverItems = catalog.items.filter((i) => i.collection === "crossovers");
 // taken out of the archive on purpose (scripts/import-bozak.py, REMOVED)
-const REMOVED = ["Damping Debate", "Bozak Multiple Terminals", "Single and Bi-amp Terminals, 1978", "Damn Nonsense", "B-301A Tempo Crossover",
+const REMOVED = ["Damping Debate", "Goldwood GT-322", "Original Single and Bi-amp Terminals", "Round Bozak Cabinet", "Bozak Multiple Terminals", "Single and Bi-amp Terminals, 1978", "Damn Nonsense", "B-301A Tempo Crossover",
   "A Bozak and McIntosh System", "B-4000 Crossover Circuit", "Bi-Amp Switching", "Bi-amped B-410 and B-4000 Hookup", "Bi-amping the B-4000",
   "Bi-amping the N-106B", "Convertible Bi-amp and Single Wiring Diagram", "Convertible N-107T", "Grill Cloth Replacement",
   "Horizontal 2-Way Bi-amping", "McIntosh MC7200",
