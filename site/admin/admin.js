@@ -456,13 +456,13 @@
     });
   }
 
-  // The Bozak Archive tab: a text for each driver version on the Transducers page. The versions come from the archive's
-  // catalog (the build lists them in /bozak/transducers.json); the texts are kept in the site content.
+  // The Bozak Archive tab: a text for each driver version on the Drivers page. The versions come from the archive's
+  // catalog (the build lists them in /bozak/drivers.json); the texts are kept in the site content.
   var bozakFamilies = null;
   var bozakLoading = false;
   // An older publisher Worker does not know the archive's text yet (on load, and in what a save returns).
   function ensureBozak() {
-    content.bozak = content.bozak || { title: "The Bozak Archive", intro: "", transducers_intro: "", versions: {} };
+    content.bozak = content.bozak || { title: "The Bozak Archive", intro: "", drivers_intro: "", versions: {} };
     if (!content.bozak.versions || typeof content.bozak.versions !== "object") content.bozak.versions = {};
   }
 
@@ -472,7 +472,7 @@
     if (!bozakFamilies) {
       if (bozakLoading) return;
       bozakLoading = true;
-      fetch("/bozak/transducers.json", { cache: "no-store" })
+      fetch("/bozak/drivers.json", { cache: "no-store" })
         .then(function (response) { if (!response.ok) throw new Error("HTTP " + response.status); return response.json(); })
         .then(function (list) { bozakFamilies = Array.isArray(list) ? list : []; renderBozakVersions(); })
         .catch(function () { holder.replaceChildren(el("p", { class: "hint", text: "The driver versions could not be loaded. Reload the page to try again." })); })
@@ -492,7 +492,7 @@
           else delete texts[version.key];
           markDirty();
         });
-        var photos = version.pictures === 1 ? "1 photo" : version.pictures + " photos";
+        var photos = !version.pictures ? "no photos" : version.pictures === 1 ? "1 photo" : version.pictures + " photos";
         holder.append(el("label", { for: id, text: version.title + " (" + photos + ")" }), area);
       });
     });

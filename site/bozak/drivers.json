@@ -46,9 +46,19 @@
         "pictures": 3
       },
       {
+        "key": "b-209a",
+        "title": "B-209A",
+        "pictures": 0
+      },
+      {
         "key": "b-209b",
         "title": "B-209B",
         "pictures": 4
+      },
+      {
+        "key": "b-209bc",
+        "title": "B-209Bc",
+        "pictures": 0
       },
       {
         "key": "b-209c",
@@ -56,13 +66,8 @@
         "pictures": 4
       },
       {
-        "key": "b-450",
-        "title": "B-450",
-        "pictures": 3
-      },
-      {
-        "key": "b-800a",
-        "title": "B-800A",
+        "key": "b-800",
+        "title": "B-800",
         "pictures": 4
       },
       {
@@ -77,14 +82,9 @@
     "title": "Woofers",
     "versions": [
       {
-        "key": "b-199a-early",
-        "title": "B-199A (early)",
-        "pictures": 7
-      },
-      {
-        "key": "b-199a-later",
-        "title": "B-199A (later)",
-        "pictures": 2
+        "key": "b-199a",
+        "title": "B-199 / B-199A",
+        "pictures": 9
       },
       {
         "key": "b-199a-ceramic",
@@ -95,11 +95,6 @@
         "key": "b-199bc",
         "title": "B-199Bc",
         "pictures": 4
-      },
-      {
-        "key": "woofer-repair",
-        "title": "Repairing a torn cone",
-        "pictures": 9
       }
     ]
   }

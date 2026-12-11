@@ -1,6 +1,6 @@
 // The Bozak archive (/bozak/): a home page, one page per collection (brochures, price lists, interviews, manuals,
 // the technical library) with its documents grouped by decade, one page per document with the PDF readable in the
-// page (assets/js/bozak-viewer.js), and the Transducers page. Built from site-data/bozak.json, which
+// page (assets/js/bozak-viewer.js), and the Drivers page. Built from site-data/bozak.json, which
 // scripts/import-bozak.py writes, and the archive's text in the site content (the admin's Bozak Archive tab).
 // Pure string code: the build supplies the data.
 
@@ -21,7 +21,7 @@ export const BOZAK_COLLECTIONS = [
   { key: "manuals", title: "Operating Manuals & Schematics", tab: "Manuals", noun: ["document", "documents"], about: "Operating and instruction manuals, schematics and wiring diagrams." },
   { key: "library", title: "Technical Library", tab: "Technical Library", noun: ["document", "documents"], about: "Articles and papers, building plans, crossover networks, bi-amping and patents." }
 ];
-export const TRANSDUCERS_PAGE = { key: "transducers", file: "bozak/transducers.html", title: "Transducers", tab: "Transducers" };
+export const DRIVERS_PAGE = { key: "drivers", file: "bozak/drivers.html", title: "Drivers", tab: "Drivers" };
 
 /** The decade groups, in order. A document's decade comes from its date (or its folder in the archive). */
 export const DECADES = [
@@ -76,7 +76,7 @@ export function normalizeCatalog(input) {
     seen.add(o.collection + "/" + o.slug);
     return item;
   }).filter(Boolean);
-  const transducers = (Array.isArray(data.transducers) ? data.transducers : []).map((f) => {
+  const drivers = (Array.isArray(data.drivers) ? data.drivers : []).map((f) => {
     const fam = f && typeof f === "object" ? f : {};
     if (!SLUG.test(fam.key || "")) return null;
     const versions = (Array.isArray(fam.versions) ? fam.versions : []).map((v) => {
@@ -85,7 +85,7 @@ export function normalizeCatalog(input) {
     }).filter(Boolean);
     return { key: fam.key, title: text(fam.title, 80) || fam.key, versions };
   }).filter(Boolean);
-  return { items, transducers };
+  return { items, drivers };
 }
 
 /** Oldest first; undated last; then by title. */
@@ -120,13 +120,13 @@ function extentOf(item) {
 const paragraphs = (value) => String(value || "").split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean)
   .map((p) => "<p>" + esc(p).replace(/\n/g, "<br>") + "</p>").join("");
 
-/** The archive's own menu: the home page, each collection and the Transducers page, with the current one marked. */
+/** The archive's own menu: the home page, each collection and the Drivers page, with the current one marked. */
 function tabsHtml(active) {
   const tab = (href, label, on) => '<a href="' + esc(pageUrl(href)) + '"' + (on ? ' class="on" aria-current="page"' : "") + ">" + esc(label) + "</a>";
   return '<div class="blog-sections bz-tabs" role="navigation" aria-label="' + BOZAK_NAME + '">' +
     tab(BOZAK_FOLDER + "/index.html", "Archive", active === "home") +
     BOZAK_COLLECTIONS.map((c) => tab(collectionPath(c.key), c.tab, active === c.key)).join("") +
-    tab(TRANSDUCERS_PAGE.file, TRANSDUCERS_PAGE.tab, active === TRANSDUCERS_PAGE.key) + "</div>";
+    tab(DRIVERS_PAGE.file, DRIVERS_PAGE.tab, active === DRIVERS_PAGE.key) + "</div>";
 }
 
 /** Home > Bozak Archive > ... ; the last entry is the current page. */
@@ -166,14 +166,14 @@ function photosHtml(pictures, label, layout) {
 const ARCHIVE_JS = '<script src="' + jsUrl("bozak-archive.js") + '" defer></script>';
 const archiveShell = (content, o) => shell(content, Object.assign({ bodyClass: "navbar bozak" }, o));
 
-/** The archive's home page: the banner, the introduction, and a card for each collection and the Transducers page. */
+/** The archive's home page: the banner, the introduction, and a card for each collection and the Drivers page. */
 export function renderBozakHome(content, catalog) {
   const b = content.bozak;
   const items = catalog.items;
   const slides = [{ image: BOZAK_BANNER, alt: "" }];
   const hero = heroHtml({
     slides, title: b.title, subtitle: "Rudy Bozak and his loudspeakers" + (spanOf(items) ? ", " + spanOf(items) : ""), label: b.title,
-    actions: [{ label: "Browse the brochures", href: collectionPath("brochures"), primary: true }, { label: "Transducers", href: TRANSDUCERS_PAGE.file }]
+    actions: [{ label: "Browse the brochures", href: collectionPath("brochures"), primary: true }, { label: "Drivers", href: DRIVERS_PAGE.file }]
   });
   const covers = (list) => list.slice(0, 3).map((i) => '<img src="' + esc(assetUrl(i.thumb)) + '" alt="" loading="lazy" decoding="async">').join("");
   const cards = BOZAK_COLLECTIONS.map((c) => {
@@ -185,16 +185,16 @@ export function renderBozakHome(content, catalog) {
       '<span class="bz-shelf-text"><span class="bz-shelf-title">' + esc(c.title) + "</span><span class=\"bz-shelf-about\">" + esc(c.about) + "</span>" +
       '<span class="bz-shelf-meta">' + esc(count(list.length, c.noun)) + (spanOf(list) ? ", " + esc(spanOf(list)) : "") + "</span></span></a>";
   }).join("");
-  const driverPics = catalog.transducers.flatMap((f) => f.versions.flatMap((v) => v.pictures)).filter((p) => p.width >= 600);
-  const transducerCard = catalog.transducers.length
-    ? '<a class="bz-shelf" href="' + esc(pageUrl(TRANSDUCERS_PAGE.file)) + '"><span class="bz-stack">' +
+  const driverPics = catalog.drivers.flatMap((f) => f.versions.flatMap((v) => v.pictures)).filter((p) => p.width >= 600);
+  const driverCard = catalog.drivers.length
+    ? '<a class="bz-shelf" href="' + esc(pageUrl(DRIVERS_PAGE.file)) + '"><span class="bz-stack">' +
       [0, Math.floor(driverPics.length / 2), driverPics.length - 1].map((n) => driverPics[n]).filter(Boolean)
         .map((p) => '<img src="' + esc(assetUrl(p.thumb || p.file)) + '" alt="" loading="lazy" decoding="async">').join("") + "</span>" +
-      '<span class="bz-shelf-text"><span class="bz-shelf-title">' + TRANSDUCERS_PAGE.title + '</span><span class="bz-shelf-about">' + esc(b.transducers_intro) + "</span>" +
-      '<span class="bz-shelf-meta">' + count(catalog.transducers.reduce((n, f) => n + f.versions.length, 0), ["version", "versions"]) + "</span></span></a>"
+      '<span class="bz-shelf-text"><span class="bz-shelf-title">' + DRIVERS_PAGE.title + '</span><span class="bz-shelf-about">' + esc(b.drivers_intro) + "</span>" +
+      '<span class="bz-shelf-meta">' + count(catalog.drivers.reduce((n, f) => n + f.versions.length, 0), ["version", "versions"]) + "</span></span></a>"
     : "";
   const inner = tabsHtml("home") + '<div class="bz-intro">' + paragraphs(b.intro) + "</div>" +
-    '<div class="bz-shelves">' + cards + transducerCard + "</div>";
+    '<div class="bz-shelves">' + cards + driverCard + "</div>";
   return shell(content, {
     bodyClass: "home bozak",
     title: b.title + " - " + content.site_name,
@@ -283,23 +283,23 @@ export function renderBozakItem(content, catalog, item) {
   });
 }
 
-/** The Transducers page: each family of drivers, and each version with its text (Bozak Archive tab) and photos. */
-export function renderBozakTransducers(content, catalog) {
+/** The Drivers page: each family of drivers, and each version with its text (Bozak Archive tab) and photos. */
+export function renderBozakDrivers(content, catalog) {
   const b = content.bozak;
-  const jump = '<nav class="bz-jump" aria-label="Driver families">' + catalog.transducers.map((f) => '<a href="#' + esc(f.key) + '">' + esc(f.title) + "</a>").join("") + "</nav>";
-  const families = catalog.transducers.map((f) =>
+  const jump = '<nav class="bz-jump" aria-label="Driver families">' + catalog.drivers.map((f) => '<a href="#' + esc(f.key) + '">' + esc(f.title) + "</a>").join("") + "</nav>";
+  const families = catalog.drivers.map((f) =>
     '<section class="bz-family" id="' + esc(f.key) + '" aria-labelledby="f-' + esc(f.key) + '"><h2 id="f-' + esc(f.key) + '">' + esc(f.title) + "</h2>" +
     f.versions.map((v) => '<section class="bz-version" id="' + esc(v.key) + '"><h3>' + esc(v.title) + "</h3>" +
       (b.versions[v.key] ? '<div class="bz-description">' + paragraphs(b.versions[v.key]) + "</div>" : "") +
       (v.pictures.length ? photosHtml(v.pictures, v.title, "grid") : "") + "</section>").join("") + "</section>").join("");
-  const inner = crumbsHtml([[TRANSDUCERS_PAGE.file, TRANSDUCERS_PAGE.title]]) + tabsHtml(TRANSDUCERS_PAGE.key) +
-    '<header class="bz-head"><h1>' + TRANSDUCERS_PAGE.title + "</h1>" + paragraphs(b.transducers_intro) + "</header>" + jump + families;
-  const first = catalog.transducers.flatMap((f) => f.versions.flatMap((v) => v.pictures)).find((p) => p.width >= 600);
+  const inner = crumbsHtml([[DRIVERS_PAGE.file, DRIVERS_PAGE.title]]) + tabsHtml(DRIVERS_PAGE.key) +
+    '<header class="bz-head"><h1>' + DRIVERS_PAGE.title + "</h1>" + paragraphs(b.drivers_intro) + "</header>" + jump + families;
+  const first = catalog.drivers.flatMap((f) => f.versions.flatMap((v) => v.pictures)).find((p) => p.width >= 600);
   return archiveShell(content, {
-    title: "Bozak Transducers - " + BOZAK_NAME + " - " + content.site_name,
-    description: String(b.transducers_intro || "The drivers Rudy Bozak designed.").split("\n")[0].slice(0, 200),
+    title: "Bozak Drivers - " + BOZAK_NAME + " - " + content.site_name,
+    description: String(b.drivers_intro || "The drivers Rudy Bozak designed.").split("\n")[0].slice(0, 200),
     inner,
-    active: TRANSDUCERS_PAGE.file,
+    active: DRIVERS_PAGE.file,
     head: first ? '<link rel="preload" as="image" href="' + esc(assetUrl(first.thumb || first.file)) + '">' : "",
     scripts: '<script src="' + jsUrl("lightbox.js") + '" defer></script>' + ARCHIVE_JS
   });
@@ -307,14 +307,14 @@ export function renderBozakTransducers(content, catalog) {
 
 /**
  * The driver families and versions, for the admin's Bozak Archive tab, which shows a text box for each version.
- * The build writes it to site/bozak/transducers.json.
+ * The build writes it to site/bozak/drivers.json.
  */
-export function transducerIndex(catalogInput) {
-  return normalizeCatalog(catalogInput).transducers.map((f) => ({
+export function driverIndex(catalogInput) {
+  return normalizeCatalog(catalogInput).drivers.map((f) => ({
     key: f.key, title: f.title, versions: f.versions.map((v) => ({ key: v.key, title: v.title, pictures: v.pictures.length }))
   }));
 }
-export const TRANSDUCER_INDEX_FILE = BOZAK_FOLDER + "/transducers.json";
+export const DRIVER_INDEX_FILE = BOZAK_FOLDER + "/drivers.json";
 
 /** Every archive page, as { "bozak/...html": html }. */
 export function renderBozak(content, catalogInput) {
@@ -326,6 +326,6 @@ export function renderBozak(content, catalogInput) {
     pages[collectionPath(c.key)] = renderBozakCollection(content, catalog, c.key);
   }
   for (const item of catalog.items) pages[itemPath(item)] = renderBozakItem(content, catalog, item);
-  if (catalog.transducers.length) pages[TRANSDUCERS_PAGE.file] = renderBozakTransducers(content, catalog);
+  if (catalog.drivers.length) pages[DRIVERS_PAGE.file] = renderBozakDrivers(content, catalog);
   return pages;
 }

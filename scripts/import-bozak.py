@@ -46,7 +46,7 @@ COLLECTIONS = [
     {"key": "library", "sources": [("Technical Information", False), ("Library", True)],
      "skip": ["Technical Information/Operating Manuals and Schematics", "Technical Information/Driver Information"]},
 ]
-TRANSDUCER_SOURCE = "Technical Information/Driver Information"
+DRIVER_SOURCE = "Technical Information/Driver Information"
 
 # The Technical Library's topics, from the first folder under the source; files at the top are articles and papers.
 TOPICS = {
@@ -157,19 +157,21 @@ OVERRIDES = {
     "Technical Information/Patents/BOZAK_3837425_EDGE_DAMPED_DIAPHRAGM.pdf": {"title": "U.S. Patent 3,837,425: Edge-Damped Diaphragm", "year": 1974},
 }
 
-# The Transducers page: one entry per driver version, from the folders under TRANSDUCER_SOURCE.
-TRANSDUCERS = [
-    {"key": "early", "title": "Early drivers", "versions": [("early-drivers", "Early production drivers", "Early Drivers")]},
+# The Drivers page: one entry per driver version, with the folders under DRIVER_SOURCE its photos come from (in
+# order), or none for a version known only from the literature. Each version's text is written on the admin's Bozak
+# Archive tab, by its key. The torn-cone repair photos (Woofers/Woofer Tear) and the B-450 (Midranges/B450) are left out.
+DRIVERS = [
+    {"key": "early", "title": "Early drivers", "versions": [("early-drivers", "Early production drivers", ["Early Drivers"])]},
     {"key": "tweeters", "title": "Tweeters", "versions": [
-        ("b-200x", "B-200X", "Tweeters/B200X"), ("b-200y", "B-200Y", "Tweeters/B200Y"),
-        ("b-200yc", "B-200Yc", "Tweeters/B200Yc"), ("b-200zc", "B-200Zc", "Tweeters/B200Zc")]},
+        ("b-200x", "B-200X", ["Tweeters/B200X"]), ("b-200y", "B-200Y", ["Tweeters/B200Y"]),
+        ("b-200yc", "B-200Yc", ["Tweeters/B200Yc"]), ("b-200zc", "B-200Zc", ["Tweeters/B200Zc"])]},
     {"key": "midranges", "title": "Midranges", "versions": [
-        ("b-209", "B-209", "Midranges/B209"), ("b-209b", "B-209B", "Midranges/B209B"), ("b-209c", "B-209C", "Midranges/B209C"),
-        ("b-450", "B-450", "Midranges/B450"), ("b-800a", "B-800A", "Midranges/B800A"), ("mid-dome", "Midrange dome", "Midranges/Mid Dome")]},
+        ("b-209", "B-209", ["Midranges/B209"]), ("b-209a", "B-209A", []), ("b-209b", "B-209B", ["Midranges/B209B"]),
+        ("b-209bc", "B-209Bc", []), ("b-209c", "B-209C", ["Midranges/B209C"]), ("b-800", "B-800", ["Midranges/B800A"]),
+        ("mid-dome", "Midrange dome", ["Midranges/Mid Dome"])]},
     {"key": "woofers", "title": "Woofers", "versions": [
-        ("b-199a-early", "B-199A (early)", "Woofers/B199A Old"), ("b-199a-later", "B-199A (later)", "Woofers/B199a Newer"),
-        ("b-199a-ceramic", "B-199A ceramic", "Woofers/B199A Ceramic"), ("b-199bc", "B-199Bc", "Woofers/B199Bc"),
-        ("woofer-repair", "Repairing a torn cone", "Woofers/Woofer Tear")]},
+        ("b-199a", "B-199 / B-199A", ["Woofers/B199A Old", "Woofers/B199a Newer"]),
+        ("b-199a-ceramic", "B-199A ceramic", ["Woofers/B199A Ceramic"]), ("b-199bc", "B-199Bc", ["Woofers/B199Bc"])]},
 ]
 
 DECADE_FOLDERS = {"1950-59": "1950s", "1960-1969": "1960s", "1970-1979": "1970s", "1980-1989": "1980s"}
@@ -328,7 +330,7 @@ def make_banner(items):
     canvas.save(THUMBS / "banner.jpg", quality=80, progressive=True, optimize=True)
 
 
-def prune(items, transducers, dry_run=False):
+def prune(items, drivers, dry_run=False):
     """Deletes the files of documents and photos that are no longer in the archive (removed from the source folders,
     excluded, or renamed), so the site does not keep serving them. Returns what it removed (or would remove)."""
     keep = {THUMBS / "banner.jpg"}
@@ -338,7 +340,7 @@ def prune(items, transducers, dry_run=False):
             keep.add(REPO / "site" / item["file"])
         for p in item.get("pictures", []):
             keep.update({REPO / "site" / p["file"], REPO / "site" / p["thumb"]})
-    for family in transducers:
+    for family in drivers:
         for version in family["versions"]:
             for p in version["pictures"]:
                 keep.update({REPO / "site" / p["file"], REPO / "site" / p["thumb"]})
@@ -372,7 +374,7 @@ def main():
     args = parser.parse_args()
     if args.check_unused:
         data = json.loads(CATALOG.read_text(encoding="utf-8"))
-        print(len(prune(data["items"], data["transducers"], dry_run=True)), "unused files")
+        print(len(prune(data["items"], data["drivers"], dry_run=True)), "unused files")
         return
     if args.banner_only:
         make_banner(json.loads(CATALOG.read_text(encoding="utf-8"))["items"])
@@ -382,7 +384,7 @@ def main():
     if not source.is_dir():
         sys.exit("Source folder not found: " + str(source))
 
-    old = json.loads(CATALOG.read_text(encoding="utf-8")) if CATALOG.exists() else {"items": [], "transducers": []}
+    old = json.loads(CATALOG.read_text(encoding="utf-8")) if CATALOG.exists() else {"items": [], "drivers": []}
     kept = {item["source"]: item for item in old.get("items", [])}
     seen_hashes = set()
     items, galleries = [], {}
@@ -487,19 +489,22 @@ def main():
         record["thumb"] = site_rel(thumb)
         out_items.append(record)
 
-    # the Transducers page: each version's pictures
-    transducers = []
-    for family in TRANSDUCERS:
+    # the Drivers page: each version's pictures
+    drivers = []
+    for family in DRIVERS:
         versions = []
-        for vkey, vtitle, folder in family["versions"]:
-            base = source / TRANSDUCER_SOURCE / folder
+        for vkey, vtitle, folders in family["versions"]:
             pictures = []
-            dest_dir = FILES / "transducers" / vkey
-            dest_dir.mkdir(parents=True, exist_ok=True)
-            thumb_dir = THUMBS / "transducers" / vkey
-            thumb_dir.mkdir(parents=True, exist_ok=True)
+            dest_dir = FILES / "drivers" / vkey
+            thumb_dir = THUMBS / "drivers" / vkey
+            if folders:
+                dest_dir.mkdir(parents=True, exist_ok=True)
+                thumb_dir.mkdir(parents=True, exist_ok=True)
             n = 0
-            for path in sorted((p for p in base.glob("*") if p.is_file()), key=lambda x: x.name.lower()):
+            # folder by folder, in the order given; within a folder by name
+            found = [p for folder in folders
+                     for p in sorted((q for q in (source / DRIVER_SOURCE / folder).glob("*") if q.is_file()), key=lambda x: x.name.lower())]
+            for path in found:
                 kind = kind_of(path)
                 if not kind or kind == "pdf":
                     continue
@@ -509,20 +514,20 @@ def main():
                 thumb_from_picture(dest, small)
                 pictures.append({"file": site_rel(dest), "thumb": site_rel(small), "width": w, "height": h, "source": path.relative_to(source).as_posix()})
             versions.append({"key": vkey, "title": vtitle, "pictures": pictures})
-        transducers.append({"key": family["key"], "title": family["title"], "versions": versions})
+        drivers.append({"key": family["key"], "title": family["title"], "versions": versions})
     # hand-edited version titles win
-    old_titles = {v["key"]: v["title"] for f in old.get("transducers", []) for v in f.get("versions", [])}
-    for family in transducers:
+    old_titles = {v["key"]: v["title"] for f in old.get("drivers", []) for v in f.get("versions", [])}
+    for family in drivers:
         for version in family["versions"]:
             version["title"] = old_titles.get(version["key"], version["title"])
 
     make_banner(out_items)
-    prune(out_items, transducers)
+    prune(out_items, drivers)
 
-    CATALOG.write_text(json.dumps({"items": out_items, "transducers": transducers}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    CATALOG.write_text(json.dumps({"items": out_items, "drivers": drivers}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     total = sum(i["bytes"] for i in out_items)
     print("Imported", len(out_items), "entries,", round(total / 1048576, 1), "MB, and",
-          sum(len(v["pictures"]) for f in transducers for v in f["versions"]), "transducer pictures. Catalog:", CATALOG.relative_to(REPO))
+          sum(len(v["pictures"]) for f in drivers for v in f["versions"]), "driver pictures. Catalog:", CATALOG.relative_to(REPO))
 
 
 if __name__ == "__main__":

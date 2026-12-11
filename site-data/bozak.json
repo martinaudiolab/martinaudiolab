@@ -2926,7 +2926,7 @@
       "thumb": "images/bozak/library/1978-time-delay-and-concert-hall-sound.jpg"
     }
   ],
-  "transducers": [
+  "drivers": [
     {
       "key": "early",
       "title": "Early drivers",
@@ -2936,43 +2936,43 @@
           "title": "Early production drivers",
           "pictures": [
             {
-              "file": "bozak/files/transducers/early-drivers/1.jpg",
-              "thumb": "images/bozak/transducers/early-drivers/1.jpg",
+              "file": "bozak/files/drivers/early-drivers/1.jpg",
+              "thumb": "images/bozak/drivers/early-drivers/1.jpg",
               "width": 1500,
               "height": 1000,
               "source": "Technical Information/Driver Information/Early Drivers/B-199_Front_2w.jpg"
             },
             {
-              "file": "bozak/files/transducers/early-drivers/2.jpg",
-              "thumb": "images/bozak/transducers/early-drivers/2.jpg",
+              "file": "bozak/files/drivers/early-drivers/2.jpg",
+              "thumb": "images/bozak/drivers/early-drivers/2.jpg",
               "width": 1500,
               "height": 1000,
               "source": "Technical Information/Driver Information/Early Drivers/B-199_Frontw.jpg"
             },
             {
-              "file": "bozak/files/transducers/early-drivers/3.jpg",
-              "thumb": "images/bozak/transducers/early-drivers/3.jpg",
+              "file": "bozak/files/drivers/early-drivers/3.jpg",
+              "thumb": "images/bozak/drivers/early-drivers/3.jpg",
               "width": 1500,
               "height": 1000,
               "source": "Technical Information/Driver Information/Early Drivers/B-200XA-1_2arrayw.jpg"
             },
             {
-              "file": "bozak/files/transducers/early-drivers/4.jpg",
-              "thumb": "images/bozak/transducers/early-drivers/4.jpg",
+              "file": "bozak/files/drivers/early-drivers/4.jpg",
+              "thumb": "images/bozak/drivers/early-drivers/4.jpg",
               "width": 1500,
               "height": 1125,
               "source": "Technical Information/Driver Information/Early Drivers/B-200XA-Array&#39;49_50w.jpg"
             },
             {
-              "file": "bozak/files/transducers/early-drivers/5.jpg",
-              "thumb": "images/bozak/transducers/early-drivers/5.jpg",
+              "file": "bozak/files/drivers/early-drivers/5.jpg",
+              "thumb": "images/bozak/drivers/early-drivers/5.jpg",
               "width": 655,
               "height": 643,
               "source": "Technical Information/Driver Information/Early Drivers/B199_2.jpg"
             },
             {
-              "file": "bozak/files/transducers/early-drivers/6.jpg",
-              "thumb": "images/bozak/transducers/early-drivers/6.jpg",
+              "file": "bozak/files/drivers/early-drivers/6.jpg",
+              "thumb": "images/bozak/drivers/early-drivers/6.jpg",
               "width": 629,
               "height": 648,
               "source": "Technical Information/Driver Information/Early Drivers/B199_Mag1.jpg"
@@ -2990,36 +2990,36 @@
           "title": "B-200X",
           "pictures": [
             {
-              "file": "bozak/files/transducers/b-200x/1.jpg",
-              "thumb": "images/bozak/transducers/b-200x/1.jpg",
+              "file": "bozak/files/drivers/b-200x/1.jpg",
+              "thumb": "images/bozak/drivers/b-200x/1.jpg",
               "width": 400,
               "height": 300,
               "source": "Technical Information/Driver Information/Tweeters/B200X/bozak-tweeter-pair-model-200_1_ea3a54a1233a89006e4db258bafe9378.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-200x/2.jpg",
-              "thumb": "images/bozak/transducers/b-200x/2.jpg",
+              "file": "bozak/files/drivers/b-200x/2.jpg",
+              "thumb": "images/bozak/drivers/b-200x/2.jpg",
               "width": 259,
               "height": 194,
               "source": "Technical Information/Driver Information/Tweeters/B200X/download.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-200x/3.jpg",
-              "thumb": "images/bozak/transducers/b-200x/3.jpg",
+              "file": "bozak/files/drivers/b-200x/3.jpg",
+              "thumb": "images/bozak/drivers/b-200x/3.jpg",
               "width": 1000,
               "height": 750,
               "source": "Technical Information/Driver Information/Tweeters/B200X/IMG_5119.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-200x/4.jpg",
-              "thumb": "images/bozak/transducers/b-200x/4.jpg",
+              "file": "bozak/files/drivers/b-200x/4.jpg",
+              "thumb": "images/bozak/drivers/b-200x/4.jpg",
               "width": 400,
               "height": 400,
               "source": "Technical Information/Driver Information/Tweeters/B200X/Pair-of-Vintage-Bozak-B200X-Tweeters-Treble-Speaker.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-200x/5.jpg",
-              "thumb": "images/bozak/transducers/b-200x/5.jpg",
+              "file": "bozak/files/drivers/b-200x/5.jpg",
+              "thumb": "images/bozak/drivers/b-200x/5.jpg",
               "width": 1026,
               "height": 770,
               "source": "Technical Information/Driver Information/Tweeters/B200X/T1.jpg"
@@ -3031,29 +3031,29 @@
           "title": "B-200Y",
           "pictures": [
             {
-              "file": "bozak/files/transducers/b-200y/1.jpg",
-              "thumb": "images/bozak/transducers/b-200y/1.jpg",
+              "file": "bozak/files/drivers/b-200y/1.jpg",
+              "thumb": "images/bozak/drivers/b-200y/1.jpg",
               "width": 1296,
               "height": 968,
               "source": "Technical Information/Driver Information/Tweeters/B200Y/B-200Y.JPG"
             },
             {
-              "file": "bozak/files/transducers/b-200y/2.jpg",
-              "thumb": "images/bozak/transducers/b-200y/2.jpg",
+              "file": "bozak/files/drivers/b-200y/2.jpg",
+              "thumb": "images/bozak/drivers/b-200y/2.jpg",
               "width": 400,
               "height": 205,
               "source": "Technical Information/Driver Information/Tweeters/B200Y/bozak-b200y-aluminum-cone-alnico_1_8c19c11312075f387eb0884d94755d42.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-200y/3.jpg",
-              "thumb": "images/bozak/transducers/b-200y/3.jpg",
+              "file": "bozak/files/drivers/b-200y/3.jpg",
+              "thumb": "images/bozak/drivers/b-200y/3.jpg",
               "width": 3000,
               "height": 2250,
               "source": "Technical Information/Driver Information/Tweeters/B200Y/L+Tweet+2.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-200y/4.jpg",
-              "thumb": "images/bozak/transducers/b-200y/4.jpg",
+              "file": "bozak/files/drivers/b-200y/4.jpg",
+              "thumb": "images/bozak/drivers/b-200y/4.jpg",
               "width": 1024,
               "height": 768,
               "source": "Technical Information/Driver Information/Tweeters/B200Y/T2.jpg"
@@ -3065,15 +3065,15 @@
           "title": "B-200Yc",
           "pictures": [
             {
-              "file": "bozak/files/transducers/b-200yc/1.jpg",
-              "thumb": "images/bozak/transducers/b-200yc/1.jpg",
+              "file": "bozak/files/drivers/b-200yc/1.jpg",
+              "thumb": "images/bozak/drivers/b-200yc/1.jpg",
               "width": 2000,
               "height": 1333,
               "source": "Technical Information/Driver Information/Tweeters/B200Yc/B200Ycfull1a.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-200yc/2.jpg",
-              "thumb": "images/bozak/transducers/b-200yc/2.jpg",
+              "file": "bozak/files/drivers/b-200yc/2.jpg",
+              "thumb": "images/bozak/drivers/b-200yc/2.jpg",
               "width": 1024,
               "height": 768,
               "source": "Technical Information/Driver Information/Tweeters/B200Yc/T7.jpg"
@@ -3085,22 +3085,22 @@
           "title": "B-200Zc",
           "pictures": [
             {
-              "file": "bozak/files/transducers/b-200zc/1.jpg",
-              "thumb": "images/bozak/transducers/b-200zc/1.jpg",
+              "file": "bozak/files/drivers/b-200zc/1.jpg",
+              "thumb": "images/bozak/drivers/b-200zc/1.jpg",
               "width": 640,
               "height": 480,
               "source": "Technical Information/Driver Information/Tweeters/B200Zc/Richard&#39;s+B-200Z&#39;s+001.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-200zc/2.jpg",
-              "thumb": "images/bozak/transducers/b-200zc/2.jpg",
+              "file": "bozak/files/drivers/b-200zc/2.jpg",
+              "thumb": "images/bozak/drivers/b-200zc/2.jpg",
               "width": 640,
               "height": 480,
               "source": "Technical Information/Driver Information/Tweeters/B200Zc/Richard&#39;s+B-200Z&#39;s+003.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-200zc/3.jpg",
-              "thumb": "images/bozak/transducers/b-200zc/3.jpg",
+              "file": "bozak/files/drivers/b-200zc/3.jpg",
+              "thumb": "images/bozak/drivers/b-200zc/3.jpg",
               "width": 640,
               "height": 480,
               "source": "Technical Information/Driver Information/Tweeters/B200Zc/Richard&#39;s+B-200Z&#39;s+004.jpg"
@@ -3118,22 +3118,22 @@
           "title": "B-209",
           "pictures": [
             {
-              "file": "bozak/files/transducers/b-209/1.jpg",
-              "thumb": "images/bozak/transducers/b-209/1.jpg",
+              "file": "bozak/files/drivers/b-209/1.jpg",
+              "thumb": "images/bozak/drivers/b-209/1.jpg",
               "width": 400,
               "height": 204,
               "source": "Technical Information/Driver Information/Midranges/B209/pair-bozak-209-midrange-drivers-16_1_13aed766f8547c48d46e5a76b67c56da.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-209/2.jpg",
-              "thumb": "images/bozak/transducers/b-209/2.jpg",
+              "file": "bozak/files/drivers/b-209/2.jpg",
+              "thumb": "images/bozak/drivers/b-209/2.jpg",
               "width": 225,
               "height": 149,
               "source": "Technical Information/Driver Information/Midranges/B209/s-l225.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-209/3.jpg",
-              "thumb": "images/bozak/transducers/b-209/3.jpg",
+              "file": "bozak/files/drivers/b-209/3.jpg",
+              "thumb": "images/bozak/drivers/b-209/3.jpg",
               "width": 400,
               "height": 319,
               "source": "Technical Information/Driver Information/Midranges/B209/Vintage-Bozak-B-209-Speaker-65-Mid-Range-Tweeter.jpg"
@@ -3141,33 +3141,38 @@
           ]
         },
         {
+          "key": "b-209a",
+          "title": "B-209A",
+          "pictures": []
+        },
+        {
           "key": "b-209b",
           "title": "B-209B",
           "pictures": [
             {
-              "file": "bozak/files/transducers/b-209b/1.jpg",
-              "thumb": "images/bozak/transducers/b-209b/1.jpg",
+              "file": "bozak/files/drivers/b-209b/1.jpg",
+              "thumb": "images/bozak/drivers/b-209b/1.jpg",
               "width": 300,
               "height": 168,
               "source": "Technical Information/Driver Information/Midranges/B209B/209 pair.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-209b/2.jpg",
-              "thumb": "images/bozak/transducers/b-209b/2.jpg",
+              "file": "bozak/files/drivers/b-209b/2.jpg",
+              "thumb": "images/bozak/drivers/b-209b/2.jpg",
               "width": 800,
               "height": 639,
               "source": "Technical Information/Driver Information/Midranges/B209B/n_a (6).jpg"
             },
             {
-              "file": "bozak/files/transducers/b-209b/3.jpg",
-              "thumb": "images/bozak/transducers/b-209b/3.jpg",
+              "file": "bozak/files/drivers/b-209b/3.jpg",
+              "thumb": "images/bozak/drivers/b-209b/3.jpg",
               "width": 800,
               "height": 639,
               "source": "Technical Information/Driver Information/Midranges/B209B/n_a (7).jpg"
             },
             {
-              "file": "bozak/files/transducers/b-209b/4.jpg",
-              "thumb": "images/bozak/transducers/b-209b/4.jpg",
+              "file": "bozak/files/drivers/b-209b/4.jpg",
+              "thumb": "images/bozak/drivers/b-209b/4.jpg",
               "width": 800,
               "height": 639,
               "source": "Technical Information/Driver Information/Midranges/B209B/n_a (8).jpg"
@@ -3175,33 +3180,38 @@
           ]
         },
         {
+          "key": "b-209bc",
+          "title": "B-209Bc",
+          "pictures": []
+        },
+        {
           "key": "b-209c",
           "title": "B-209C",
           "pictures": [
             {
-              "file": "bozak/files/transducers/b-209c/1.jpg",
-              "thumb": "images/bozak/transducers/b-209c/1.jpg",
+              "file": "bozak/files/drivers/b-209c/1.jpg",
+              "thumb": "images/bozak/drivers/b-209c/1.jpg",
               "width": 400,
               "height": 204,
               "source": "Technical Information/Driver Information/Midranges/B209C/2x-bozak-209c-mid-range-speakers-16_1_dcce4ab9f7f3790fb6b444076c522914.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-209c/2.jpg",
-              "thumb": "images/bozak/transducers/b-209c/2.jpg",
+              "file": "bozak/files/drivers/b-209c/2.jpg",
+              "thumb": "images/bozak/drivers/b-209c/2.jpg",
               "width": 400,
               "height": 250,
               "source": "Technical Information/Driver Information/Midranges/B209C/bozak-209c-b209c-vintage-mids_1_4575f6d0e8c53b4659be9bf1bd42153d.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-209c/3.jpg",
-              "thumb": "images/bozak/transducers/b-209c/3.jpg",
+              "file": "bozak/files/drivers/b-209c/3.jpg",
+              "thumb": "images/bozak/drivers/b-209c/3.jpg",
               "width": 400,
               "height": 300,
               "source": "Technical Information/Driver Information/Midranges/B209C/bozak-b209c-speakers_1_1d5f1dca5a053c7f995164f214f0a0cd (1).jpg"
             },
             {
-              "file": "bozak/files/transducers/b-209c/4.jpg",
-              "thumb": "images/bozak/transducers/b-209c/4.jpg",
+              "file": "bozak/files/drivers/b-209c/4.jpg",
+              "thumb": "images/bozak/drivers/b-209c/4.jpg",
               "width": 400,
               "height": 300,
               "source": "Technical Information/Driver Information/Midranges/B209C/bozak-b209c-speakers_1_1d5f1dca5a053c7f995164f214f0a0cd.jpg"
@@ -3209,60 +3219,33 @@
           ]
         },
         {
-          "key": "b-450",
-          "title": "B-450",
+          "key": "b-800",
+          "title": "B-800",
           "pictures": [
             {
-              "file": "bozak/files/transducers/b-450/1.jpg",
-              "thumb": "images/bozak/transducers/b-450/1.jpg",
-              "width": 1024,
-              "height": 768,
-              "source": "Technical Information/Driver Information/Midranges/B450/M1.jpg"
-            },
-            {
-              "file": "bozak/files/transducers/b-450/2.jpg",
-              "thumb": "images/bozak/transducers/b-450/2.jpg",
-              "width": 1024,
-              "height": 768,
-              "source": "Technical Information/Driver Information/Midranges/B450/M2.jpg"
-            },
-            {
-              "file": "bozak/files/transducers/b-450/3.jpg",
-              "thumb": "images/bozak/transducers/b-450/3.jpg",
-              "width": 1024,
-              "height": 768,
-              "source": "Technical Information/Driver Information/Midranges/B450/M3.jpg"
-            }
-          ]
-        },
-        {
-          "key": "b-800a",
-          "title": "B-800A",
-          "pictures": [
-            {
-              "file": "bozak/files/transducers/b-800a/1.jpg",
-              "thumb": "images/bozak/transducers/b-800a/1.jpg",
+              "file": "bozak/files/drivers/b-800/1.jpg",
+              "thumb": "images/bozak/drivers/b-800/1.jpg",
               "width": 400,
               "height": 300,
               "source": "Technical Information/Driver Information/Midranges/B800A/1_8a1189680bf6281cf07518e7c0499c2e.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-800a/2.jpg",
-              "thumb": "images/bozak/transducers/b-800a/2.jpg",
+              "file": "bozak/files/drivers/b-800/2.jpg",
+              "thumb": "images/bozak/drivers/b-800/2.jpg",
               "width": 1296,
               "height": 968,
               "source": "Technical Information/Driver Information/Midranges/B800A/B-800a_perhaps.JPG"
             },
             {
-              "file": "bozak/files/transducers/b-800a/3.jpg",
-              "thumb": "images/bozak/transducers/b-800a/3.jpg",
+              "file": "bozak/files/drivers/b-800/3.jpg",
+              "thumb": "images/bozak/drivers/b-800/3.jpg",
               "width": 259,
               "height": 194,
               "source": "Technical Information/Driver Information/Midranges/B800A/download (1).jpg"
             },
             {
-              "file": "bozak/files/transducers/b-800a/4.jpg",
-              "thumb": "images/bozak/transducers/b-800a/4.jpg",
+              "file": "bozak/files/drivers/b-800/4.jpg",
+              "thumb": "images/bozak/drivers/b-800/4.jpg",
               "width": 259,
               "height": 194,
               "source": "Technical Information/Driver Information/Midranges/B800A/download.jpg"
@@ -3274,36 +3257,36 @@
           "title": "Midrange dome",
           "pictures": [
             {
-              "file": "bozak/files/transducers/mid-dome/1.jpg",
-              "thumb": "images/bozak/transducers/mid-dome/1.jpg",
+              "file": "bozak/files/drivers/mid-dome/1.jpg",
+              "thumb": "images/bozak/drivers/mid-dome/1.jpg",
               "width": 3000,
               "height": 2000,
               "source": "Technical Information/Driver Information/Midranges/Mid Dome/DomeDepth.jpg"
             },
             {
-              "file": "bozak/files/transducers/mid-dome/2.jpg",
-              "thumb": "images/bozak/transducers/mid-dome/2.jpg",
+              "file": "bozak/files/drivers/mid-dome/2.jpg",
+              "thumb": "images/bozak/drivers/mid-dome/2.jpg",
               "width": 2560,
               "height": 1920,
               "source": "Technical Information/Driver Information/Midranges/Mid Dome/DomeMeasurements.jpg"
             },
             {
-              "file": "bozak/files/transducers/mid-dome/3.jpg",
-              "thumb": "images/bozak/transducers/mid-dome/3.jpg",
+              "file": "bozak/files/drivers/mid-dome/3.jpg",
+              "thumb": "images/bozak/drivers/mid-dome/3.jpg",
               "width": 2560,
               "height": 1920,
               "source": "Technical Information/Driver Information/Midranges/Mid Dome/Domes.jpg"
             },
             {
-              "file": "bozak/files/transducers/mid-dome/4.jpg",
-              "thumb": "images/bozak/transducers/mid-dome/4.jpg",
+              "file": "bozak/files/drivers/mid-dome/4.jpg",
+              "thumb": "images/bozak/drivers/mid-dome/4.jpg",
               "width": 2560,
               "height": 1920,
               "source": "Technical Information/Driver Information/Midranges/Mid Dome/Domes_+sidebyside.jpg"
             },
             {
-              "file": "bozak/files/transducers/mid-dome/5.jpg",
-              "thumb": "images/bozak/transducers/mid-dome/5.jpg",
+              "file": "bozak/files/drivers/mid-dome/5.jpg",
+              "thumb": "images/bozak/drivers/mid-dome/5.jpg",
               "width": 2560,
               "height": 1920,
               "source": "Technical Information/Driver Information/Midranges/Mid Dome/InsideDomeView.jpg"
@@ -3317,74 +3300,68 @@
       "title": "Woofers",
       "versions": [
         {
-          "key": "b-199a-early",
-          "title": "B-199A (early)",
+          "key": "b-199a",
+          "title": "B-199 / B-199A",
           "pictures": [
             {
-              "file": "bozak/files/transducers/b-199a-early/1.jpg",
-              "thumb": "images/bozak/transducers/b-199a-early/1.jpg",
+              "file": "bozak/files/drivers/b-199a/1.jpg",
+              "thumb": "images/bozak/drivers/b-199a/1.jpg",
               "width": 640,
               "height": 480,
               "source": "Technical Information/Driver Information/Woofers/B199A Old/75232b49-aefe-49ac-9411-6d681c0f41d8.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-199a-early/2.jpg",
-              "thumb": "images/bozak/transducers/b-199a-early/2.jpg",
+              "file": "bozak/files/drivers/b-199a/2.jpg",
+              "thumb": "images/bozak/drivers/b-199a/2.jpg",
               "width": 800,
               "height": 600,
               "source": "Technical Information/Driver Information/Woofers/B199A Old/b199a.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-199a-early/3.jpg",
-              "thumb": "images/bozak/transducers/b-199a-early/3.jpg",
+              "file": "bozak/files/drivers/b-199a/3.jpg",
+              "thumb": "images/bozak/drivers/b-199a/3.jpg",
               "width": 800,
               "height": 600,
               "source": "Technical Information/Driver Information/Woofers/B199A Old/baffle.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-199a-early/4.jpg",
-              "thumb": "images/bozak/transducers/b-199a-early/4.jpg",
+              "file": "bozak/files/drivers/b-199a/4.jpg",
+              "thumb": "images/bozak/drivers/b-199a/4.jpg",
               "width": 300,
               "height": 168,
               "source": "Technical Information/Driver Information/Woofers/B199A Old/images.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-199a-early/5.jpg",
-              "thumb": "images/bozak/transducers/b-199a-early/5.jpg",
+              "file": "bozak/files/drivers/b-199a/5.jpg",
+              "thumb": "images/bozak/drivers/b-199a/5.jpg",
               "width": 800,
               "height": 600,
               "source": "Technical Information/Driver Information/Woofers/B199A Old/P7020059.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-199a-early/6.jpg",
-              "thumb": "images/bozak/transducers/b-199a-early/6.jpg",
+              "file": "bozak/files/drivers/b-199a/6.jpg",
+              "thumb": "images/bozak/drivers/b-199a/6.jpg",
               "width": 400,
               "height": 266,
               "source": "Technical Information/Driver Information/Woofers/B199A Old/Single-Bozak-B199A-woofer-8-ohms.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-199a-early/7.jpg",
-              "thumb": "images/bozak/transducers/b-199a-early/7.jpg",
+              "file": "bozak/files/drivers/b-199a/7.jpg",
+              "thumb": "images/bozak/drivers/b-199a/7.jpg",
               "width": 3000,
               "height": 2250,
               "source": "Technical Information/Driver Information/Woofers/B199A Old/Woofer+R2+back.jpg"
-            }
-          ]
-        },
-        {
-          "key": "b-199a-later",
-          "title": "B-199A (later)",
-          "pictures": [
+            },
             {
-              "file": "bozak/files/transducers/b-199a-later/1.jpg",
-              "thumb": "images/bozak/transducers/b-199a-later/1.jpg",
+              "file": "bozak/files/drivers/b-199a/8.jpg",
+              "thumb": "images/bozak/drivers/b-199a/8.jpg",
               "width": 800,
               "height": 639,
               "source": "Technical Information/Driver Information/Woofers/B199a Newer/n_a (3).jpg"
             },
             {
-              "file": "bozak/files/transducers/b-199a-later/2.jpg",
-              "thumb": "images/bozak/transducers/b-199a-later/2.jpg",
+              "file": "bozak/files/drivers/b-199a/9.jpg",
+              "thumb": "images/bozak/drivers/b-199a/9.jpg",
               "width": 3000,
               "height": 2250,
               "source": "Technical Information/Driver Information/Woofers/B199a Newer/Woofer+R1back.jpg"
@@ -3396,15 +3373,15 @@
           "title": "B-199A ceramic",
           "pictures": [
             {
-              "file": "bozak/files/transducers/b-199a-ceramic/1.jpg",
-              "thumb": "images/bozak/transducers/b-199a-ceramic/1.jpg",
+              "file": "bozak/files/drivers/b-199a-ceramic/1.jpg",
+              "thumb": "images/bozak/drivers/b-199a-ceramic/1.jpg",
               "width": 3000,
               "height": 2250,
               "source": "Technical Information/Driver Information/Woofers/B199A Ceramic/008.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-199a-ceramic/2.jpg",
-              "thumb": "images/bozak/transducers/b-199a-ceramic/2.jpg",
+              "file": "bozak/files/drivers/b-199a-ceramic/2.jpg",
+              "thumb": "images/bozak/drivers/b-199a-ceramic/2.jpg",
               "width": 2000,
               "height": 1333,
               "source": "Technical Information/Driver Information/Woofers/B199A Ceramic/199Acbacka.jpg"
@@ -3416,101 +3393,32 @@
           "title": "B-199Bc",
           "pictures": [
             {
-              "file": "bozak/files/transducers/b-199bc/1.jpg",
-              "thumb": "images/bozak/transducers/b-199bc/1.jpg",
+              "file": "bozak/files/drivers/b-199bc/1.jpg",
+              "thumb": "images/bozak/drivers/b-199bc/1.jpg",
               "width": 640,
               "height": 480,
               "source": "Technical Information/Driver Information/Woofers/B199Bc/1089357-2-bozak-b199-bc-12-woofer-speakers-from-concert-grand-310-ex-condition.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-199bc/2.jpg",
-              "thumb": "images/bozak/transducers/b-199bc/2.jpg",
+              "file": "bozak/files/drivers/b-199bc/2.jpg",
+              "thumb": "images/bozak/drivers/b-199bc/2.jpg",
               "width": 1024,
               "height": 768,
               "source": "Technical Information/Driver Information/Woofers/B199Bc/Compare+recone+vs.+original.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-199bc/3.jpg",
-              "thumb": "images/bozak/transducers/b-199bc/3.jpg",
+              "file": "bozak/files/drivers/b-199bc/3.jpg",
+              "thumb": "images/bozak/drivers/b-199bc/3.jpg",
               "width": 400,
               "height": 300,
               "source": "Technical Information/Driver Information/Woofers/B199Bc/pair-bozak-b199bc-12-woofers_1_e69b6f61a43beea06d44ccca53dd323f.jpg"
             },
             {
-              "file": "bozak/files/transducers/b-199bc/4.jpg",
-              "thumb": "images/bozak/transducers/b-199bc/4.jpg",
+              "file": "bozak/files/drivers/b-199bc/4.jpg",
+              "thumb": "images/bozak/drivers/b-199bc/4.jpg",
               "width": 1024,
               "height": 768,
               "source": "Technical Information/Driver Information/Woofers/B199Bc/Reconed+199s+Pair.jpg"
-            }
-          ]
-        },
-        {
-          "key": "woofer-repair",
-          "title": "Repairing a torn cone",
-          "pictures": [
-            {
-              "file": "bozak/files/transducers/woofer-repair/1.jpg",
-              "thumb": "images/bozak/transducers/woofer-repair/1.jpg",
-              "width": 1500,
-              "height": 1125,
-              "source": "Technical Information/Driver Information/Woofers/Woofer Tear/aa_woofer_tear.jpg"
-            },
-            {
-              "file": "bozak/files/transducers/woofer-repair/2.jpg",
-              "thumb": "images/bozak/transducers/woofer-repair/2.jpg",
-              "width": 1500,
-              "height": 1125,
-              "source": "Technical Information/Driver Information/Woofers/Woofer Tear/b_topside_repair.jpg"
-            },
-            {
-              "file": "bozak/files/transducers/woofer-repair/3.jpg",
-              "thumb": "images/bozak/transducers/woofer-repair/3.jpg",
-              "width": 1500,
-              "height": 1125,
-              "source": "Technical Information/Driver Information/Woofers/Woofer Tear/c_underside_repair.jpg"
-            },
-            {
-              "file": "bozak/files/transducers/woofer-repair/4.jpg",
-              "thumb": "images/bozak/transducers/woofer-repair/4.jpg",
-              "width": 1500,
-              "height": 1125,
-              "source": "Technical Information/Driver Information/Woofers/Woofer Tear/d-finished_product.jpg"
-            },
-            {
-              "file": "bozak/files/transducers/woofer-repair/5.jpg",
-              "thumb": "images/bozak/transducers/woofer-repair/5.jpg",
-              "width": 640,
-              "height": 480,
-              "source": "Technical Information/Driver Information/Woofers/Woofer Tear/photo_1.jpg"
-            },
-            {
-              "file": "bozak/files/transducers/woofer-repair/6.jpg",
-              "thumb": "images/bozak/transducers/woofer-repair/6.jpg",
-              "width": 640,
-              "height": 480,
-              "source": "Technical Information/Driver Information/Woofers/Woofer Tear/photo_2.jpg"
-            },
-            {
-              "file": "bozak/files/transducers/woofer-repair/7.jpg",
-              "thumb": "images/bozak/transducers/woofer-repair/7.jpg",
-              "width": 640,
-              "height": 480,
-              "source": "Technical Information/Driver Information/Woofers/Woofer Tear/photo_3.jpg"
-            },
-            {
-              "file": "bozak/files/transducers/woofer-repair/8.jpg",
-              "thumb": "images/bozak/transducers/woofer-repair/8.jpg",
-              "width": 640,
-              "height": 480,
-              "source": "Technical Information/Driver Information/Woofers/Woofer Tear/photo_4.jpg"
-            },
-            {
-              "file": "bozak/files/transducers/woofer-repair/9.jpg",
-              "thumb": "images/bozak/transducers/woofer-repair/9.jpg",
-              "width": 640,
-              "height": 480,
-              "source": "Technical Information/Driver Information/Woofers/Woofer Tear/photo_5.jpg"
             }
           ]
         }

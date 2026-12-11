@@ -25,8 +25,8 @@ const content = normalizeContent({});
     // Workers static assets serve files up to 25 MiB
     if (item.file) assert.ok(fs.statSync(path.join(ROOT, "site", item.file)).size < 25 * 1048576, item.file + " is under 25 MiB");
   }
-  for (const f of clean.transducers) for (const v of f.versions) for (const p of v.pictures) assert.ok(onDisk(p.file) && onDisk(p.thumb), v.key + ": " + p.file);
-  assert.ok(clean.transducers.length >= 3, "driver families");
+  for (const f of clean.drivers) for (const v of f.versions) for (const p of v.pictures) assert.ok(onDisk(p.file) && onDisk(p.thumb), v.key + ": " + p.file);
+  assert.ok(clean.drivers.length >= 3, "driver families");
 
   const good = { collection: "brochures", slug: "1960-test", type: "pdf", title: "Test", year: 1960, decade: "1960s", file: "bozak/files/brochures/1960-test.pdf", thumb: "images/bozak/brochures/1960-test.jpg", pages: 4 };
   const bad = [
@@ -46,7 +46,7 @@ const content = normalizeContent({});
   assert.deepEqual(out.items.map((i) => i.slug), ["1960-test"], "only the good entry is kept");
   assert.equal(out.items[0].decade, "1960s");
   assert.equal(bz.normalizeCatalog({ items: [Object.assign({}, good, { decade: "2090s", year: 3000 })] }).items[0].decade, "undated");
-  assert.deepEqual(bz.normalizeCatalog(null), { items: [], transducers: [] });
+  assert.deepEqual(bz.normalizeCatalog(null), { items: [], drivers: [] });
   console.log("ok 1: catalog entries are whole on disk, and bad entries are dropped one by one");
 }
 
@@ -55,8 +55,8 @@ const content = normalizeContent({});
   const pages = bz.renderBozak(content, catalog);
   const keys = Object.keys(pages);
   const collections = bz.BOZAK_COLLECTIONS.filter((c) => catalog.items.some((i) => i.collection === c.key));
-  assert.equal(keys.length, 1 + collections.length + catalog.items.length + 1, "home, collections, one page per document, Transducers");
-  assert.ok(keys.includes("bozak/index.html") && keys.includes("bozak/transducers.html") && keys.includes("bozak/brochures/index.html"));
+  assert.equal(keys.length, 1 + collections.length + catalog.items.length + 1, "home, collections, one page per document, Drivers");
+  assert.ok(keys.includes("bozak/index.html") && keys.includes("bozak/drivers.html") && keys.includes("bozak/brochures/index.html"));
   for (const [rel, html] of Object.entries(pages)) {
     assert.match(html, /<div class="blog-sections bz-tabs" role="navigation" aria-label="Bozak Archive">/, rel + ": archive menu");
     assert.equal((html.match(/aria-current="page"/g) || []).length, rel === "bozak/index.html" ? 1 : 2, rel + ": its menu button and breadcrumb are marked");
@@ -93,12 +93,12 @@ const content = normalizeContent({});
   const evil = bz.renderBozak(content, { items: [{ collection: "brochures", slug: "x", type: "pdf", title: '<script>alert("x")</script>', file: "bozak/files/brochures/x.pdf", thumb: "images/bozak/brochures/x.jpg", pages: 1, description: "<b>bold</b>" }] });
   assert.doesNotMatch(evil["bozak/brochures/x.html"], /<script>alert/);
   assert.match(evil["bozak/brochures/x.html"], /&lt;b&gt;bold&lt;\/b&gt;/);
-  // an empty catalog still makes the home page, and no collection or Transducers page
+  // an empty catalog still makes the home page, and no collection or Drivers page
   assert.deepEqual(Object.keys(bz.renderBozak(content, {})), ["bozak/index.html"]);
-  console.log("ok 2: home, collection, document and Transducers pages");
+  console.log("ok 2: home, collection, document and Drivers pages");
 }
 
-// ---- 3. the archive's text: defaults, the admin's versions, and the Transducers page -----------------------------
+// ---- 3. the archive's text: defaults, the admin's versions, and the Drivers page -----------------------------
 {
   assert.equal(content.bozak.title, "The Bozak Archive");
   assert.match(content.bozak.intro, /Yahoo Groups/);
@@ -107,9 +107,9 @@ const content = normalizeContent({});
   assert.equal(edited.bozak.title, "Bozak");
   assert.equal(edited.bozak.intro, "", "an emptied introduction stays empty");
   assert.deepEqual(Object.keys(edited.bozak.versions), ["b-200x"], "only real version keys with text are kept");
-  const html = bz.renderBozakTransducers(edited, bz.normalizeCatalog(catalog));
+  const html = bz.renderBozakDrivers(edited, bz.normalizeCatalog(catalog));
   assert.match(html, /<section class="bz-version" id="b-200x"><h3>B-200X<\/h3><div class="bz-description"><p>First tweeter\.<\/p><p>Second paragraph\.<\/p><\/div>/);
-  for (const f of catalog.transducers) for (const v of f.versions) assert.match(html, new RegExp('id="' + v.key + '"'), v.key);
+  for (const f of catalog.drivers) for (const v of f.versions) assert.match(html, new RegExp('id="' + v.key + '"'), v.key);
   console.log("ok 3: archive text defaults and driver texts");
 }
 
@@ -118,7 +118,7 @@ const content = normalizeContent({});
   const site = builtSite();
   const sitemap = fs.readFileSync(path.join(site, "sitemap.xml"), "utf8");
   assert.match(sitemap, /<loc>https:\/\/martinaudiolab\.com\/bozak\/<\/loc>/);
-  assert.match(sitemap, /<loc>https:\/\/martinaudiolab\.com\/bozak\/transducers<\/loc>/);
+  assert.match(sitemap, /<loc>https:\/\/martinaudiolab\.com\/bozak\/drivers<\/loc>/);
   const item = catalog.items[0];
   assert.ok(sitemap.includes("<loc>https://martinaudiolab.com/bozak/" + item.collection + "/" + item.slug + "</loc>"));
   for (const rel of ["index.html", "about.html", "shop/index.html", "bozak/index.html", "bozak/library/index.html"]) {
@@ -126,8 +126,11 @@ const content = normalizeContent({});
   }
   // the top menu does not list the archive
   assert.doesNotMatch(fs.readFileSync(path.join(site, "index.html"), "utf8").match(/<nav[\s\S]*?<\/nav>/)[0], /\/bozak\//);
-  const index = JSON.parse(fs.readFileSync(path.join(site, "bozak/transducers.json"), "utf8"));
-  assert.deepEqual(index, bz.transducerIndex(catalog));
+  const index = JSON.parse(fs.readFileSync(path.join(site, "bozak/drivers.json"), "utf8"));
+  assert.deepEqual(index, bz.driverIndex(catalog));
+  // the page was first published as /bozak/transducers
+  assert.match(fs.readFileSync(ROOT + "site/_redirects", "utf8"), /^\/bozak\/transducers \/bozak\/drivers 301$/m);
+  assert.ok(!fs.existsSync(path.join(site, "bozak/transducers.html")) && !fs.existsSync(path.join(site, "bozak/transducers.json")), "the old page is gone");
   console.log("ok 4: footer link on every page, sitemap, driver list for the admin");
 }
 
@@ -197,7 +200,7 @@ const content = normalizeContent({});
     if (p === "/api/session") return ok({ session: "S" });
     if (p === "/api/me") return ok({ role: "administrator" });
     if (p === "/api/content") return ok({ content: Object.assign(structuredClone(seed), { bozak: structuredClone(normalizeContent(seed).bozak) }), contentSha: "a".repeat(40), shop: { title: "Shop", intro: "" }, shopSha: "b".repeat(40) });
-    if (p === "/bozak/transducers.json") return ok(bz.transducerIndex(catalog));
+    if (p === "/bozak/drivers.json") return ok(bz.driverIndex(catalog));
     if (p === "/api/content/publish") return ok({ contentSha: "c".repeat(40), shopSha: "d".repeat(40), content: body.content, shop: body.shop });
     throw new Error("unexpected " + p);
   };
@@ -206,7 +209,7 @@ const content = normalizeContent({});
   await tick(80);
   const $ = (id) => w.document.getElementById(id);
   assert.equal($("bz-title").value, "The Bozak Archive");
-  const versions = bz.transducerIndex(catalog).flatMap((f) => f.versions);
+  const versions = bz.driverIndex(catalog).flatMap((f) => f.versions);
   assert.equal($("bozak-versions").querySelectorAll("textarea").length, versions.length, "a text box per driver version");
   const box = $("bz-v-" + versions[1].key);
   assert.match(w.document.querySelector('label[for="bz-v-' + versions[1].key + '"]').textContent, /\(\d+ photos?\)/);

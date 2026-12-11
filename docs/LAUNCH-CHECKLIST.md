@@ -20,9 +20,9 @@ Bing, and Web Analytics counts the domain. P0 items L1, L3, L5, L6, L7 and L8 ar
 photo note and a privacy line on the request form (S2); a **Buy with PayPal** button for any listing given a
 PayPal link (S5).
 
-**Built 2026-12-10, not yet published:** the **Bozak Archive** at `/bozak/` (see `BOZAK.md`): 136 documents in
+**Live since 2026-12-10:** the **Bozak Archive** at `/bozak/` (see `BOZAK.md`): 136 documents in
 five collections by decade (brochures, price lists, interviews, manuals, the technical library), each readable on
-its own page, and a **Transducers** page with photos of each driver version. Linked from every page's footer. Your
+its own page, and a **Drivers** page with photos of each driver version. Linked from every page's footer. Your
 part: write each driver version's text on the admin's new **Bozak Archive** tab, and look over the titles and dates.
 
 **What still stops a launch (all yours):**
