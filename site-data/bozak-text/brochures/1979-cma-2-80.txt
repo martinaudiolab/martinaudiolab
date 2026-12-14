@@ -1,0 +1,119 @@
+=== Page 1 ===
+MODEL CMA-2-80
+DUAL 80 WATT
+PER CHANNEL
+POWER AMPLIFIER
+160 watts RMS total
+80 Watts RMS per channel
+All-silicon solid state circuitry
+Complete open and short circuit
+protection
+Overheat protection
+Wide power band width
+Wide frequency response
+Low distortion
+High damping factor
+Lock type input level controls
+8 ohm output
+Standard 19" rack mounting
+Type J molded controls
+WHEREVER SOUND QUALITY MATTERS
+Schools • Auditoriams • Arenas • Theaters
+• Stadiums • Indoor or Outdoor Concerts
+• Recording Studios • Churches
+The Bozak CMA-2-80 Dual Power Amplifier is a
+completely silicon solid-state compact rack-
+mounted AC operated unit designed for any stereo
+or bi•amplification application requiring profes-
+sional quality power amplification. There are two
+80 watt sections, one on each side of the chassis,
+fed from a common power transformer through
+separate filter circuits. The two channels deliver
+full rated power simultaneously into an 8 ohm
+load.
+The unique output stage protection circuit provides
+complete protection against open or short circuit
+conditions and also allows for safe patching of
+either the input or output under both full load and
+no-load conditions. Each channel has a thermal
+protect device with its own indicator.
+The two input level controls, the power switch,
+pilot light and the red fault light for each channel
+are mounted on the front panel. Each channel has
+an octal socket on the chassis for either electronic
+crossover filter or input transformer. The XLR-3-31
+input connectors, line fuse and output terminals
+are located on the chassis rear apron.
+
+=== Page 2 ===
+Input Sensitivity
+Power Output
+Total Power Output
+Input
+Load Impedance
+Frequency Response
+Power Band Width
+Harmonic Distortion
+Noise (unweighted)
+Channel Separation
+Thermal Protection
+Power Requirements
+Finish
+Size
+Weight
+Accessories
+MODEL CMA-2-80
+SPECIFICATIONS
+0.7V for rated output
+80 watts RMS continuous per channel
+160 watts RMS
+.100,000-ohm potentiometer
+8 ohms per channel
+Within 0.5 dB, 20 to 20 kHz
+Within 1 dB from 20 to 20 kHz
+Not over 0.5% 20 Hz to 10 kHz and 0.75% to 20 kHz
+80 dB below rated output
+Cut out at 850C
+Also available for 220-volt, 50 or 60•Hz operation
+Anodized brushed aluminum
+Panel standard 19" rack mount 51/4" high.
+Chassis std. 12" x 17".
+.32 lbs. net
+CMA•558 600 ohm balanced line input transformer
+CMA-14 or CMA-16 filters
+ARCHITECTS' AND ENGINEERS' SPECIFICATIONS
+The amplifier shall be so constructed as to
+mount in standard rack cabinets and with maxi•
+mum dimensions not to exceed 51/4" H x 19" W
+It shall be of all-silicon solid-state design and
+construction. It shall be so designed as to pro•
+vide for complete protection against surges and
+open or short circuit conditions of either the
+input or output stages. The system shall be pro.
+vided with an overheat cut-out. Any amplifier
+without these safety features shall not be ac-
+ceptable.
+The continuous duty per channel power rating
+shall be 80 watts RMS sine-wave power per
+channel into a nominal load of 8 ohms at any fre-
+quency between 20 Hz and 20 kHz. Output
+terminals shall be a two-screw terminal barrier
+strip. The distortion at full rated power shall not
+exceed 0.5%, 20 Hz to IO kHz and not exceed
+The amplifier shall deliver its full rated power
+output into both channels simultaneously with
+0.7 volts into high impedance input in each
+channel. The input shall be provided with a
+screwdriver slot locking-type input level control
+located on the front panel. There shall be an
+octal socket for Plug filters on input transformer
+for each channel.
+The amplifier shall be powered from nominal
+120 volt, 50-60 Hz mains, 325 watts.
+The chassis shall be cadmium plated with
+lacquer coating and the front panel shall be
+brushed and anodized aluminum. The unit shall
+weigh 32 lbs. net. The amplifier shall be Bozak
+Model CMA-280.
+Designed and Manufactured by THE R. T. BOZAK MANUFACTURING CO.
+587 Connecticut Avenue, South Norwalk, Conn. 06854

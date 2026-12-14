@@ -1,0 +1,786 @@
+=== Page 1 ===
+Time-delay
+stereo:
+How waiting pays off
+in concert-hall sound
+ou could tell the difference
+blindfolded between your home
+listening room and a concert hall,
+even with no musie playing. The
+rapid return and quick fading of
+sound reflections in your room at
+home tell you instantly that the
+room is small; the regularity of
+those reflections tells you that the
+room is of fairly constant dimen-
+8ions from one end to the other.
+Concert-hall reflections take much
+longer to reach you, and longer to die
+away. And good concert halls are full
+of curves and tapers, to make sure
+that no two surfaces are parallel, and
+thus prevent regular reflections that
+emphasize some frequencies unduly.
+In music, these sound reverbera-
+lions become quite important—wit.
+ness the millions spent over the
+yean to improve the acoustics of
+New York's Avery Fisher (formerly
+Philharmonic) Hall. Composers un-
+consciously write with them in
+mind, and performers play as mueh
+to each individual hall's acoustics as
+to each individual audience's reac-
+tions. And if you have a good sound
+system
+now, the difference between
+your room's reverberant qualities
+and a concert hall's may make the
+biggest difference between the
+sound you hear at home and what
+you hear at live performances.
+Surprisingly, those concert-hall
+reverberations are already on most
+of your records—the trick is hear-
+ing them the way you would in the
+concert hall. Stereo helped recap-
+fure that gense of space a little. (If
+you don't believe that, try switching
+from stereo to mono in the middle
+of a good stereo recording—it will
+sound as if the room got slightly
+smaller.) Quadraphonic sound, at
+its best, could recreate the concert
+hall sense of space at home—but not
+too well from your existing record
+library.
+Now there's a new class of de-
+vices that recapture it quite well:
+93 POPULAR MECHANICS
+"delay"
+or "reverb" devices. Like
+four-channel, they require extra
+speakers and amplifiers for the
+baek of the room (some
+(ielay
+sys-
+tems include these). But unlike
+four-channel, they're designed specie
+fically to work with the recordings
+you already have; no special discs
+or tapes are required.
+What delay devices do
+The Chief differences between the
+sounds that reach you directly from
+performers in the concert hall and
+those that reach you by reflection
+from the concert hallis ceiling and
+walls (as much as 80 percent in
+some seats) are that the reflected
+sounds reach you later (it takes
+time
+for sound to travel) and reach
+you from many directions at once.
+There are other differences, too:
+reflected sound loges some of its
+high frequencies as it travels
+through the air and still more as it
+bounces from most surfaces. And
+because of re-refleetiongt
+each
+sound reaches you several times.
+But
+and directions are the
+delay
+main ones.
+Sound Concepts offer. a delay system for
+car stereos as well as a home-use system.
+Adding just
+delay
+has been tried:
+a few years back there was a mild
+boom in "reverb" devices which
+delayed the sound a bit, mixed it
+with the undelayed sound, then fed
+the mix out through the regular
+speakers. This wasn't too success-
+fulv The spring devices used for the
+clelay
+sometimes added jangly res-
+Onances to the music, and could pick
+up vibrations from external sources
+(such as footsteps, the speakersj or
+accidental contact with the shelf
+they sat on). More important, this
+only made the music sound as if it
+had been recorded in a more rever-
+berant room. not as if it were being
+played back in a large one.
+The new devices. though, are dif-
+ferent. First, they're all solid-state,
+so there's nothing to pick up exter-
+nal vibrations or to add resonances.
+Secondi they're designed to work
+through speakers at the back or
+sides of the room: some through
+your existing amplifiers and speak-
+erg (if you'd already invested in
+four-channel), others through am.
+plifierg and (ugually) speakers of
+their own.
+The sound coming from those
+extra speakers is basically the same
+sound that's coming from your main
+ones, delayed by a few thousandths
+of a second. That alone ig enough to
+add some senge of ambiencq as long
+as the sound is delayed no more
+ECHOES (EARLY REFLECTIONS)
+REVERBERATION (LATER REFLECTIONS)
+OELAYS
+Profile of a sound as you hear It In the concert hall: direct sound ot instruments
+Is followed by early reflections, then a reverberation that gradually away.
+
+=== Page 2 ===
+In a teal hall, or with time-delay, you get
+a wash of sound from atl directions.
+reverberation takes to die out. and
+how Olive" the simulated "hall"
+sounds, and a level control to bal-
+ance the delayed sound against the
+sound of the main speakers (the
+balance is correct when the
+delay-
+speakers arenit quite loud
+system
+enough to be heard as separate
+sound sources, but loud enough to
+long reverb will simulate a small,
+echoey room—like a tiled bathroom,
+if the control settings are extreme
+enough. A long
+delay
+and a short
+reverb make the room sound large
+but dull,
+like a heavily-carpeted
+hotel lobby.
+But you can (and should) set
+these controls for more natural
+effects. matching them to the mu-
+Sie. The bigger the room. for
+instance, the longer you'll want its
+reverberation time
+to bee According
+to one authority, the optimum re-
+verberation time for a studio of
+10,000 cu. ft. (not as large as it
+Bounds) is about Osg seconds, while
+that for a 100,000-cu.-ft. concert
+hall (a rather small one, actually)
+would be roughly double that.
+You'll also want different rever-
+beration times for different kinds
+of music. In a hall where the best
+reverberation
+time (the
+time
+takes reflected sound to die down by
+60 decibels) for organ music is
+about 1.7 seconds, the reverberation
+time should be about I seconds for
+symphonic music, and about 140 sec-
+ond for speech. Since a real hall has
+a fixed reverberation
+that
+time,
+will give the
+delay-system
+owner
+Ordinary stereo is like being in a backless
+hall. Sound comes only from In front.
+than about 50 milliseconds (longer,
+and you'd hear it as a separate
+echo) and comes from a different
+direction than the main sound.
+There are some further differ-
+ences, however, between the delayed
+and the direct sound—differences
+which, say the
+delay
+makers, corre-
+spond to differences between direct
+ADS IO is a complete
+system having its
+own amplifier and tear loudspeakers.
+and delayed sounds in the concert
+hall. Because of the high-frequency
+losses in sounds which travel
+through long paths or bounce, most
+systems roll off high frequen-
+Cies above about 8000 Hz, usually
+increasing the rolloff as you increase
+the
+delay time. (This algo helps
+mask any noise or distortion in the
+delay system,
+a small bonus.) And
+because sound takes many bounces
+with several consequent delay times,
+most of the
+delay
+systems let you
+send the sound through the
+delay
+loops several times, to create jirever-
+beration."
+Reverberation controls
+This requires three basic controls
+you'll find on most of the systems
+shown here: an initial-detapy control,
+which can be set longer to simulate
+a larger hall, or shorter to simulate
+smaller one: a reverberation-tone
+control which governs how long
+SIGNAL
+SOURCE
+RECORQTAPE.
+OR FM
+(EITHER MONO
+OR STEREO)
+STEREO
+PREAMP
+Common hookup and setup
+'for delay system. With receiv-
+er or Integrated primary emp
+(preamp and power amp com@
+bined), access to preamp is
+usually through connections
+for output to tape.
+PRIMARY
+POWER
+AMP
+NONDECAYED
+SIGNALS
+TIME DELAY
+SYSTEM
+DELAYED
+SIGNALS
+SECONOÅÄY
+POWER
+AMP
+PRIMARY(FRONT)
+SPEAKERS
+LISTENER
+SECONDARY
+(REAm SPEAKERS
+uses analog time•delay with ine
+tograted amplifier, speakers (not shown}.
+make the room seem bigger—switch
+them off, then, and the room seems
+to collapse forward toward the main
+speakers).
+By varying the
+delay
+gnd reverb
+controls, you can create many dife
+ferent "spaces": a short delay
+and a
+one advantage over the live listener.
+In generaL thc larger the ro-
+corded group, and the less artificial
+reverberation is on the reeord9 the
+time
+and reverb you can
+more
+add. Smaller works generally take
+less of both, and often require a bit
+more treble rolloff (especially if
+you're trying to simulate the inti-
+mate atmosphere of a jazz club) .
+How much reverb and
+delay
+you'll
+want on solo recordings depends on
+how closely the soloist was miked.
+Many delay
+systems also let you
+add some reverberation to your
+maim front signals, to liven up
+Plaaso turn Io 8215
+NOVEMBER 1978 eg
+
+=== Page 3 ===
+TIM E-DELÅY STEREO
+(Continued from 99}
+recordings made in unusually dead
+surroundings or miked too closely to
+allow much of the hallis own gm-
+bience to be picked up by the micro-
+phones.
+Other benefits
+Concert-hall ambience is the main
+reason for buying a
+delay syytem.
+But there may he other benefits as
+well. One is that the stereo listening
+range becomes less critical—you no
+longer feel you have to sit in the one
+correct "stereo seat" but that you
+can wander anywhere in the room
+Audio PuEge Model two ig a digital-relay
+with built*ln Integrated amplifier.
+system
+and still enjoy Che music in good
+spatial perspective.
+Another reason is improved bags.
+In small rooms€ bass tends to form
+' 'standing waves," areas within the
+room where certain frequencies are
+either louder than normal (a prob-
+lcm if your turntable happens to sit
+in such an area) or softer. By
+injecting
+time-delayed bass energy
+into the room, especially if itis
+injected in areas where the bags is
+deficient, the
+systems seem to
+reduce the standing-wave problem.
+(This effect may be noticed more at
+some control settings than others.)
+Whether because of this bass
+improvement or for other reasons,
+systems can sometimes make
+delay
+the music seem louder than it is.
+You may not notice this difference
+directly, but your neighbors will.
+And there are indirect advantages,
+such as being able to talk over the
+music without shouting. and less
+listener fatique due to high volume
+or distortion—all without any feel-
+ing that the music isn't loud
+enough.
+If tape recording is important to
+you€ you may find some reverbera-
+tion useful in improving tape re-
+cordings, especially recordings of
+Old, monophonic records. And if
+your delay
+provides for
+system
+headphone listening, you may find
+it makes the sound through them
+more realistic, too.
+You don't need much amplifier
+power for a delay since the
+delayed sound should never be as
+loud as your main speakers anyway.
+NOVEMBER 1978
+Speaking of Conversation Pieces!
+Now You Can Own a Piece of History
+THIS THE AUTHENTIC ORIGINAL
+PAY TELEPHONE— COMPLETE WITH
+GRAFFITI, UNRETOUCHED AND
+IN GUARANTEED WORKING ORDER
+MCED AT
+WHILE SUPPLY LASTS!
+READY TO
+PLUG-IN and USE
+tgtutti
+A UNIQUE HOLIDAY GIFT
+FOR SPEEDIER DELIVERY
+PHONE TOLL-FREE CHARGE
+sorry. C
+Atte a 7
+Y, ONLY.
+Grand old phones retired frcm Enjoy wem as you
+*em. Original fini%h NOT repainted* with minor mars and
+scars of years. for gat!iti')
+Parts renewed or repiaced where Fully
+in perfect working order. Na reeded—but don't tell or kidgl
+Just glug lack and batik. toward phone
+Huge caoacitv for nickels. dimes •nd
+AN INVESTMENT well a novel dccttation, phones
+setl for much more than rote. Collector's treasure—
+to gain in value, T cdavl
+BLACK, Graffiti) .S69.so
+CHROME
+sugo
+NN Pet. N.Y.
+Lattinv
+— PAY
+UTU.CIU* (Color
+per inhument J
+CHROME at
+tart
+IIP
+Dmt
+ENCIOSEO
+CHARGE
+VISA
+DINERS CLUB
+ONLY: Add t" i anv locat
+Now you can build
+your own classic 1880's
+Octagonal School Clock
+Feel a sense Oi when you display this
+supet't) century schoolroom and railway
+station cicoe "'Cork plans ard fet
+OC Out popular pre-cut kit
+wth detailed
+Do-lt-Yourself Set
+und
+Pre-cut kit
+BELSAW
+Belt
+Grinder
+SAVES
+TIME
+SAVES
+MONEY
+SAVES
+WORK
+etovemetltfi.
+teed. for orb. Send 50g.
+CitWSE±e
+the oi grjnd•ng your
+The belts
+geinöers and handles wood.
+plretics and alumd'tum ease.
+imide Bonding deburring.
+shaping. rvst•temoval. tutee worktable tilts to de•
+bevel for keeping Shop hOUS@•
+items ond mower shatp.
+awarded grander their estted
+•Shop-Tested' Seala Editor Hedden
+used every d" far
+sharpening a pocket kri/e
+to chisel
+and for wood quickly and
+try This gclsaw in Write
+lot catalog •nd derails of our 30-0ay free Triaiw
+Miil Couoon—Nö call
+POKER TOOLS CO.. Stan freid. i
+Field City. 641 tt
+Mason & Sullivan Co.
+Oept MA 02655
+Name
+tedd'ess
+
+=== Page 4 ===
+Moore
+H Fame Mechanic
+Bobby Allison
+Dayton 0 500 Champ
+SAVE!'
+Daytona
+Specials
+S-KTools!
+• AMERICAN-MADE
+• BIG SAVINGS
+• TOP FLITE QUALITY
+SAVE
+20 pc Socket set
+Auto. appliance, and *nere
+user
+PLUS DEALS LIKE THESE
+Save on a 21 X. 1/4 dt- Socket See, 492'.
+sumested user price just 97.98 Of
+Cornbinati01'i Wrench $1 1 9BBi.Q*gted
+Compare the Warranty to any !
+ORESSER
+HANO rcoc • ORES.SER INCUSTRfES.
+3201 Nadh at
+POPULAR MECHANICS
+TIME-DELAY STEREO
+Assuming your main and
+delay
+speakers are of reasonably equal
+ciency, your delay system
+ghould
+require no more than one-fourth to
+one-half as much power ag your
+main
+according to one mak-
+er, or anywhere between SO watts
+per channel and power equaling
+your main amp"st according to
+another.
+It's not too surprising
+them that the Audio Pulse Two's
+power is 25 watts per channel, the
+Bozak
+902% is 35 per—and ADS,
+whose
+has 100 watts per
+system
+channels suggests you use its am-
+p)ifiers for your main channels, if
+Your current amplifier has legs 'pow-
+er than that.
+Speakers are only a bit more
+critical. The speakers must have
+very wide dispersion to spread rever-
+berations as wide and evenly as
+Digital or analog?
+Most of the delay
+systems on the
+market (the
+Bozak. Phase Linear.
+Sound Concepts and Southwest
+Technical Products) use analog
+technology. The signal passes
+through long chain of capacitor
+cells. like buckets passing along an
+old-fashioned firemen's bucket-bri-
+gade; this is called. in fact, *'buckete
+brigade" technology. (The Phase
+Linear also uses a spring for extra-
+long delays; but so do some profes-
+sionai reverb systems costing well
+ever $ 1000 eaehJ
+Those whose names. coincidental-
+ly, begin with A (ADS, Advent and
+Audio Pulse) use digital technoiogy:
+the signal is first converted from a
+continuous'y varying voltage that
+represents tho original sound to a
+series of on-off pulses passed
+through a chain of computer memo-
+ries before being convened back.
+Analog partisans claim that there
+are losses and distortions in tho
+analog-to-d i9ital and digital-to-ana-
+tog conversion stages. Digital parti-
+sans ctaim that cascading the buck-
+et-brigede devices to get tong
+deltsy
+times adds noise and limits frequen-
+cy response. Analog systems allow
+continuous, rather than stepwisa
+Control of
+deley
+and reverberation
+time.
+and analog proponents say this
+helps you dial In precisety the effect
+you want—but digital proponents
+say their moro limited number (but
+equal range) ot settings is quite
+adequate—and that switch-selected
+settings are easier to repeat,
+Who Bhould you believe? That's
+your ears, and trust
+the
+that sounds good to you.
+no matter what technological rea-
+sons would make you expect that
+something else which doesn't sound
+as goode should theoretically sound
+better.—BeS.
+Send for FREE brochure
+and comparisons
+MEGASPARK
+BREAKERLESS
+EiÆCTRONtC
+IGNITION
+ONLY
+Model 4(xv
+End tune-up problems forever. Replaces points
+& condenser, never beedi
+& •II I-oncer
+it yourself with our inv
+•tructiott'. Fit* domestics. imports.
+rotarieø, Convert. CD. to brenketies•e toe
+wear;
+ly•centrdled
+limit, buy
+warranty,
+back Stade in V.S.A.
+HERE'S HOW rr WORKS!
+yog
+Mek Occ•nt vice co.:n
+Extremely •ecurate timing &
+geeing any Rugged &
+moving pert. to wear out. Extended d*ell
+increase'
+more u ark. mi•fire; keepø
+drop Of fuel. Fire at 4 volts go weather
+•tarting problem. Darlington Amplifier
+for cool operation &
+itself
+"i ven
+i' to 20 dime.
+ot mosey
+MODEL SOO
+godet
+400 standard
+MODEL 300
+modernize.
+Free brochure! Charge card,
+CALL TOLL-FREE
+ODER TONY. Satid.die. RUSH
+CHANCE
+TOTAL
+I ADCR*S
+CTYfStAttfZÄP
+SENO
+
+=== Page 5 ===
+possible. 002 speakers are
+even designed to reflect all their
+sound from walls and ceilings, for
+still more sound dispersion.) Om-
+ni-directonal speakers are Very good
+for this (just as they are for rear
+channels of quadraphonic getup).
+You should avoid speakers with any
+prominent frequency peaks, which
+may cause the sound source to shift
+when those frequencies occur, In
+the mid-range, the added speakers
+should sound as much as possible
+like your main ones. Extended bass
+is nice to have in your rear speak-
+ers, but is not a prime necessity. On
+the other hand, don't get speakers
+that are too bass-shy: they'll sound
+spacious, but not natural, and
+they'll do less to help your room€s
+standing-wave problems, too.
+You can set delay-channel speak-
+ers up at the rear of your room, as
+you would for quadraphonic sound.
+If you plan to uge those speakers for
+quadraphonic listening, too, you
+may even prefer that. But delay-
+manufacturers usually rec-
+-system
+ommend setting them up along the
+room's side wall$i facing across the
+room at each other. Some makers
+advise you to get them a bit be-
+hind yout while still others suggest
+a fixed distance of about 12 to 15
+feet from the main speakers. If you
+cant mount them on the side walls,
+though, other recommendations are
+thSt you mount them on the baek
+wall pointing out towards the side
+walls, or mount them in the corner,
+angling in. Try as many Of these
+setups as your room arrangement
+allows, and gee which suits you best.
+The ADS
+even gives you the
+system
+option Of using two pairs Of delay
+speakers.
+Do you really need it?
+so far,
+delay
+systems are for
+perfectionists. Not because it takes
+a practiced ear to hear the differ-
+ence (in facts it's easy for the
+unpracticed ear to hear) but be-
+cause itcs so expensive. Systems
+with their own amplifiers and
+like the ADS IO and
+speakers,
+are about $1000, and
+building your own from one of the
+other systems with a separate aru-
+plifier and speaker will cost you
+about the game. The least you can
+spend, if you already own rear-
+channel amplifiers and speakers and
+are willing to build the Southwest
+Technical Products kit (no job for
+the novice builder. if it's like mogt
+SW TP kits) is $250. Still. if your
+sounds good there jnay
+be no great improvement you could
+get for the money. And if you lack
+the money now. start saving.
+is well worth waiting for.
+NOVEMBER
+nte Only
+ONE-MAN
+PORTABLE
+ONE-MAN
+Sawmill
+BELSAW;
+SAWMILL ot Its Kind In The
+you need good, high-quality lumber. let
+Inflated lumber Plices stop your important buildin
+P10jects, The Belsaw goes tight to the trees an
+turns out smooth. true-cut lumbec
+even beggn•
+nets gef excellent resuits- Just cre man (no crew
+needed} can eastly cut enough on weekends to save
+hundreds of doilits high tumberyard prices. For
+power use tractor PTO cr other low HP d}esei or
+efectnc unit. Factory-direct selling keeps price lw
+and convenient payments may be arranged
+Send for FREE BOOK! Just mail coupon below
+4 'How raSö*Lumbed'bookletand com ietefacts
+on Sawmill. There is NO {bli
+and NO Salesman Will Call on Lou. Do It tbAV!
+gnsaw MACHINERY Co.
+FIELD BUILDING
+KANSAS MO
+Pl.tose rend facts ond in
+BOOK To Sue
+Lumber". undemand there is So I
+cau
+Name
+Address
+City-State
+COMPLETE
+COURSE
+BASEMENT TOILET
+up to existing or seg-
+by normal
+pressure. No di g ing up fleers. Ciao
+resistant. ly installed. Mako
+into
+&artmont otlvato bath. financino available.
+write Utotatute,
+SANDERS,
+(S i .00 enclosed*
+Store:
+TRAIN AT HOME—BE A DRAFTSMAN! I
+j uRtn KIT
+At Lsst New Am•zinøly Simne
+GAS TURBINE
+JET ENGINE
+we. JS
+SCIENTIFIC
+STAINED
+GLASS
+for
+BIG
+WHITTEMORE,
+BOX 2065EM, HANOVER. MASS. 02339
+NEW! Exciting "CASTLE SIEGE" Game!
+tries to hold his Castle wall against attacking catapult by frantic
+repair. Attacking apponertt tries to level thc csstlc wall and/or get the
+' •King* • with a iimtted number of shots. Play teaches frenzied fun! For
+2 or 3 players ages 6 to 14. Safe ! Catapult lobs harmless tannis balls.
+Build your game easily! Fora copy of game rules. materials list. assembly
+drawings and instructions, send $300 to Lintner. Inc.. 1420 East 160t Street.
+HYDRAULIC JACK REPAIRS
+Oitti
+Jacu Repair M.aNaI Co., Inc.
+Idaho Falls, Idaho 83401
+CUSTOM WELOEO BANO SAW
+BLADES. Welded to lengthe Metal
+cutting per inch Wood cutting
+6e get inch % * • •
+postage/handling chg. "70/
+DU.ER TOOLS.
+5448 Edina 'nd. Blvd.

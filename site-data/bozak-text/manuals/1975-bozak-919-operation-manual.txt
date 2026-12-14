@@ -1,0 +1,371 @@
+=== Page 1 ===
+TEMPORARY INSTALLATION & OPERATION MANUAL
+FOR
+BOZAK >ODEL 919
+AUDIO SIGNAL PROCESSING CENTER
+
+=== Page 2 ===
+IN A HURRY?
+The following glmpllfled getup will allov use of the Model 919 for Initial
+operation. Due to the complexities and uniqueness of the circuitry further
+operation should not be attempted without reading the complete instructions.
+Plug turntables, tuner and other sources into appropriately labeled
+Inputs.
+Select Input by use of the 3 Input sliders and program selector
+advancing only that slider to be used to maximum position.
+Insure all push buttons are in the "Out" position.
+Set tone and balance controls to the center positions.
+Set for stereo.
+Insure master volume Is at the Zero position.
+Pugh power switch to energize the Model 919.
+Advance master volume to desired loudness.
+Adjust tone and balance for desired- effects.
+
+=== Page 3 ===
+TDIPORARY INSTALLATION & OPERATION LANUAL
+FOR
+BOZAK 20DEL 919
+AUDIO SIGNAL PROCESSING CENTER
+(NOTE: This temporary manual is being furnished to you in order that you may
+begin to enjoy the use of your Model 919 Preamplifier while the permanent
+manual is being prepared. Congratulations on being one of the very first owners
+of this outstanding component for home music systems! A copy of the permanent
+installation and operation manual will be sent to you as soon as your warranty
+card is returned when printing Is completed)
+INTRODUCTION
+Bozak Model 919 is a sophisticated Signal Processing Center for the serious
+audio enthusiast. The degree of flexibility and control . available In the Model 919
+is surpassed only by professional studio and broadcasting equipment.
+Intended
+primarily for the serious recordist as well as those interested in maximum
+flexibility and sound quality from their equipment, the Model 919 provides mixing
+of two stereophonic sources (phono with tape, tuner or a second phono) plus a
+microphone simultaneously. A complete cueing circuit independent of the main out—
+puts permits listening to inputs other than those in use to allow "cueing up" the
+next input to be used, listening to one source while taping another and Independent
+level adjustment Of headphone and speaker volume.
+There Is a vide range of tone controls :
+Separate bass, mid and treble for each
+channel with selectable turnover frequencies — Low and HI filters and a tone control
+defeat switch.
+Inputs and outputs are provided on the front and rear panel for two tape decks with
+tape monitoring for koth. In addition there are two •extra tape Inputs (which can
+be monitored through the cue circuit) so that by using the monitor and cue facilities
+several tape decks can be used for copying, simultaneous recording and mixing in
+various combinations.
+The circuits used are state of the art and identical to those used In Bozak profes—
+sional mixer-preamplifiers. With extremely Iow distortion the Model 919 also has
+output capability far exceeding home use requirements thus providing maximum "head—
+room" eliminating any chance of overload. The Model 919 contains a fully regulated
+power supply, military grade PC boards, metal case transistors, 5% precision resistors
+and parts which are all used vell within their design limits to Insure reliability.
+
+=== Page 4 ===
+Outputs : Line
+cue }
+Tape
+Dis tort ion :
+Inputs : Phono I :
+Microphone :
+Phono II:
+Tape 1:
+Tape 11:
+Tuner :
+Auxiliary :
+Tape Monitor
+Tape Monitor
+Input Overload :
+Technical Specifications
+Frequency response :
+Phono (RIAA equal.)
+100k Ohm,
+100k Ohm,
+100k Ohm,
+100k Ohm
+100k Ohm
+30 Hz - 15 kHz ( dB)
+( 2V nominal, R source: 10 Ohm
+IOV maximum Into R load > 200 Ohm
+80mV nominal, R source: 2.2k Ohm
+4V maximum into R load > 10k Ohm
+Less than 0.1%, 20 Hz - 20 kHz at IOV output
+2 mV, 47k Ohm
+300pV, 600 Ohm Input
+2 mV, 47k Ohm
+trans former
+Ohm min.
+Ohm min.
+Ohm min.
+Ohm min.
+Phonos :
+Ohm,
+dB headroom)
+dB headroom)
+Hum and noise:
+Tone Controls :
+Low Filter:
+High Filter:
+Microphone :
+Tape Monitors :
+All other:
+Shorted inputs ;
+Phono :
+Mic rophone :
+All High—level:
+kHz ,
+referenced to 10 V output
+Balance control:
+Volume controls :
+Power requirements :
+Semiconductors :
+push—button
+push-button
+push—button
+push-
+button
+cabinet
+out
+out
+Master gain down:
+4 dB at
+8 dB at
+16 dB at
++ 12 dB at
+6 dB at
+Midrange :
+12 kHz
+12 kHz
+2.5 kHz
+—3 dB at 85 Hz,
+-3 dB at 6 kHz,
+-20 dB at 30 Hz, 12 dB/oct.
+-20 dB at 20 kHz, 12 dB/oct.
+infinitely, attenuates left or right to zero
+all stereo controls have better than 3 dB tracking
+over usable range
+25 W at 120 V 50-60 Hz AC (220V available)
+53 Si-Transistors, (4 FET), 21 Diodes (2-Z),
+1 Bridge Rectifier, no IC's
+Weight :
+Dimens ions :
+Without
+Preliminary Data only
+— Subject to change
+without notice
+
+=== Page 5 ===
+cue
+BOZAK luc
+NOR>VALk CT
+C— IVO/
+
+=== Page 6 ===
+INSTALLATION
+Tie Model 919 can be Installed any place convenient to the operator. It is
+necessary to have shielded leads interconnecting the Model 919 with the various
+sources (phono, tape, tuner) and with the power amplifier. To avoid hum and noise
+pickup these leads should be kept as short as practical although runs of up to 10 feet
+can be used between the high level sources (tuner & tape) and the preamplifier and
+up to 100 feet between the preamplifier and amplifier without high frequency loss.
+A few words of caution
+— Connect the bdel 919 only to a power source of 120V 50—60Hz AC (or
+Indicated AC voltage on the export model)
+Make all connections with amplifier and preamplifier power OFF.
+Use low capacitance shielded cables for both inputs and outputs.
+Insure all RCA type phono plugs are making good connection,
+particularly the four "leaves" that comprise the ground of the plug.
+Input Connections
+The inputs are located on the right rear chassis (looking at the back). Six sets
+are provided : 2 magnetic phono, 2 tape, 1 tuner, 1 auxiliary. A ground post is
+available for a turntable ground wire If necessary. There are two tape monitor
+Inputs (paralleled with the DIN connectors on the rear chassis and the stereo
+phone jacks on the front panel) •
+OUtput Connections
+The outputs are located on the rear chassis opposite the inputs. Six are provided :
+2 paralleled main outputs, 2 paralleled cue outputs and 2 paralleled tape outputs.
+Normal connections to the power amplifier are made from the main output to the
+amplifier inputs. Observe that the left and right channels are properly connected.
+Power
+Plug the Model 919 into any convenient grounded AC outlet. Do not defeat the ground
+pin on the 3 wire cord provided. If necessary use a grounded plug adaptor attaching -
+the ground wire on the adaptor to the screw on the facing plate of the wall outlet.
+Accessory outlets are on the lower rear chassis and can handle a total of 700 watts
+Of auxiliary equipment. One outlet is unswitched and remains Iive as long as the
+Model 919 Is plugged in as it is unaffected by the Model 919 power switch. The
+remaining outlets are energized only when the power switch on the Model 919 is in
+the ON mode. A 7 amp. fuse located on the rear chassis fuses the entire unit.
+Smaller fuses for the preamplifier and its power supply are inside the unit.
+Insure that all connections are made to the Model 919 before energizing the power
+button. Please read the following instructions thoroughly before operation as this
+device is unlike normal preamplifiers In many respects and therefore one should be
+familiar with Its operation to use It properly.
+
+=== Page 7 ===
+OPERATION
+Inputs
+As noted previously the Model 919 has six stereo inputs on the rear chassis. In
+addition there are tape monitor inputs (two RCA type and two DIN) on the rear as
+vell as two (tip—ring—sleeve or stereo phone jacks) on the front panel. Itie mic
+Input Is also front panel mounted.
+Phono I & II are RIAA equalized and accept signal from magnetic
+Input Impedance Is 47K with 250mV overload and 2mV
+cartridges .
+sensitivity.
+Tape I & II are high level, high Impedance (50K) inputs and will
+accept signal from tape decks or other high level sources.
+Tuner — For connection Of a separate tuner.
+Aux. — For connection of another high level source such as a second
+tuner.
+Mlc — This accepts only a Iow level, Iow Impedance (200—600 Ohm)
+microphone balanced or unbalanced line. For balanced operation a
+3 conductor stereo phone plug is used with the tip and ring wired
+to the signal leads from the mic and the sleeve to the shield.
+Insertion of a two conductor phone plug automatically changes the
+input to unbalanced operation.
+Tape I & II — 1%ree types of inputs are provided: RCA type and
+5 pln DIN connectors (both Input and output on one plug) on the rear
+and stereo phone jacks on the front panel. Connection to the front
+panel jacks automatically disconnects signals from the rear panel
+connectors. The three types of jacks for each monitor input are
+paralleled. The tip of the stereo phone plug Is for the left channel,
+the ring for the right channel and the sleeve for the shield. On the
+DIN connectors Pin 1 is left input and Pln 4 the right input. Pin 2
+Is the shield.
+Outputs
+2 main, 2 cue and 4 tape.
+There are 3 types of outputs available on the Model 919:
+Maln — These normally connect to the power amplifier and can drive loads
+as Iow as 200 Ohms at IOV. Most power amplifier inputs are 20,000 Ohms
+and higher so the Model 919 can drive several power amplifiers without the
+possibility of loading it down. Two paralleled pairs of outputs are pro—
+vided on the rear chassis.
+Cue — These outputs can be used to drive a cue amplifier 'in a more elaborate
+system or headphones from the cue output on the front panel. Two pairs are
+provided on the rear which parallel the front panel cue output.
+Tape — 2 pairs of RCA type tape outs are provided on the rear panel. Pins
+3 & 5 on both the DIN connectors are the left and right tape outs respec—
+tively. Tape outs I & II on the front panel are stereo phone jacks with
+
+=== Page 8 ===
+the tip as left channel, ring right and the sleeve as the shield. All
+tape outputs are In parallel and can drive a 10K Ohm load at 4 volts.
+Controls
+Inputs — Three Slide Pot Input controls are located on the left front of the Model 919.
+Phono I — controls only the level of the Phono I signal. To turn
+off Phono I it is necessary to return the slide pot to O. To listen
+the slider must be pushed up. For the best signal to noise ratio this
+should be up as high as possible.
+Mic — This slider controls the level of the mic signal. To use the
+mlc the slider must be pushed up and to shut off the mic it must be
+returned to O.
+Mlc Pan — This positions the signal from the mlc on the left or right
+outputs or anywhere between depending on the position of the mic pan
+knob. In the center position the signal is essentially Mono being
+fed equally to the left and right outputs.
+Program Selector — This rotary switch selects Phono II, Tape I & II,
+tuner or auxiliary input. The program input s I ide pot controls the
+level of whatever source is selected by the rotary program selector.
+To use these inputs it is necessary to select the proper input and
+push up the s Ilde pot. To turn off the input the slider must be
+returned to O.
+Mon I & II — With three-head tape decks this allows monitoring of the
+playback head during the recording process without disturbing the
+actual recording by depressing the Mon I or II push button. This VIII
+Interrupt any Input being fed to the main outputs but not to the tape
+outputs.
+NOTE: The three input controls are independent. Any or all may be used either
+singly or simultaneously. With more than one control advanced both signals will be
+present at the outputs and are then said to be 'trnlxed" together. By use of these
+controls it is possible to fade from Phono I to another input (mlc or program) or
+to mix several inputs together. This can be done independently of the master volume
+and cue level controls.
+Tone Controls
+There are 3 slide pots for each channel located in the center Of the front panel.
+A bass, mid and treble control is provided for each channel to independently control
+the tonal balance for that channel. The center position has a mechanical detent and
+{s the normal or flat position. Pushing up a slider boosts the frequencies for that
+slider. Pushing down from the detent position attenuates them. Switches are pro—
+vided that vary the frequencies affected by the bass and treble sliders and are
+located in the group of pushbuttons flanking the EQ defeat pushbutton.
+For the bass control the normal mode Is the 200Hz position (i.e. pushbutton out)
+Only frequencies below 200Hz are noticeably affected by the bass control whether
+
+=== Page 9 ===
+boosting or attenuating. If more boost or attenuation Is required push the button
+In for the 400Hz mode. This will provide more boost or attenuation at Iow fre—
+quencies and also noticeably affect frequencies at 400Hz and below.
+For the treble control the normal mode is the 4kHz position (I.e. push button out).
+Only frequencies above 4kHz are noticeably affected. If more attenuation or boost
+18 required push the button in for the 2kHz mode. vill provide more boost or
+attenuation at high frequencies and also noticeably affect frequencies at 2kHz and
+above.
+Thus by use of the tone controls and pushbuttons It is possible to control only
+those frequencies necessary in the amounts one wants without adversely affecting
+the rest of the musical program.
+The EQ defeat switch when depressed removes the tone controls from the circuit.
+this mode the response of the 919 is flat.
+Filters
+High and Iow cut—off filters are provided which remove, respectively, high and Iow
+frequency noise from any source material with minimal effect upon the music itself.
+Balance
+controls the level of sound in either the left or right channel. Moving it
+to the left or right will attenuate the opposite channel. As long as the balance
+control knob is beneath the word "Balance" the control will not affect either
+channel •
+Mode
+In conjunction with the blend slider, this cotitrols the amount of separation and
+the left vs right positioning of the inputs.
+Stereo — Normal operation. The left Inputs are fed to the left outputs
+and right inputs to right outputs.
+- In this position the left and right outputs are reversed.
+St. Rev.
+St. Bl. — This activates the blend slider with proper left input to
+left-output and right input to right output orientation.
+— Also activates the blend slider but reverses the outputs.
+Rev. Bl.
+Blend
+This slider, activated In the St. Bl. and Rev. Bl. positions of the mode switch,
+controls the stereo separation. When pushed down the channels are combined for
+mono operation. As the slider is moved upwards the separation is gradually increased
+until the stereo position is reached (halfway up at the detent). This corresponds
+to the stereo mode for normal operation. As the s lider is moved further upward
+signals from each channel are gradually fed to the opposite channel in such a way
+
+=== Page 10 ===
+as to produce an expanded stereo Image which on most program material acoustically
+Increases the apparent separation between the speakers. This is useful for speakers
+closely spaced or for stereo music with poor separation. Its full effect Is reached
+In the fully upwards or stereo + position.
+Master Volume
+This controls the level at the main outputs and should be used to control speaker
+volume once the Input levels are adjusted.
+Cue
+The level at the cue outputs (front and rear panels) are controlled by this slider
+Independent Of the master volume. For headphone only listening, the master volume
+is left in the fully attenuated position.
+Cue Selector
+This selects the signal fed to the cue circuits. The signals are unaffected by
+control settings on the Model 919 except in the output position thus making It
+possible to monitor the various inputs independent of whatever is being fed to
+the outputs
+Phono I — In this position and without advancing the Phono I slider
+whatever is played on the turntable fed to Phono I will be heard at
+the cue outputs.
+Program — Whatever input Is selected by the program selector Is
+heard through the cue outputs without advancing the program slider.
+Mon I & II — Tape decks fed to these inputs will be heard through
+the cue outputs.
+Output — Normal operation. Any signal being fed to the main outputs
+is heard through the cue outputs
+NOTE: The tone circuits, balance, filters and input level controls only affect
+thc signal to the cue in the OUTPUT position of the cue selector. It is possible
+to feed the cue outputs to an auxiliary amplifier/speaker system or headphones
+and thus feed two separate programs through the Model 919 by selecting one on the
+cue selector and the other (fed to the mai-n outputs) by the input sliders. Taping
+one program and listening to another is accomplished by this means.
+The Model 919 is a complex device and the above Instructions only cover some
+possibilities for its use. The more advanced recordist and audio enthusiast will
+discover that other possibilities for its use can be realized by careful consider-
+ation of the function of the various controls and input/output combinations. Above
+all the Model 919 will deliver superb sound through top quality sound systems year
+after year.

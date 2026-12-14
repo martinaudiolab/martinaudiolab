@@ -1,0 +1,232 @@
+=== Page 1 ===
+THE BOZ AK N-10102
+COMBINATION CROSSOVER NET CRK
+The Bozak N-10102 Crossover Network is engineered for easy co
+facilitate Systematic Growth of a B-302 Speaker System into a B-
+tem without the addition or alteration of any network parts; it is
+vertible to an N-104 Network.
+ion to
+Sys-
+con-
+By a few simple changes of internal connections it can have (1) E -Ohm
+Impedance and crossovers at 800 and 2500 cycles for the one-woofer B-302
+Speaker System, or (2) 16-Ohm Impedance and crossovers at 800 anc 2500
+cycles for the two-woofer B-305 System; and (3) with changes in internal
+connections and the addition of an N-25 Condenser Bank, it becomes an
+8-Ohm N-104 Network with crossovers at 400 and 2500 cycles for the four-
+woofer Bozak B-31() and B-400 Speaker Systems.
+As shown in the Schematic Drawing, Figure 1, the N-10102 includes a
+Condenser Bank of 4-mfd and 5-mfd sections, and two tapped Reactors
+(chokes). Conversions are made by selection of the proper Condenser sec-
+tions and Reactor taps.
+Each unit is shipped from the factory wired as either an N-101 or N-102,
+as indicated by a checkmark on the carton label and a printed slip •„n the
+carton. If neither indication is present, or if you wish to convert from one
+hookup to the other, follow the instructions below.
+IMPORTANT NOTE —
+In all cases use insulated hookup w 1 r e for iJ:ternal
+connections in the Networks, with soldered joints, unless otherwise instructed.
+For convenience in the following instructions, the Lugs on the three Terminal Strips
+on the Network baseboard, to which are soldered the leads from the Termir,als on
+the Speakers, are referred to as Network Lugs.
+N-IOI
+OHMS "PURER
+N-IU
+OHMS
+B-2XX
+Schematic
+FIGURE 1
+HOOKUP as
+Impedance 8 Ohms,
+Crossovers 800 and 2500 cycles,
+db per ociüVe.
+One Bozak B-207A Coaxial (B-199A
+Bass plus B—200X Treble);
+N-IOI NETWORK
+for B-302 SPEAKER SYSTEM
+TO AMPLIFIER
+(8 ohms)
+FIGURE 2
+B-302 Schematic
+WIRING THE
+N-IOI NETWORK
+see Figure 3
+1. On the Condenser Bank
+solder a lead between
+Terminals and 2, and
+another between 3 and 4.
+2. On Reactor - Terminal
+solder to the
+Strip A
+green lead coming from
+B-209 Network Lug 2.
+one Bozak 8-0hm 8-209 Mid-Range.
+If the check-mark on the carton label
+and the printed slip in the carton indi-
+cate that the Network is wired as an
+N-IOI, use it as-is and connect it to the
+Speakers as directed in paragraphs 4,
+5, 6, and 7 below. If it is not so wired,
+convert it to an N-101 as follows:
+REA croRs
+FIGURE 3
+N-101 and N-104 Condenser Connections
+— solder to the N-IOI Lug the
+3. On Reactor-Terminal Strip B
+green lead coming from B-199A Network Lug 2.
+CAUTION: DO NOT USE JUMPERS ON THE REACTOR-TERMINAL STRIPS.
+CONNECTING THE SPEAKERS to the N-IOI NETWORK
+B-207A ALTERATIONS.
+From the Condenser in the Treble Circuit, mounted on the frame
+of the B-207A — unsolder both (orange) leads, and also the other
+end of the orange lead coming from Terminal 1 on the B-199A
+Speaker •to the Condenser; remove the Condenser if you wish;
+From Terminal 2 on the B-199A Speaker
+— unsolder the green
+lead that comes from Terminal 2 on the B-200X Treble Speaker.
+Install the B-207A and B-209 Speakers in the baffle, and attach
+the Network to the bottom of the enclosure or back of the spcaker
+panel, with the Speaker-Terminal Strips toward the Speakers for
+easy connections.
+Wire the B-200X Treble Speaker to the B-200X Terminal Strip
+on the Network as follows:
+a. Splice and solder one end of a suitable length mof hookup wire to
+the orange lead coming from B-200X Speaker Terminal (which
+was removed from the Condenser) , -and solder the other end to the
+B-200X Network Lug 1;
+b. Splice and solder one end of a suitable length of hookup wire to
+the green lead coming from B-200X Speaker Terminal 2 (which
+was removed from B-199A Speaker Terminal 2), and solder the
+other end to B-200X Network Lug 2.
+6. Wire the B-209 Mid-range Speaker to the B-209 Terminal Strip
+on the Network, soldering suitable lengths of hookup wire between
+Terminal 1 on the Speaker and B-209 Network Lug 1, then be-
+tween Speaker Terminal 2 and Lug
+7. Wire the B- 199A Bass Speaker to the B-199A Terminal Strip on
+Network, soldering suitable lengths of hookup wire between
+Speaker Terminal and B-199A Network Lug 1, then between
+Speaker Terminal 2 and Lug 2.
+The Speakers are now wired to the N-IOI Network and your B-302
+Speaker System is complete. To connect it to the amplifier, solder a
+suitable length of double rubber-covered #16 lamp cord to the Input
+( AMPLIFIER) Terminals on the Network, and connect the other
+end to the 8-0hm Output Taps on the Amplifier. Put the music sys-
+tem into operation and test all soldered joints; resolder any that are
+loose or noisy.
+
+=== Page 2 ===
+HOOKUP as an N-102 NETWORK
+for B-305 SPEAKER SYSTEM
+Impedance 1 6 Ohms.
+Crossovers 800 and 2500 cycles,
+6 db per octave.
+Two Bozak B-207A Coaxials
+(two each B-1 99A Bass and
+Treble Speakers);
+One Bozak 16-Ohm B-209 Mid-Range
+WIRING THE N-102 NETWORK
+See Figure 5
+8. On the Condenser Bank — unsolder and remove
+the lead between Terminals 1 and 2, and then the
+lead between Terminals 3 and 4.
+solder to the
+9. On Reactor-Terminal Strip A
+N-102 Lug the green lead coming from B-209 Net-
+work Lug 2;
+If the check-mark on _ the carton label and the
+printed slip in the c$ton indicate that the Net-
+work is wired as an N-102, use it as-is and connect
+it to the Speaker*' as directed in paragraphs 1 1,
+12, 13 and 14 be18w. If it is not so wired, convert
+it to an N-102 as follows:
+FIGURE 4 B-305 Schematic
+solder to the
+IO. On Reactor-Terminal Strip B
+N-102/N-104 Lug the green lead coming from
+B-199A Network Lug 2.
+CAUTION: DO NOT USE JUMPERS ON THE
+REACTOR-TERMINAL STRIPS
+TO AMPLIFIER
+(16 ohms)
+CONDENSER
+BANKS
+FIGURE 5
+N-102 Condenser Connections
+CONNECTING THE SPEAKERS to the N-102 NETWORK
+11. B-207A ALTERATIONS
+a. Refer to paragraphs 4 -a and 4-b of the instructions for the N-101
+above, and unsolder the leads from both B-207A's as directed.
+b. Install the two B-207A's and the B-209 in the baffle, and attach
+the Network to the bottom of the enclosure or back of the speak-
+er panel, with the Speaker-Terminal Strips toward the Speakers
+for easy connections.
+12. Wire the two B-200X Treble Speakers to the B-200X Terminal
+Strip on the Network as follows:
+13. Wire the B-209 Mid-Range Speaker to the B-209 Terminal Strip
+on the Network, soldering lengths of hookup wire between Speaker
+Terminal 1 and Network Lug 1, then between Terminal 2 and Lug 2.
+14. Wire the two B-199A Bass Speakers to the B-199A Terminal
+Strip on the Network as follows:
+On the left-hand B-207A, splice and solder one end of a length
+of hookup wire to the orange lead coming from B-200X Speaker
+Terminal 1 (which was removed from the Condenser), and the
+other end to B-200X Network Lug 1.
+Connect the two B-200X's in series, splicing and soldering one
+end of a length of hookup wire to the loose green lead coming
+from Terminal 2 on the left B-200X, and its other end to the
+loose orange lead coming from Terminal on the right B-200X;
+On the right-hand B-207A, splice and solder one end of a length
+of hookup wire to the green lead coming from B-200X Speaker
+Terminal 2, and the other end to B-200X Network Lug 2.
+On the left-hand B-207A, solder a length of hookup wire to
+B-199A Speaker Terminal 1 and B- 199A Network Lug 1;
+Connect the two B-199A's in series, soldering a suitable length of
+hookup wire to Speaker Terminal 2 on the left B-199A, and to
+Speaker Terminal on the right B-199A;
+On the right-hand 3-207 A, solder a length of hookup wire to
+B-199A Speaker Terminal 2 and B-199A Network Lug 2.
+The Speakers are now wired to the N-102 Network and your B-305
+Speaker System is complete. To connect it to the amplifier, solder a
+suitable length of double rubber-covered #16 lamp cord to the Input
+( AMPLIFIER) Terminals on the Network, and connect the other
+end to the 16-Ohm Output Taps on the Amplifier. Put the music
+system in operation and test all soldered connections; re-solder any
+that are loose or noisy.
+CONVERS'ON TO *-104 NETWORK
+for B-310 and B-400 SPEAKER SYSTEMS
+Impedance 8 Ohms.
+Crossovers 400 and 2500 cycles.
+6 db per octave.
+Four Bozak B-199A Bass Speakers
+One Bozak 8-Ohm B-209 Mid-Range Speaker
+(or two lb-Ohm B-209's for B-310A
+One Bozak B-200XA Tweeter Array.
+WIRING THE N-104 NETWORK (Figure 3).
+15. On the Condenser Bank
+solder a lead between
+and 2, and another between 3 and 4; these connections
+Terminals 1
+are the same
+16. Mount the N-25 Condenser Bank adjacent to the Network Con-
+denser Bank, or make your own 25-mfd bank of paper condensers;
+solder a suitable length of hookup wire to Terminal 5 on the N-25
+and to Terminal 5 on the Network Condenser Bank, and similarly
+connect corresponding Terminals 6.
+17. On Reactor-Terminal Strip A —L solder to the N-101/N-104 Lug
+the green lead coming from B-209 Network Lug 2;
+— solder to the N-102/N-104 Lug
+18. On Reactor-Terminal Strip B
+the green lead coming from B-199A Network Lug 2.
+CAUTION: DO NOT USE JUMPERS ON THE REACTOR-TERMINAL STRIPS.
+Your N-104 Network is now complete and ready for connection to
+your Bozak B-310 or B-400 Speaker System and a suitable amplifier.
+as for N-IOI.
+printed in U.S.A
+THE
+BOZ AK
+SALES COMPANY
+SOLE DISTRIBUTORS FOR
+THE R. T. BOZ AK MFG. CO
+BOX 1166 • DARIEN • CONNECTICUT
+EXPORTS: ELECTRONICS MANUFACTURERS'
+EXPORT COMPANY. PLAINVIEW. NEW YORK

@@ -1,0 +1,147 @@
+=== Page 1 ===
+THE BOZAK MODEL 900 CELESTE
+Stereo Time Delay
+BOZAK, INC.
+
+=== Page 2 ===
+THE BOZAR MODEL 900 CELESTE
+STEREO TIME DELAY
+Up until now, the Hi Fidelity industry has failed to live up to it's
+potential in creating the third dimension of sound reproduction: the
+spatial perspective of the concert hall. With the Bozak Celeste this
+elusive dimension can now be realized in the home listening
+environment. No special recordings are required, unlike the
+various quadriphonic or four channel systems. It can even be
+used with monophonic recordings.
+When in the concert hall, the human ear perceives several events
+which the brain decodes. giving the listener information as to the
+location of the musicians and the size and character of the hall.
+The initial sound reaching the ears is perceived in a direct line
+from the performers. From this information, the brain immediately
+recognizes the location of the source. The second sound reaching
+the ears is reflected off a surface such as a wall or ceilings arriving
+at a later time to the ears (e.g. about 30 milliseconds if 35 feet
+away), The size of the hall is recognized by the brain using this
+initial important delayed sound. The next sounds following this
+initial reflection are a series of additional reflections off the same
+and other surfaces which arrive at the ear in rapid succession
+adding further information to complete the brain's "pjcture'l as to
+the size and character of the hall. These additional reflections
+comprise the reverberation characteristics of the hafl which are
+dependent on the length of time these additional sound reflections
+last before dying out.
+The first delayed sound, so important to the sense of
+spaciousness, cannot be duplicated in a normal stereo system
+because a normal listening room simply is not large enough to
+produce a long enough delay time. It cannot be added effectively
+to a recording as the ear requires a secondary "location" of the
+delayed sound in addition to the delay itself to sense a large hall.
+The Bozak 900 Celeste provides this information in smalter that
+concert hall rooms by delaying the recorded sound and
+reproducing it through two additional amplifier and speaker
+channels (similar to a quadriphonic set-up). You can vary the
+delay from 20 to 50 milliseconds to realistically simulate the initial
+reflections in large concert halls. If natural ambience information is
+deficient or not present in the recorded material, a remix control is
+provided to simulate the decay of the additional reflected sounds.
+
+=== Page 3 ===
+Due to the nature of the electronics used for this device, it is
+necessary to reduce the treble response. For most realistic
+reproductions, this would be desirable in any case as the first and
+subsequent reflections in a large hall would have lost high
+frequency energy, However, recognizing that a sense of presence
+and realism on some recordings will be lost without these
+frequencies, a variable control is provided to vary the signal to the
+delayed speakers from completely delayed to direct sound or a
+combination of both. A level control is also provided to adjust the
+volume of the delayed speakers and independently of the primary
+speakers.
+INSTRUCTIONS FOR USE
+To achieve best results, the following instructions should be read
+carefully. Due to the nature of this device and wide variation in
+recordings and types of only a general guide as to the
+most effective use can be given. You will find the Celeste quite
+easy to adjust however, bearing in mind that there are no absolute
+right or wrong adjustments.
+Power:
+120V AC 50-60Hz - Use a grounded outlet. If necessary use a
+3 wire adaptor. The ground wire on the adaptor must be attached
+to center screw on wall outlet.
+Set-up and connections:
+A normal 4 channel type set-up is required. A stereo power
+amplifier is required for the primary (undelayed) speakers and a
+second power amplifier is required for the time delayed speakers.
+About 1/2 the power is necessary for this amplifier compared to
+the primary amplifier although more may be used. The preamp
+output is paralleled or "Y l' connected to the primary amplifier
+inputs and the Model 900 inputs. The Model 900 outputs are
+connected to the delayed speaker amplifier inputs. (Note: The
+Model 900 does NOT connect to the primary amplifier or to any
+tape monitor circuits,) Left and right channel connections should,
+of course, be observed.
+
+=== Page 4 ===
+Time Delayed Speakers:
+These speakers should be of a quality consistent with the primary
+speakers. They should have good bass response, but extended
+treble response is not required. A smaller model of the same
+brand is desirable. For example: Bozak B-4000 primary speakers
+and Bozak B-301 delayed speakers.
+Time Delayed Speaker Location:
+Generally, the location of the time delayed speakers is not very
+critical. Best results are usually achieved with placement towards
+the rear of the listening area opposite the primary speakers. The
+left channel delayed speaker should be to the listeners left while
+facing the primary speaker. The right delayed speaker should be
+similarly located. Experimentation may be necessary to settle on
+the best location for and direction to face the two delayed
+speakers.
+Flip the power switch up to turn the Model 900 on. The green LED
+will light indicating power on. A '12 second turn-on delay is
+incorporated. (Note: When the Model 900 power is OFF, direct
+undelayed signal is fed to the time delayed speakers. Only the
+output level on the Model 900 functions in this mode.)
+
+=== Page 5 ===
+Controls
+OUTPUT LEVEL Used to adjust the volume of sound of both
+delayed speakers. For classical music, the volume should be high
+enough to hear the effect, but not enough to intrude as another
+identifiable source of sound. For popular music, more volume on
+the delayed speakers may be desirable. It is the absence of the
+delayed sound, not it's presence, that should be noticed.
+DIRECT/DELAY - This control feeds either direct undelayed
+sound, delayed sound, or a combination of both to the delayed
+speakers. It is continuously variable from only direct to only
+delayed sound. Use combination settings for special effects on
+popular music. For classical music, use fully clockwise (only
+delayed sound) for best results.
+REMIX This continually recirculates the Model 900 delayed
+signal output back to itis input at reduced level. This provides a
+reverberation effect The control is continuously from
+Remix Off to Full Remix. For classical music, close to Full Remix
+is desirable, while on popular music the same or less should be
+used. The effect of this function is dependant on the settings of
+the length of the delay. Short delay times cause a short
+reverberation while at the longer delay times the
+reverberation lasts longer and gives a large hall effect to the
+music. Too much remix can give an unnatural hollow sound on
+some music.
+HF FEED - (High Frequency Feed) - This control is continuously
+variable from OFF to full high frequency feed. It feeds undelayed
+high frequencies (above 6kHz) to the delayed speakers which are
+normally filtered out in the Model 900. This control is most useful
+for popular music to give a fuller, brighter, surround sound.
+DELAY - This controls the length of time the sound is delayed and
+is continuously variable from 20 to 50 milliseconds. For full
+orchestral music, longer delay times are desirable, For popular,
+percussive, or more intimate classical music such as string
+quartets, shorter delay times are usually best.
+
+=== Page 6 ===
+If distinct echoes are more or less constantly perceived, then your
+delay time is too long for the program material. NOTE: While the
+delay control is being rotated, the pitch of sound in the delayed
+speakers will change. This is normal due to the circuit used to
+vary the delay time.

@@ -1,0 +1,40 @@
+=== Page 1 ===
+Bozak enclosure designs or to accormodate additional drivers.
+If using the 8 tweeter
+line array, the vertical slot must be made exactly as designed by Bozak for proper
+results. Midrange drivers should be in subenclosures of 1/2 cu. ft. minimum lined
+with damping material. This prevents the back radiation of the woofer from reaching
+the midrange cone vhich can cause distortion. Grille material should be inorganic
+fiber with a minimum of 50% air space in the weave.
+Regarding departures from infinite baffle designs, such as bass reflex transmission
+lines or horn enc Iosures, they are not recotmended for use with Bozak drivers. The
+benefits of efficiency gained are outweighed by loss of sound quality particularly
+Loss of transient response, smoothness and naturalness.
+Information on enc losure
+designs of this type using Bozak drivers is not available from Bozak so such designs
+must be engineered independently.
+Following the above criteria vill allow considerable freedom in the design of custom
+enc Iosures.
+RESUME OF BASIC REQUIREMENTS
+FOR RIGIDITY:
+Rigid vall panels 3/4" min. thickness.
+All joints must be glued.
+All mountings nmst be tightly screwed.
+Density equivalent Veneer Core Plyvood.
+VOIere val Is are large or there is vibration, cross—bracing must be used...
+as, side—to—side, front—to—back, top—to—bottom.
+such
+FOR DAFTING:
+All interior sides lined with I" min.
+Density, max. 1/2 1b. per cubic foot.
+thick material.
+Material loosely applied with spots of glue or staples.
+Free hanging curtain (I" thick, min.) mid—way between sides.
+DO NOT PLACE DNQING MATERIAL OVER BASS SPEAKERS.
+DO NOT USE INORGANIC WOOLS BECAUSE THEY TURN POWDER.
+Cotton Batting is very acceptable material.
+Date:
+Mai 1 :
+January 1977
+Chuck &Gregor
+Customer Service Manager

@@ -1,0 +1,423 @@
+=== Page 1 ===
+Typifying the new
+approach to loud-
+speaker design is
+Jensen's thin -line
+woofer, which uses
+a flat -disc piston
+made of light but
+rigid polystyrene.
+IIAT'S NEW in loudspeaker design? The an-
+swer depends on whom you talk to. Conserva-
+tive members of the speaker -designer's fra-
+ternity hold that there have been no important new
+developments since the 1930's. Although they readily
+admit that new materials and manufacturing tech-
+niques have come along, they maintain that speaker
+design hasn't changed in any essential way.
+Another group believes loudspeakers of the 1930's
+are as obsolete as automobiles of the same period, and
+that new concepts, techniques, and materials are open-
+ing up new and exciting territory.
+Perhaps the most widely discussed new material is
+rigid polystyrene foam. For years, cones have been
+custom made of specially compounded papers. But
+paper cones present problems. A good cone must be
+extremely light, so it can respond immediately and
+precisely to the rapid variations in the electrical signal.
+One way to make a lightweight cone is to reduce its
+mass-to thin it out. But as the cone gets thinner, its
+segments tend to vibrate independently, producing
+new and unwanted sounds. A cone without this break-
+up phenomenon is referred to as having perfect piston
+action. The material that resolves the conflict between
+low mass and structural rigidity, claim some speaker
+designers, is rigid polystyrene foam. In the manufac-
+ture of plastic foam, the basic liquid plastic is blown
+into a lather of microscopic bubbles something like stiff
+whipped cream. When it hardens, the material be-
+DIRECTIONS IN
+LOUDSPEAKER
+DESIGN
+OLD PROBLEMS AND NEW SOLUTIONS
+By KEN GILMORE
+comes quite rigid, but because of all the trapped
+bubbles, it is also extremely light.
+One staunch proponent of foam cones
+is Peter
+Pritchard of Audio Dynamics Corporation. The ADC
+cone is about an inch thick at the center, yet is no
+heavier than many paper cones, according to Pritchard.
+"The foam construction entirely eliminates breakup
+over the range in which it is used," Pritchard claims.
+"Either the cone moves properly or it doesn't move
+at all."
+Pritchard's new systems also employ an unconven-
+tional rectangular speaker. "With the new materials,
+there's no reason to make a speaker round," Pritchard
+says. "You can get rid of the annoying symmetry of
+the round radiator so you won't have so much trouble
+with reflected waves within the cone material. And the
+rectangular configuration offers a larger frontal area
+that moves more air with a given cone motion." ( The
+term "cone," incidentally, is still used to designate the
+sound -radiating part of a loudspeaker, even if it doesn't
+happen to be cone -shaped.)
+Jensen's foam woofer-less than three inches in total
+depth-is designed to be the heart of the company's
+thin -line 3-P speaker systems. "The flat -disc piston,"
+says Karl Kramer, manager of Technical Services,
+"has definite advantages. When you pull a standard
+cone back, it tends to collapse a little, so you have an
+inherent nonlinearity in the usual conical cone. In our
+opinion, the piston is clearly an improvement."
+APRIL 1963
+
+=== Page 2 ===
+LOUDSPEAKERS
+There are other enthusiastic users of foam. Charles
+H. Frank, Jr., of Ercona Corporation, which distributes
+the English -built Leak foam -cone speaker (dubbed the
+"sandwich" speaker because its foam cone has a thin
+layer of aluminum foil on both of its sides), calls foam
+"the most important development in the art in a num-
+ber of years." Irving Fried of Lectronics, which im-
+ports the IMF foam -cone woofer made by Celestion in
+England, says "the day of the paper cone in a com-
+pact cabinet is over."
+Strong endorsements of foam leave some members
+of the high-fidelity industry unmoved. Edgar Villchur,
+president of Acoustic Research, is one of these. "We
+look for a solution," says Villchur, "only when we have
+a problem. You have no idea what an unusual ap-
+proach this is. A more usual approach is to come up
+with a brilliant solution and then go around looking
+for a problem it will fit. We have played around with
+new cone materials, and if paper disappeared from
+the earth, we could make speaker cones out of foam.
+But we don't have any problem. Our woofers do not
+break up in the lower register, which is where these
+new cone materials are supposed to give you better
+performance."
+Many other designers think foam is overrated. For
+example, Victor Brociner, director of research for Uni-
+versity Loudspeakers, says, "It is possible to make very
+good speakers using some of the new materials. But
+I'm not convinced they're any better than the old
+ones."
+The foam cone is the most controversial new de-
+velopment to come along in some time, but it is not
+the only one. Until the mid -Fifties, for example, no one
+seriously argued that small speaker systems were any-
+thing but a compromise-for those who either could
+not afford or did not have room for large -cabinet sys-
+The French -built Orthophase loudspeaker is made up of a
+number of radiating panels operating on the ribbon principle.
+Polystyrene -foam cones are employed in .he ADC woofer pic-
+tured above (also note the aluminum -foil
+-ont surface, used for
+improved coupling to the air) and in the IMF woofer, below.
+tems. But in 1953, Edgar Villchur marketed his AR
+line and the battle was joined.
+Villchur's speakers, housed in small boxes, are de-
+signed according to the acoustic -suspension principle.
+The conventional speaker has a certain amount of
+mechanical springiness built into the flexible suspension
+which supports and centers the cone. When a signal
+from the amplifier moves the cone, the suspension's
+built-in springiness returns it to center.
+But the springy suspension is inherently nonlinear.
+To reduce nonlinearity-and thus distortion-Villchur
+used a weak, almost flabby, suspension, and mounted
+the speaker in a small, air -tight box. The more linear
+springiness of the air in the box, as it is alternately
+compressed and rarefied by the cone's excursions,
+supplies the messing recentering force usually built into
+the suspension.
+So that the air would supply enough elasticity, it was
+necessary for Villchur to employ a relatively small en-
+closure. And the use of the smaller enclosure, says
+Villchur, has led to misunderstanding. "Our design
+approach was to present an absolute improvement in
+speaker performance," says Villchur. "Specifically, it
+was to reduce distortion, and extend and clean up the
+bass response. Because the use of the air cushion re -
+HIFI/STEREO REVIEW
+
+=== Page 3 ===
+duced the conventional ten -foot monster to a two -
+cubic -foot box, many people misunderstood the pur-
+pose of the design. Our object was performance. Size
+was a secondary bonus."
+Proponents of big boxes, for the most part, counter
+with the claim that small -box speakers have a small.
+constricted sound. Rudy Bozak, president of Bozak
+Manufacturing Company and a long-time champion
+of the large system, says flatly, "If you want big sound,
+the large loudspeaker still has its place."
+Adds Alexis Badmaieff, chief engineer of Altec Lans-
+ing, a company that has pioneered in movie -theater
+systems for three decades, "There is no substitute for a
+large box for good sound."
+Lawrence LeKashman of Electro-Voice puts it even
+more strongly : "The thing that leaves us shocked is
+the belief of some really knowledgeable people in the
+industry that you can get something for nothing. They
+claim that a small box will do everything a big box will
+do. This is patently untrue. We sell thousands of small
+'boxes, and recognize the need for them. But if you
+take a good small box and compare its sound with a
+large, high -efficiency system, the audible difference is
+astonishing."
+When it comes to size, the partisans can't even agree
+which seems to be gaining favor with the public. Karl
+Kramer of Jensen, who feels you can get good per-
+formance from a small enclosure but that it is a lot
+easier with a big box, says, "The sales trend has gone
+completely to bookshelf speakers." Retorts Badmaieff,
+"Compacts arc going downhill rapidly."
+ALTHOUGH foam cones and high -quality small en-
+closures arc of relatively recent origin, some other cur-
+rent "new developments" date back to the early days
+of sound reproduction. The ribbon tweeter, for ex-
+ample, has been on the market in England since the
+mid -Fifties, but in this country only for the past few
+years. Yet it was patented in Germany in 1923.
+In this device, a thin metal ribbon, suspended
+between the poles of a magnet, is fed an audio voltage.
+The ribbon moves in the magnetic field proportionally
+to the signal, somewhat like the voice coil of a con-
+ventional speaker. However, the low inertia of the
+ribbon and the fact that it is driven over its entire
+surface keeps its distortion to a very low level. Rib-
+bons, because of their operating design, are usually
+limited to the upper frequencies.
+A quite promising design based on a variation of
+the ribbon idea is the French -built Orthophase (a
+unit called the Blatthaller, operating on the same prin-
+ciple, was built in Europe in 1930). The Orthophase
+system is made up of a number of small (approximate-
+ly 4- by 5 -inch) panels. A conductor, which for lack
+of a better term might be called a voice coil, is glued
+in a zig-zag pattern onto the back of each polystyrene
+radiating panel. When a signal is applied to the voice
+coil, the radiating panel is driven back and forth be-
+tween dozens of small magnets mounted on a rigid
+lattice. Listeners who have heard the sound produced
+by this arrangement have been tremendously im-
+pressed. Price is a problem here, however. The indi-
+vidual units will probably sell for $75 to $100 each in
+this country when they become available. According
+to Sterling Beardsley of Harmony House in New York
+City, the U.S. importer, six driver units will be enough
+to produce a good sound level in the average living
+room and at the same time move enough air to get
+good bass response down to 30 -odd cycles. This means
+the price per system will be from four to six hundred
+dollars. If plans work out, the units will be available
+shortly.
+To the electrostatic speaker goes the honor of being
+the most attention -getting speaker design in recent
+years, although as you might guess. experimental
+models were built in the 1930's. Although electrostatics
+are used principally as tweeters, KLH and Quad build
+full -range models.
+(Continued overleaf)
+KLH's Model 9 consists
+of two matched
+lull -range electrostatic
+speakers. Each of the
+handmade units has
+twenty sound radiators.
+
+=== Page 4 ===
+LOUDSPEAKERS
+The basic principle of the electrostatic is simple.
+Two plates, one a sheet or grid of metal, the other a
+thin, plastic membrane with a metallized coating, are
+mounted close together but are electrically insulated
+from each other. A high polarizing voltage is impressed
+across the two. When a signal voltage is added to the
+polarizing voltage, the electrodes alternately attract
+and repel each other so that the plastic membrane pul-
+sates, setting up sound waves.
+Most models operate on the push-pull principle,
+in which two stationary grids serve as the outer elec-
+trodes and sandwich the moving membrane between
+them. Since the membrane has practically no inertia,
+excellent transient response is obtained. And since the
+membrane is driven uniformly over its entire surface,
+breakup is minimized. But full -range electrostatics have
+their drawbacks, too. They are expensive and fairly
+large (for adequate bass response), and although they
+produce enough sound for the usual living room, they
+cannot be played as loudly as most conventional units.
+The only speaker with a truly massless moving ele-
+ment is the Ionovac, introduced several years ago by
+Dukane. A high -voltage radio -frequency current from
+an oscillator is concentrated on the air in a small open-
+ended quartz tube. This ionizes the air, which glows
+with a faint purple radiance. The audio signal is used
+to modulate the r.f. oscillator, which in turn modulates
+the glowing air physically, and sound is radiated. The
+small quartz tube, in which the sound is created, is
+coupled to a horn for increased efficiency.
+LEAVING aside possible breakthroughs, there is a
+steady process of refinement that will continue to im-
+prove speaker performance. One problem on which
+progress is evident is the matter of dispersion. Most
+conventional speakers tend to radiate sound quite un-
+evenly. The higher frequencies, particularly, tend to
+beam, rather than to spread evenly throughout the
+room. Various designers have come up with a number
+of ideas for widening the sound dispersion. Bozak, for
+example, uses eight 2 -inch tweeters mounted in a
+vertical line. The acoustical nature of this configura-
+tion is said to fan the sound out over a much wider
+angle than previous arrangements.
+Many designers try to build their high -frequency
+radiator as small as possible since, theoretically, a point
+source radiates equally in every direction. In both the
+AR and ADC tweeters, for example, the sound -radiat-
+ing element is a 11/2 -inch dome, driven by a I1/2 -inch
+voice coil around its periphery. Some tweeters in Scott
+speakers use a hemispherical radiator less than an
+inch in diameter.
+Daniel von Recklinghausen, Scott's chief engineer,
+feels that directionality in loudspeakers adversely af-
+fects their sound quality. "Directionality contributes
+to coloration," he says, "because it gives varying fre-
+quency response on different axes. Take two identical
+speakers, have one face you and the other point ninety
+degrees away. They'll sound quite different."
+Dick Shahinian of Festival Acoustic Labs is also
+concentrating on the dispersion problem. He uses four
+tweeters mounted on a slanted panel aimed upwards.
+G. A. Briggs of Wharfedale has produced systems for
+many years that have the tweeter and mid -range on
+top of the cabinet and pointed at the ceiling to im-
+prove dispersion. Shahinian's mid -range setup is even
+more unusual. He uses two 6 -inch speakers, mounted
+on the same slanted panel. In addition, he glues a
+ping-pong ball to the center of each cone to disperse
+the sound and cements balsa struts from the ball to
+the edge of the cone for added stiffness. Shahinian
+claims that, with his techniques. "when the listener
+closes his eyes he can't tell where the speakers are.""
+Audio designer A. Stewart Hegeman, Director of
+Engineering for Harman-Kardon's Citation line, also
+stresses the importance of better dispersion. Toward
+this end, in his privately produced Pro speakers. Hege-
+man uses a unique system of six small units aimed at
+an angle toward the ceiling, each with a device in
+its center that looks something like a small ice-cream
+cone. He claims these produce almost totally omni-
+directional sound.
+"It gets down to what kind of sound you want."
+says Hegeman. "There are two different approaches :
+one, that the orchestra should be brought into your
+living room ; the other, that you should be taken out
+of the room and transported to the concert hall. I
+want the latter.
+"For this to happen," Hegeman continues, "the
+walls of the room must disappear acoustically. The
+omnidirectional approach does this best. Sound seems
+to come from distances far beyond the walls of the
+room. The music seems to be playing in a room the
+size of the concert hall."
+But in the matter of dispersion, as elsewhere, there
+is dissension. "I think there's a lot of unnecessary
+worry about dispersion," says Saul J. White, chief
+engineer of Rek-O-Kut's Audax division. "In the
+average room, sound bounces around so extensively
+that you get a very good pattern around the room.
+You can move quite freely and not feel the lack of
+high frequencies."
+ONE new trend that could become very important
+is the joint design of the speaker and the power am-
+plifier that drives it. "It is an accepted premise in the
+hi-fi industry." says Ed Villehur. "that you get better
+iliF I/STEREO REVIEW
+
+=== Page 5 ===
+sound from components than from a console. and
+this
+is true. But it is for a ridiculous reason. Why
+should the effect of separate components chosen by
+an amateur be better than a system engineered by a
+professional?" Villchur is convinced that eventually
+most hi-fi equipment will be sold as complete systems
+in which components are not simply stock items chosen
+to go together, but units engineered from the outset
+to match the other parts with which they will be used.
+Henry Kloss of KLH agrees. "The single most
+powerful approach we can use is to design the speaker
+and the amplifier as one unit. The best possible
+speaker -amplifier combination might not be two units
+with flat frequency response. The only reason we
+now demand flatness is so any speaker can be used
+with any amplifier, and a flat characteristic is the
+easiest to agree on. But you might get better results
+in other ways. The combination of a speaker with a
+very powerful magnet and an amplifier with extremely
+low output impedance, for example, has excellent
+transient response and extremely low distortion. But
+it falls off on the low end. Design an amplifier to go
+with it and compensate for the bass roll -off, and you
+get a cleaner sound than by using conventional tech-
+niques. This idea of making a speaker that is not flat
+and then correcting it with electronics is generally
+regarded as a type of dirty pool, but it makes a lot of
+sense. A flat response as a standard for any one com-
+ponent is completely arbitrary. Once you drop this
+idea, you can use the knowledge of what can be done
+with electronics to design the best amplifier -speaker
+you can make. You can't. however, take a really bad
+speaker and correct it with electronics."
+Several speaker -amplifier combinations have already
+been marketed. Probably the most successful have
+been KLH's Model 8 FM receiver and Model 11
+portable phonograph. In each case, by using the com-
+plementary speaker -amplifier approach, Kloss has de-
+signed units with unbelievably good sound for their
+size. Another example is the EMI studio monitor, a
+large unit meant to be rolled around broadcast studios
+and plugged into audio sources wherever needed. The
+odd -looking Swedish -built Lund-it could be mistaken
+for a teakwood cannon by the casual observer-also
+has a built-in compensated amplifier. Perhaps the
+most unusual combination unit was the Integrand.
+Sensing coils at each of the system's speakers fed back
+information to built-in amplifiers. Distortion was sup-
+posed to be cancelled through feedback before it could
+reach an audible level. Although the idea seemed
+sound. the speaker never reached the market.
+ONE less widely heralded but continuing trend in
+speaker design is the improvement of manufacturing
+techniques, with a consequent refinement of the prod-
+uct. "We use precision controls that we wouldn't have
+thought possible ten years ago," says Lawrence LeKash-
+man of Electro-Voice. "At one time, for example. an
+arbor was just something you wound a voice coil on.
+Now, we make arbors of a special plastic we manu-
+facture for the purpose. Then, to hold them to exact
+tolerance, we pump them full of hot oil. When the
+coil is wound, we pump the oil out, collapse the form.
+and the delicate coil can be removed without disturb-
+ing its precise dimensions. The result is that our voice
+coils are more accurate than ever before.
+"The fight for improvement here is very subtle and
+expensive. The last degree of perfection
+is the ex-
+pensive one. But this is what benefits the customer
+over the long run."
+Ultimately, such a determination to build better
+loudspeakers-no matter what the type-may be the
+design trend of greatest significance to the listener.
+Ken Gilmore is a free-lance writer who specializes in the
+physical sciences. His last article for HIFI/STEHEO REVIEW was
+"What Makes an FM Tuner Sound Good?" in December, 1962.
+Bozak's tweeters are mounted in
+a vertical line (left) for improved high -frequency
+dispersion. AR pursues the same end with its supertweeter (below), whose entire moving
+system consists of a phenolic dome with an aluminum voice coil cemented directly to it.

@@ -30,6 +30,13 @@ A PDF is shown with [PDF.js](https://mozilla.github.io/pdf.js/) (Mozilla's PDF r
 - a large picture opened from the archive can be tapped to full size and panned (`lightbox.js`); tapping again fits it back;
 - without JavaScript, or if a file cannot be shown, the cover links to the PDF.
 
+**The documents' text.** Most PDFs are scans with no text in them, which left their pages nearly empty for search
+engines. `scripts/ocr-bozak.py` reads every page with the OCR engine built into Windows 10/11 (through
+`scripts/ocr-windows.ps1`; nothing to install) and keeps a PDF's own text where it has some. The text goes to
+`site-data/bozak-text/<collection>/<name>.txt`, and each document page shows it folded under the pages as **Text of
+this document**. `import-bozak.py` runs it at the end, and it only reads new or changed PDFs
+(`site-data/bozak-text/index.json`); `python scripts/ocr-bozak.py --all` reads everything again (about 4 minutes).
+
 Pictures and photo sets in a collection (building plans) are shown whole, one under the other, and open enlarged when selected. On the Crossovers and Drivers pages photos show as small pictures in rows, and open enlarged.
 
 Most of the scans are compressed with JBIG2 or JPEG 2000, which PDF.js decodes with WebAssembly. The site's security policy blocks that everywhere else, so `site/_headers` gives `'wasm-unsafe-eval'` to the archive's pages and to PDF.js's own files only (it allows compiling WebAssembly, not `eval`).

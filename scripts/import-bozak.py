@@ -22,6 +22,7 @@ import html
 import json
 import re
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -615,6 +616,8 @@ def main():
     total = sum(i["bytes"] for i in out_items)
     print("Imported", len(out_items), "entries,", round(total / 1048576, 1), "MB, and",
           sum(len(v["pictures"]) for f in drivers for v in f["versions"]), "driver pictures. Catalog:", CATALOG.relative_to(REPO))
+    # the PDFs' text for their pages (OCR of new or changed PDFs only)
+    subprocess.run([sys.executable, str(REPO / "scripts" / "ocr-bozak.py")], check=True)
 
 
 if __name__ == "__main__":

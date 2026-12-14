@@ -1,0 +1,249 @@
+=== Page 1 ===
+TIME DELAY
+J VTEM
+WITH INTEGRATED AMPLIFIER AND MATCHED REAR CHANNEL SPEAKERS
+WARNING
+
+=== Page 2 ===
+THE NEW BOZAK 902
+TIME DELAY SYSTEM.
+goe ,
+TIME DELAY
+IT MAKES YOUR GREAT SOUNDING
+DELAY TIME
+Sets the period until the first sound
+reflection, or reverberation, to imitate
+a room of any size, from an intimate
+nightclub to a concert hall.
+TREBLE CONTOUR
+Boosts or cuts treble to correspond to
+rooms with "harder" or "softer"
+acoustics. (Frequency compensation
+proportional to delay time is
+automatically applied, to simulate
+natural acoustic effects.)
+DELAY RE.MIX
+Adjusts the apparent "live-
+ness" of your new acoustical
+space by adjusting the
+amount of reverberation and
+the time it takes to fade
+away.
+DELAY
+TIME
+TREBLE
+CO..JTOI.-.A DELAY æ-Ml
+MA X
+SYSTEM SOUND EVEN BETTER.
+The Bozak 902 Time Delay System is by far the
+best way to increase your listening pleasure, regardless
+of your components, source material, or room. No mate
+ter how good your equipment is, it will never reproduce
+the lifelike dimension of a concert hall performance.
+What you're presently missing, and what the Bozak
+902 electronically recreates, is the reverberant sound
+and special ambience of a live performance. The special
+excitement of a live performance, compared to playing a
+record of that performance in your listening room, is
+ambience—the multiple sound reflections that convey
+space and dimension in an arena acoustically designed
+for musical performance.
+Concert-hall ambience is on the record or tape,
+picked up by the microphones during the original
+recording. But it doesn't give the same effect in your
+listening room as it did at the live performance. Because
+all the sound is coming from a pair of speakers, not
+reaching you from all directions and at various time
+intervals as in the concert hall.
+The Bozak 902 extracts that natural, recorded
+ambience, reproducing it just as it would sound at the
+live performance. Your listening room becomes—at last—
+the sonic equivalent of the concert hall.
+And it becomes the hall's equivalent in more than
+just apparent size. The 902 dramatically improves bass
+fullness and body by overcoming many of the limita-
+tions of an average listening room.
+The 902 makes your system sound better at all
+listening levels, down to barely audible. Thrillingly real.
+iStic sound no longer depends on turning up the volume
+till the neighbors complain or the children wake. Old
+recordings, even AM broadcasts, take on new life
+adding to your listening enjoyment.
+WHAT IS TIME DELAY?
+In a concert hall, thousandths of a second after the
+performers play a note, echoes of that note reach you in
+rapid succession, from every part of the hall. The rever-
+berant sound comes so soon after the direct sound that
+it's not heard as separate echoes. This reverberation
+enriches the music and adds warmth. The quality of
+reverberation, in fact, is the main difference between just
+any large space and a great concert hall.
+The average room has such reflections, too—but
+they begin and end so quickly that they're barely
+noticed.
+If you could delay those reflected sounds before
+they reach your ears, and if you could distribute them as
+widely as the reflections reaching you in a live perform-
+ance, your listening room would sound larger, and its
+acoustics would be enriched.
+That is the simple secret of the Bozak 902 Time
+Delay System. It's a complete package that creates and
+distributes those reflections to acoustically enlarge your
+room, transporting you to the sound and feeling of the
+concert hall.
+The Bozak Stereo Time Delay System can enhance
+the sound of any system by upgrading the quality of that
+system's weakest component: the room you listen in.
+
+=== Page 3 ===
+SIGNAL BLEND
+Set it fully clockwise, and your rear
+speakers play only delayed sound, for
+maximum time delay effect. Or set it
+anywhere between "direct and delay"
+to reduce the time delay effect by
+blending direct and delayed sound
+through the rear speakers.
+SIGNAL
+O'*CT
+OUTPUT LEVEL
+Balances the sound levels
+between the front and rear
+speakers. After balancing,
+your system's main volume
+control is used to
+simultaneously control the
+volume of both sets of
+speakers.
+OUTPUT LEVEL
+AUTO-RANGING
+BAR-GRAPH
+INDICATOR
+Indicates how much power in
+dB the system is delivering to your
+rear channels.
+PERFORMANCE CHARTS
+AND DIAGRAMS
+Schematic block diagram and
+performance curves, screened on the
+top of the 902's chassis, illustrate the
+functions of the 902 System.
+WHAT'S IN OUR SYSTEM?
+At the head of the 902 is a versatile analog control
+unit, designed for extra low noise and low distortion. Our
+long experience with performing halls (Bozak is a leading
+name in professional performance sound equipment,
+too) gives the 902 every control you need to achieve
+precisely the room "size" and acoustics you want for
+every recording from the most intimate to the over.
+powering. And not one control more. This is a compon-
+ent to relax with, not one to spend time puzzling over.
+The same compact chassis contains an excellent
+35-watt-per-channel power amplifier—all the power you
+need for a reverb signal (which should naturally be softer
+than the main, direct signal).
+The final link in the chain is a pair of speakers,
+specially designed to direct sound to the walls and ceil.
+ing for maximum spaciousness. Indirect radiation and
+compact size let you place them anywhere toward the
+rear of your listening room, even behind furniture.
+HOW IT WORKS:
+The Bozak 902 Time Delay System is all-electronic
+— no springs or other mechanical devices. It works
+by sampling the signal voltage at intervals of from IO to
+60 millionths of a second, storing the charge sample in
+one cell of a Charge Coupled Device (CCD) integrated
+circuit. For each pulse of the system's master clock,
+occurring 15,400 to 66,700 times per second, the
+newly-stored charge is transferred to another cell, and a
+new signal sample is taken and stored. The charges are
+transferred through 2,000 such cells, at a rate deter.
+mined by the system clock frequency. At the fastest
+setting, they take 30 milliseconds to pass through the
+entire CCD, creating a short delay. At the clock's longest
+setting, the delay time is 130 ms. A smoothing filter
+relinks the stored charges to restore the continuous
+musical wave form, which then enters the amplifier. In
+principle, this process is quite similar both to digital and
+to other analog delay systems. But there are important
+advantages.
+Bozak 902
+Time Delay System
+
+=== Page 4 ===
+HOW IT WORKS...
+Because there are no analog-to-digital and
+digital-to-analog conversions, the Bozak 902 has
+extremely wide dynamic range. The CCD minimizes both
+hiss and distortion, and makes level adjustments far less
+critical and far less frequent. This analog CCD system
+permits you to precisely set the clock, for the delay time
+that sounds just right, instead of being locked into a
+limited choice of predetermined steps.
+The CCD also features lower noise than bucket-
+brigade analog systems. And it automatically provides
+high-frequency attenuation that's exactly proportional to
+the delay time—just as it is in the concert hall.
+It's all very direct, straightforward .
+. and natural.
+That's the Bozak 902: a complete, optimally-
+matched Time Delay System, ready to sonically expand
+the walls of your room as soon as you plug it into your
+system.
+The improvement is dramatic! A good stereo
+system sounds great. A great system sounds even better.
+No upgrading of individual components can match the
+enhancement of the 902 System. Visit your franchised
+Bozak dealer for an exciting, convincing demonstration.
+THE BOZAK 901
+If you already have rear-channel ampli-
+fiers and speakers, you can improve your sys-
+tem more economically, with the Bozak 901.
+It has all the features of the 902 but without
+the built-in amplifiers and matching speakers.
+BOZAK 902 TIME DELAY SYSTEM SPECIFICATIONS
+TIME DELAY:
+30—130 milliseconds continuously variable
+Hi Frequency EQ: ± 12dB
+Constant volume pan between direct and delay allowing
+any mix of the two
+THD+N (delay Line) Less than 1%
+Frequency response: +0/—3dB 30 Hz — 7.7 kHZ @ 30ms (see curves
+for other delay times)
+Adjustable recirculation control allows reverberation
+times up to three seconds
+Output Level: Control allows independent adjustment
+of front and rear channels.
+Dimensions: 21/2"H x 173/4 "W. Depth behind panel: 9% "
+POWER AMP SECTION:
+Frequency Response 20—20Khz + 0/— .5dB
+1M dist @ 1Khz .01 %
+Low TIM design
+Bozak, Inc., P.O. Box 1166, Darien,
+DS 1800 LOUDSPEAKERS
+The final link in the chain is a pair of
+speakers, Specially designed to direct sound to
+the walls and ceiling for maximum spaciousness.
+Indirect radiation and compact size let you place
+them anywhere toward the rear Of your listening
+room. even behind fumiture.
+Auto-Ranging, peak Reading, I ED meter calibrated
+from — 38 to O dB
+DS1800 LOUDSPEAKERS:
+Indirect Radiating Full Range Driver
+Frequency Response 41 Hz to IO kHz on axis
+Impedance
+Power Handling
+Dimensions
+8 ohms
+70 watts program
+20"Hx 13"W x II"D
+SHIPPING WEIGHTS:
+20 lbs.
+Time Delay:
+DS 1800 Loudspeakers: 70 lbs. (2 in a carton)
+90 lbs.
+Total 902 System:
+OPTIONS AND ACCESSORIES:
+Walnut Cabinet
+Rack Mount Adaptor

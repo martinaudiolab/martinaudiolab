@@ -723,6 +723,15 @@ figure.bz-photos > a{display:block;grid-column:auto}   /* each photo one cell (a
 }
 
 /* previous and next document */
+/* the document's text, folded under it (shared/bozak.mjs documentTextHtml): mostly OCR of the scans */
+.bz-text{margin:1.75rem 0 0;border:1px solid var(--rule);background:var(--panel);font-family:var(--sans)}
+.bz-text summary{padding:.9rem 1.1rem;cursor:pointer;font-size:.8rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent)}
+.bz-text[open] summary{border-bottom:1px solid var(--rule)}
+.bz-text-note{margin:1rem 1.1rem 0;font-size:.85rem;color:var(--muted)}
+.bz-text section{padding:0 1.1rem}
+.bz-text h2{margin:1.25rem 0 .4rem;font-size:.75rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+.bz-text section p{margin:0 0 1rem;font-size:.92rem;line-height:1.55;color:var(--ink);overflow-wrap:anywhere}
+
 .bz-pager{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2rem 0 0}
 .bz-pager a{display:flex;flex-direction:column;gap:.3rem;padding:.9rem 1.1rem;background:#141414;border:1px solid rgba(255,255,255,.08);color:#fff;font:400 .95rem/1.35 var(--sans);text-decoration:none}
 .bz-pager a:hover,.bz-pager a:focus-visible{border-color:rgba(114,196,186,.55)}

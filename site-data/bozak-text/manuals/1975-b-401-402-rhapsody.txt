@@ -1,0 +1,29 @@
+=== Page 1 ===
+SPECIFICATIONS
+Frequency Response:
+Impedance:
+Amplifier or Receiver Power
+Requirements:
+Crossovers:
+Speaker Complement:
+Dimensions:
+Weight:
+8 ohms nominal
+15 watts minimum Average power
+60 watts maximum into 8 ohms
+6 dB/Octave at 800 and 2500 Hz
+1 - B-199B, 8 ohms, Bass unit
+1 - B-209B, 8 ohms, Midrange Unit
+1 - B.200Y pair, 8 ohms, Treble unit
+Model B401 Model BA02
+Height, 251/2" Height, 18"
+Width, 18"
+65 lbs.
+CROSSOVER NETWORK SCHEMATIC
+.;au/c
+RHAPSODY
+toy
+8 OHMS
+Designed and Manufactured in the USA by
+Bozak, Inc.
+587 Connecticut Avenue, Norwalk, Conn. 06854

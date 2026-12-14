@@ -1,0 +1,261 @@
+=== Page 1 ===
+PAGE 2
+We've been hearing a lot again about
+"New Technology" in loudspeaker design.
+Nobody seems to know exactly what it
+means this time, but we gather that it refers
+to a mixture of so-called "Air-Suspension"
+and "Equalization" to create big bass in a
+small box. Neither of these techniques is
+really new, and both have a questionable
+relationship to genuine High Fidelity. In
+evaluating the results of this "new" tech-
+nology you must keep in mind some basic
+characteristics of the speaker that control
+the quality of the sound. One of these is
+Resonance.
+To achieve a Iow bass, the speaker must
+have a low Resonance Frequency.
+Air Suspension systems (more accurately
+"pneumatic restoration") employ a small
+box to present a very stiff rear load to the
+cone; to compensate for this the designers
+increase the weight of the cone to achieve
+the desired Iow Resonance Frequency.
+With music you have percussives and
+other complex wave forms. These require
+excellemt Transient Response in the
+speaker. A heavy moving system just isn't
+agile enough to follow transients. Its slow
+attack and delayed release ("hang-on") slur
+these evanescent components of music, as
+can be heard by experienced ears and dem-
+onstrated by oscillograms.
+Then there's the matter of Bass Power.
+As is common knowledge, and as we have
+consistently emphasized, bass power varies
+with the volume of air moved, and the lower
+the frequency the more air you have to
+move.
+With a small box you can't displace
+enough air to develop good power in the
+lower frequencies. As an antidote for inad-
+equate cone-size and cone-travel we are
+offered Equalization—which is, in the last
+analysis, not much different from the "bass
+boost" that we have always had with tone
+controls. Old timers know that boosting the
+bass under these conditions increases dis-
+tortion—and we have established by test that
+the increase is not just a few percent but
+can be as much as 1000%!. (For collateral
+reading see Bozak Dealer for May 1970,
+March 1968, and March 1967.)
+You can defy the laws of physics and
+produce an illusion—but that's a price we
+won't pay in a box of any size.
+THE BOZAK DEALER
+at the White House
+"Stunning" was the description of the
+sound from the bi-amped Bozak 109-
+23 W Columnar Speakers on the White
+House Lawn from the 16th of De-
+cember until January 2nd. Engineered
+by Robert Slye Electronics of Arlington,
+Va., the sound-reinforcing system car-
+ried the President's dedication of the
+National Christmas Tree and a daily
+program of musical and other events.
+it's always the
+season for the Bard
+The Bozak Bard is the first, and still
+the leading, all-year all-weather out-
+door loudspeaker. You can sell it sum-
+mer and winter—if they love it in June
+at the poolside or on the terrace, they'll
+surely use it again next Christmas for
+carolling the neighborhood. And it
+makes a good extra outlet for Bozak
+Sound in the den or game room during
+the in-between seasons.
+As a matter of historical interest the
+Bard is an outgrowth of the original
+Bozak Kettledrum Speaker Enclosure
+of 1949, the B-201, that gave high-
+fidelity pioneers their first taste of true
+Listening Ease. At the Vatican Pavilion
+at the New York World's Fair of 1965,
+a dozen Bards suspended from the ceil-
+ing of the long Entrance Gallery and
+directed upward, surrounded the stream
+of visitors with low-level music de-
+scribed as "ethereal."
+con•ection
+In the previous issue of the Dealer
+we said that we can no longer repair
+older Bozaks at 50% of the new-speaker
+price. This was misleading, and many
+interpreted it as abandonment of the
+repair policy. In point of fact we will
+continue to update older units, but can-
+not warrant to do it at a flat price.
+condensed catalog
+We hope soon to have a condensed
+version of our big catalog available for
+mass distribution. Not everyone needs,
+or wants, the wealth of information in
+the Big Blue Book, so we suggest re-
+serving them for serious prospects.
+The new catalog will be a two-color
+ten-panel piece, folding to the size of
+a # IO envelope. When they are off the
+press, copies will be sent to all our
+Dealers.
+Bozak'slittlegiant
+This 4h-inch driver handles the mid-
+range in Tempo 1 and, in multiples,
+in several of our professional Sound
+Columns. With a useful range of 150
+to 8500 Hz, CM-450 is ideal as—believe
+it or not—an auto-radio speaker. It can
+also be used as an extension speaker
+in the basement workshop or other dis-
+tant location. Power-Handling Capacity
+is IO Watts, and running wide-open it
+develops a Sound-Pressure Level of 98
+dB at 4 feet. Impedance is 8 Ohms, price
+S 16. For mounting, a cutout of 3%-inch
+diameter is required. Now you can sell
+Bozaks for Buicks. It's a Better Idea for
+Fords, too!
+Symphony No. 1
+In the works is an instruction manual
+for the home-workshop man who wants
+to build a B-4000 Modern Speaker En-
+closure from scratch. Patterned on the
+existing manual for the B-410 Concert
+Grand, it contains a complete Bill of
+Materials, Construction Hints, detailed
+drawings of each part and of the final
+assembly, and Finishing Instructions.
+
+=== Page 2 ===
+MODEL CM-450-4
+MODEL CM-450-6
+BOZAK
+The CM-450-4 and CM•450-6 are both single line
+array columnar speakers designed for use in mod.
+erate to small size classrooms, lecture halls and
+similar applications. The two systems differ essen-
+tially in their power handling capacity, the CM-
+450-6 being designed for rooms of larger size.
+Their smooth flat response and broad coverage
+provides maximum intel!igibility and listening
+ease, making them ideal for classroom applica-
+tions requiring reproduction or reinforcement of
+both voice and music. These characteristics afford
+the teacher or lecturer a very high degree of free-
+dom in positioning the microphone.
+VOICE/ MUSIC
+COLUMNAR
+LOUDSPEAKER
+Wide vertical and horizontal distribution
+Smooth frequency response
+Waterproof case
+Waterproof drivers
+20 or 30 watt rating
+Adjustable mounting
+Peak free response
+Low distortion
+Very compact
+Lightweight
+WHEREVER SOUND QUALITY MATTERS
+classrooms • lecture halls
+• churches • studios
+Both systems use the unique CM-450 41/2" drivers
+(the CM-450-4 has four drivers and the CM.450-6
+has six) which feature the exclusive Bozak dia-
+phragm of anodized aluminum coated with neo-
+prene rubber. The drivers, plus the all-aluminum
+fibre damped enclosures, make these systems
+totally weatherproof and permit high quality sound
+re-creation in any environment, indoors or out.
+As an aid in mounting, each unit is supplied with
+a pair of slotted "L" mounting brackets which al-
+low the speakers to be tilted in both the vertical
+and horizontal planes. Input is via a pair of spring
+terminals on the top of the enclosure.
+
+=== Page 3 ===
+Frequency Range
+Power Band Width
+Sound Pressure 4' on axis
+Power Handling Capacity
+Horizontal Polar at 3 kHz
+Vertical Polar at 3 kHz
+Directivity Index
+Impedance
+Drivers
+Enclosure
+Finish
+Dimensions
+Shipping Weight
+SPECIFICATIONS
+20 watts RMS
+90 degrees
+35 degrees
+.8 ohms
+aluminum
+Beige Enamel
+15 lbs.
+30 watts RMS
+80 degrees
+30 degrees
+12 ohms
+aluminum
+Beige Enamel
+20 lbs.
+ARCHITECTS' AND ENGINEERS' SPECIFICATIONS
+The loudspeaker shall be a single line array of
+4-41/2" drivers having anodized aluminum dia-
+phragms coated with neoprene rubber. The Iin-
+ing shall be Of aluminum construction with
+heavily damped interior.
+The impedance Of the loudspeaker shall be
+8 ohms and it shall be capable of a sound pres-
+sure level of 107 dB at 4' with 20 watts input
+power. Its frequency range shall be 60 to 15000
+kHz.
+The horizontal polar pattern shall be 90 de-
+grees at 3 kHz with maximum deviation of
+dB. The vertical polar shall be 35 degrees at
+3 kHz. The gap flux density of each driver shall
+be 13000 gauss.
+Any loudspeaker not meeting all of the above
+stated specifications shall be deemed unaccept-
+able.
+The loudspeaker shall be Bozak Model CM-
+ARCHITECTS' AND ENGINEERS' SPECIFICATIONS
+The loudspeaker shall be a single line array of
+6-41/2" drivers having anodized aluminum dia-
+phragms coated with neoprene rubber. The lin-
+ing shall be of aluminum construction with
+damped interior.
+The impedance of the
+12 ohms and it shall be
+pressure level of 112 dB
+input power. Its frequency
+loudspeaker shall be
+capable of a sound
+at 4' with 30 watts
+range shall be 60 to
+The horizontal polar pattern shall be 80 de-
+grees at 3 kHz with maximum deviation of ±3
+dB. The vertical polar shall be 30 degrees at 3
+kHz. The gap flux density of each driver shall
+be 13000 gauss.
+Any loudspeaker not meeting all of the above
+stated specifications shall be deemed unaccept-
+able. The loudspeaker shall be Bozak Model
+Designed and Manufactured by THE R. T. BOZAK MANUFACTURING CO.
+587 Connecticut Avenue, South Norwalk, Conn. 06854

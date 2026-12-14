@@ -18,7 +18,7 @@ import { isShopPage, renderShop, validateShop } from "../shared/shop-render.mjs"
 import { addPostHero, applyPostChrome, extractPostImages, lazyImages, listingsOf, normalizeCards, postBodyHtml, excerptOf, trimTrailingBlank } from "../shared/site-posts.mjs";
 import { BLOG_HUB, SECTIONS } from "../shared/sections.mjs";
 import { PUBLIC_SITE_URL, pageUrl } from "../shared/site-urls.mjs";
-import { applyBlogHero, applyPostBar, renderBlogHub } from "../shared/site-blog.mjs";
+import { applyBlogHero, applyPostBar, markEmptyPage, renderBlogHub } from "../shared/site-blog.mjs";
 import { BOZAK_CATALOG_PATH, BOZAK_FOLDER, CROSSOVER_INDEX_FILE, DRIVER_INDEX_FILE, renderBozak, crossoverIndex, driverIndex } from "../shared/bozak.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -75,7 +75,17 @@ for (const [name, html] of Object.entries(generated)) if (writeIfChanged(path.jo
 
 // 2b. The Bozak archive: every page under site/bozak/ is generated, so a page whose document left the catalog goes
 const bozakCatalog = readJson(BOZAK_CATALOG_PATH, { items: [], drivers: [], crossovers: [] });
-const bozakPages = renderBozak(content, bozakCatalog);
+// each PDF's text (scripts/ocr-bozak.py), keyed by the PDF's site path: shown under the document for search engines
+const bozakTexts = {};
+const textDir = path.join(ROOT, "site-data", "bozak-text");
+if (fs.existsSync(textDir)) {
+  for (const rel of fs.readdirSync(textDir, { recursive: true }).map((f) => String(f).split(path.sep).join("/"))) {
+    if (!rel.endsWith(".txt")) continue;
+    const file = path.join(textDir, rel);
+    bozakTexts[BOZAK_FOLDER + "/files/" + rel.replace(/\.txt$/, ".pdf")] = fs.readFileSync(file, "utf8");
+  }
+}
+const bozakPages = renderBozak(content, bozakCatalog, bozakTexts);
 const bozakDir = path.join(SITE, BOZAK_FOLDER);
 if (fs.existsSync(bozakDir)) {
   for (const file of walk(bozakDir)) {
@@ -112,6 +122,7 @@ for (const section of SECTIONS) {
     }
   });
   after = applyBlogHero(after, content, section.key, section.name);   // the shared toolbar over this section's own banner
+  after = markEmptyPage(after, listingsOf(after).length === 0);      // no posts yet: not for search engines
   if (after !== before) fs.writeFileSync(file, crlf ? after.split("\n").join("\r\n") : after);
   sectionIndexes[folder] = after;
   const listings = listingsOf(after);
@@ -188,15 +199,17 @@ for (const file of walk(SITE)) {
 // it to another address, or to "" for no sitemap at all).
 const siteUrl = (process.env.SITE_URL ?? PUBLIC_SITE_URL).trim().replace(/\/+$/, "");
 const sectionFolders = SECTIONS.map((s) => s.folder);
+// a blog page with no posts carries noindex (markEmptyPage), so it is left out of the sitemap too
+const hasPosts = (folder) => sectionIndexes[folder] && listingsOf(sectionIndexes[folder]).length > 0;
 const clean = [
-  "/", "/shop/", "/blog/", "/about", "/request", ...INFO_PAGES.map((p) => "/" + p.file.replace(/\.html$/, "")),
+  "/", "/shop/", ...(sectionFolders.some(hasPosts) ? ["/blog/"] : []), "/about", "/request", ...INFO_PAGES.map((p) => "/" + p.file.replace(/\.html$/, "")),
   ...Object.keys(shopFiles).filter((n) => n.endsWith(".html") && n !== "index.html").map((n) => "/shop/" + n.replace(/\.html$/, "")),
   ...Object.keys(bozakPages).map((rel) => pageUrl(rel))
 ];
 for (const folder of sectionFolders) {
   const dir = path.join(SITE, folder);
   if (!fs.existsSync(dir)) continue;
-  clean.push("/" + folder + "/");
+  if (hasPosts(folder)) clean.push("/" + folder + "/");
   for (const name of fs.readdirSync(dir).sort()) {
     if (name.endsWith(".html") && name !== "index.html") clean.push("/" + folder + "/" + name.replace(/\.html$/, ""));
   }

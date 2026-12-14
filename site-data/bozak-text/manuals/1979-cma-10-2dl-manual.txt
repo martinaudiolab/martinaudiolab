@@ -1,0 +1,374 @@
+=== Page 1 ===
+MODEL CMA-10-2DL
+INSTALLATION 8 OPERATION MANUAL
+STEREO
+MIXER/
+PREAMPLIFIER
+4 stereo tnputs
+2 mic/line inputs
+2-channel outpul
+High Gain
+Program and Input-Cung Monitor
+Broad Dynamic Range
+Modular Construction
+Continuous Duty
+Rack-Mounting or Portable
+BOZAK, INC.
+P_ O. Box
+13k rten. Cot:n. 0582C
+
+=== Page 2 ===
+INSTALLATION 8 OPERATION MANUAL
+BOZAK MODEL CMA-10-2DL
+PROFESSIONAL MIXER
+While the Bozak CYR-IC-2ÜL, a professional mixer/preamplifier, is intended for disco-
+theque use, it lends itself to such other appl ications as broadcast stations, back-
+It has four stereo inputs, 2 mag-
+ground music and paging systems equally as well.
+Any two or all inputs can be
+netic phono, 2 high level and ? Iow Z mono mic inputs.
+mixed. A cue circuit independent of the main outputs and input level controls is
+provided for cuing up any one of the four stereo inputs without affecting the program
+being fed to the power amplifiers. There is separate EQ (bass and treble) for both
+left and right outputs as well as balance controls for each cf the 4 stereo inputs.
+The mic inputs are switchable to either left or right or both outputs. A stereo tape
+output is incorporated in the also included is an external signal process-
+ing loop to a I low the use of equal izers, limiters, etc.
+The circuits used, are state of the art, utilizing highest quality parts throughout
+including Type level controls, low noise silicon transistors, military grade PC
+boards and low leakage tantalum capacitors. A fully regulated 40V power supply in-
+sures stable operation under fluctuating line voltage conditions.
+Plug-in stereo
+circuit boards are used throughout, allowing updating and simplifying repairs.
+This newly designed and improved CYA-10-2ül- is a fourth generation mixer that has
+received wide acceptance as the best mixer for discotheque use as well as ather appli-
+cations requiring the facilities found in the CMA-10-2DI-.
+INSTALLATION
+Installation of the CMA-10-2DL should be accomplished by a competent installer.
+The
+fol lowing procedures should be fol lowed.
+Source equipment (tuner, phonos, tapes and mics) should be plugged into the
+appropriate labeled inputs On thc rear Of chassis. A ground post is provided
+for turntable grounding wires.
+The can be mounted in any position by use of the front panel
+mounting holes only.
+The power cord should be plugged into a 3 wire grounded outlet only, of 120V AC
+The main outputs should be connected directly to the power amplifiers or through
+auxiliary equi prnent ahead of the power ampl ifiers.
+[nput and output leads should be kept as short as possible to avoid any disturb-
+ance from AC power lines and pick-up of hum and noise.
+Shielded input leads
+can be up to 10 feet and the 'Jia in output leads up to 'ICO feet in length without
+encountering high frequency losses.
+
+=== Page 3 ===
+Input and output leads should be dressed away from each other as well as away
+from AC wiring -
+especially lighting circuits
+and speaker wiring.
+Insure all pin type phono plugs are making good connections
+-v particularly the
+four u leaves'i that comprise the ground connection.
+No special ventilation is required for the CMA-10-2DL other than allowing free
+air flow around the power transformer on the outside of the rear chassis.
+A amp slo-blo fuse AC operation) is located on the rear chassis to pro-
+tect the unit in case of excessive current flow. Additional fuses for the
+power supply are located internal ly. Replace only with fuses of the same type
+and rating.
+OPERAT ION
+INPUTS
+As noted above, thc CMA-10-2DL has four stereo and two mono inputs:
+Phono 2 are RIAA equal ized and accanmodate magnetic cartridges.
+I n put
+Impedance 1 s 47k and overload is IOCh11V.
+Aux
+1 & 2 are high level, high impedance (27k) inputs and will accept signals
+from tape decks, tuners or other high level sources.
+Mic 1 2 are mono mic inputs for low impedance (200-600 Ohms) microphones.
+Depending on the mic cable wiring, balance or unbalanced operation is possible.
+On the XLR type connector Pin 3 is thc high side signal lead, Pin 2 the low
+side signal and Pin I is the shield or ground for balanced operation.
+For
+unbalanced, Pin and 2 must be joined together on the mic cable connector at
+one end or improper operation will result.
+OUTPUTS
+Four types of outputs are prov ided:
+Main - These normaliy connect to the power ampl i fier and can drive loads as
+low as 200 Ohms. This means that a number of power amplifiers may be driven
+by the CMA-10-2üL without loading it down.
+This is short circuit protected.
+Monitor This is a standard stereo phone jack with tip as left channel, ring
+as right and the sleeve as common or ground.
+It can be used to drive high
+impedance headphones (200 Ohms or higher) or a separate power ampl if i ere While
+8 headphones can be used, there will be a noticeable loss in output capa-
+bility from the monitor amplifier. This output in conjunction with the cue/
+program switch comprises the cue circuit.
+It is short circuit protected.
+Tape Out -
+This output carries the same signal as the main output but is not
+affected by the master gain and the tone controls.
+Input level controls and
+balance controls both affect the tape output.
+It is for high impedance use
+(ICk or higher).
+
+=== Page 4 ===
+Signal Processing Loop This signal processing loop allows the insertion of
+various auxiliary signal processing devices (such as an equalizer, limiter or
+expander) into the signal path in a way simi lar to using a tape monitor circuit.
+In DIRECT mode the CMA-10-2DL operates normally (see notc on Page 6) .
+In the
+LOOP mode the cue functions normally, but the main signal path is electrically
+interrupted and goes only to the LOOP/ TAPE OUT jacks. After passing through
+the auxiliary device, the signal is fed back into the CMA-10-2DL via the LOOP
+IN jacks before the TONE and MASTER GAIN controls. This allows such devices
+to operate at more compatible signal levels than found at the output of the
+In addition, this loop can be used as a tape monitor
+CMA-10-2DL (see Page 6).
+circuit for a three head tape deck.
+The auxil iary device is connected to the CMA-10-2DL„ as follows:
+Connect the LOOP/TAPE OUT jacks on the CMA-lO-20L to the
+appropriate left and right input jacks on the auxiliary
+device.
+Connect the LOOP IN jacks on the CMA-10-2DL to the appro-
+priate left and right output jacks on the auxiliary device.
+Switch the DIRECT/LOOP switch to LOOP.
+The signal is available at the LOOP/ TAPE OllT jacks at all times
+Tape Recording -
+If necessary, the tape out or record out jacks
+for normal tape recording.
+found on most signal processors can be used for recording. Otherwi se usea t' Y "
+connector to feed signal to both the processor and tape recorder inputs from the
+LOOP/ TAPE OUT jacks (combined 20K Ohms or higher load).
+CONTROLS
+Six rotary level controls are provided for the various inputs.
+To use
+Inputs
+the signal of any input, turn control for that input clockwi se. To turn input
+For best signal to
+off, that control must be turned fully counterclockwise.
+noise ratio, the input controls should be used as near to fully clockwise as
+Good results will be realized from the ? ogclock to the fully open
+possible.
+Since all inputs are mixable, any control turned up will feed that
+position.
+input signal to the outputs, thus only that level control for the input to be
+used should be turned up.
+Balance - Above their respective input controls the two phono and two aux.
+They control the level
+puts are individual and independent balance control s.
+of sound in either the left or right outputs. Moving them to the left or right
+will attenuate the opposite channel. A slight boost in output at the f Ul ly
+cl ockwise or counterclockwise position may be noticed. This is .
+14 hen
+the controls are mechanically centered the balance between left and right is
+the same for that
+These
+direct the signal
+stereo microphone
+on the right
+and right outputs.
+two controls, located over the two filic input level controls,
+For
+of each mic input to the left, both or• right outputs.
+operation, one mic should be positioned left and the other
+the L+R (or mona) position, equal -signal is fed tc both left
+
+=== Page 5 ===
+Tone Controls
+Individual bass and treble controls are provided for the left
+and right channels. These affect all inputs. The bass or treble frequencies
+may be boosted or attenuated for each channel independently by use of the four
+control s.
+Cue Circuit
+- The cue circuit permits listening to any one of the four stereo
+inputs regardless of whether or not that input is being fed to the main outputs.
+Therefore, the next input to be used can be licued upn in advance.
+Cue/Program - This switch selects the signal being fed to the monitor jack.
+the program position, the signal from the main outputs appears at the monitor
+jack.
+The monitor level is dependent on the master gain, input level and mon-
+i tor level.
+In the cue position, the signal at the monitor jack is the signal
+before any level control .
+Cue Selector -
+This control ,
+located above the cue/program switch, selects one
+of the four stereo inputs that will be heard at the monitor jack.
+The position
+of this switch will not affect the program being fed to the main outputs.
+is operative only when the cue/program switch is in the cue position.
+Monitor Level
+- The level of the signal at the monitor jack is adjusted by this
+control .
+It functions in both the cue and program modes and is independent of
+the master gain in either mode. The main output is unaffected by this control.
+This control adjusts the level of the signal at the main outputs.
+Master Gain
+NOTES OX OPERATION
+For professional and safe results, the following operating hints should be followed:
+Use the input level controls as high as possible, changing speaker volume as
+necessary by turning the master gain rather than the input level .
+This
+insure good signal to noise ratio.
+Use a minimum of bass and treble boost. At the levels most discotheques operate,
+any extreme EQ will most likely drive the power amplifiers into clipping at very
+Iow or high frequencies.
+The risk of speaker damage under these conditions is
+extremely high.
+Be judicious in setting volumes s as over-driven power amplifiers and/or speakers
+do not make pleasant listening and will drive away people rather than attract
+them to a discotheque. Only when the entire system is used within its limits
+will the qual ity of sound and uninterrupted operation be maintained, so KNOW
+THCSE LIMITS AND CO NCT EXCEED THEM!
+The CMA-10-2DL cannot be easily overloaded* either by excessive input or over-
+driving the output section under normal conditions.
+Its input sensitivity
+exceeds the output levels of most phono cartridges and high level sources.
+This capabil ity insures adequate "headroom" in the electronics.
+Items like electronic crossovers and graphic equalizers hooked up to the
+CMA-IC-20L outputs can be easily over-driven due to the CMA-10-2DL Js high out-
+put capability of i2 volts before clipping.
+Therefore it is advisable to set
+
+=== Page 6 ===
+MODULE f
+the level controls on power amplifier being fed by this equipment at or near
+maximum to provide maximum sensitivity and therefore minimum driving voltage
+from the CMA-10-2DL. This will prevent over-driving this auxil iary equipment.
+For normal operation of the CMA-IO-?DL, the DIRECT/LOOP switch must be in the
+If this switch is in the LOOP position, and no device is
+DIRECT position.
+connected as above, there will be no main output from the CMA-10-2DL.
+The CMA-IO-2DL is designed for extended uninterrupted operation and to withstand
+If, for any reason, you should encounter dif-
+heavy duty service without failure.
+ficulty either in its installation or use, contact your dealer or Bozak directly
+for assistance. Always mention serial number of the unit if contacting the factory
+di rectly.
+CFIA-10-2DL
+PLUG-IN MODULES
+DESCRIPTION
+Oual RIAA Eq. Phono Preamp
+Microphone Preamp
+Dual Suming Amp
+Dual Tone Control Amp
+26 dB Line/28 dB Cue Amp
+DC Power Supply & Relay
+Tone Control Network
+Optional Line Amp
+QUANT I
+2 opt.
+Stan. ,
+Opti onal
+
+=== Page 7 ===
+SUGGESTED ASSOCIATED EQUIPMENT
+LOUDSPEAKERS
+Three-way, extra-heavy duty Columnar Speaker System.
+Ideal for the reinforcement of live performances.
+Two-ways heavy duty Columnar Spea ker System for broad
+frequency and peak-free response.
+Two-way, medium duty Columnar Speaker System for peak-
+free response and broad coverage in moderate size areas.
+BASS SUPPLEMENTS (see Note)
+Four (12 0) 150 Watt bass supplement system for
+the 20
+IOOHz range.
+Designed specifically for use
+with above col umnar speakers.
+Two woofer (12") 75 Watt bass supplement system as above.
+For system reliability and satisfaction, bass supplements
+are required for most disco installations.
+AMPLIFIERS
+CMA-I -ec
+ao Watt Power Amplifier
+120 Watt Power Amplifier
+too
+General campcnent configuration
+of Bozakis two and three-way
+columnar loudspeaker systems.
+three-way
+-o Detailed specifications for these and other commercial products
+are available on request
+
+=== Page 8 ===
+Gain
+Phono 1 & 2
+Aux 1 2 1-liZ
+Mic & 2
+Frequency Response
+Power Output
+Input Impedance
+Magnetic phono
+High-level
+Microphone
+Load Impedance
+Equalization
+Bass
+Treble
+Distortion Total Harmonic,
+Noise
+Output Isolation
+Monitor Output
+Power Input (mixer only)
+Size
+pane!
+Chassis
+Shipping Weight
+MODEL CMA-10-2DL
+SPECIFICATIONS
+600 Ohms
+65 dBv max
+25 dBv max
+20 Hz to 20 kHz *.25 dB
+unbalancedi
+24 dBm
+47 kOhms
+50 kOhms
+200 Ohms
+200 Ohms Min,
+dB at 50 Hz
+dB at 10 kHz
+jess than 0.2% at +24 dBm
+equivalent to an input signal Of —125 dBm
+OOV with 200•Ohm load
+standard 19'" rack-mcunt'ng, 51/4 " high: satin-anodized aluminum
+AVAILABLE ACCESSORIES
+Magnetic-Phono 'nput Card
+Microphone-Preamp Card. Hi-Z
+Tape Out Line Amp
+standard 7"
+31 pounds
+ARCHITECTS' AND ENGINEERS' SPECIFICATIONS
+The stereo mixer/ preamplifier shall be all-solid-state,
+all silicon circuitry of modular design, w:th stereo
+inputs, two mono inputs, and two output channels.
+The frequency response each channel Sha!! be
+dB from 20 to 20k Hz- The tola' harmonic dis-
+tortion *h91t be thun 0.2% at rated output.
+Each stereo input shall have ds own level and balance
+controls. and be capable of accepting interchange-
+able circuit cards for magnetic,phono cartridge tRO\A
+equalization) or high-level stereo inputs. The two
+mono inputs shall be capable 01 acceøtlng low-ievel,
+low-impedance microphone inputs. and be Gwitch-
+able to either or both output charwets. The unit shall
+have individuat bass and treble controls for each
+Channel and a single ganged master gain control.
+There *hall be a stereo-monitor output with its own
+level control. There shall be a tape output and de-
+featabie signal processing loop for connection of ex-
+ternal signa} conditioning equipment to the unit prior
+the line amplifiers. The monitor shall be switchable
+to cither Program or Cue Ior cuing any one ot the
+4 stereo inputs
+Tho mixer/ preamplifier shall be suitable for rack
+mounting or for portable use with ari accessory catry•
+ing case. The mixet/pteamplitiet shau be Bozak
+Model CMA-10-20L.
+•ight to modify spectftc,attonsr
+BOZAK INC.
+Designee anc Manufactured by
+Connect.cut Avenue. SOUth Norwajk_ Conn 06854

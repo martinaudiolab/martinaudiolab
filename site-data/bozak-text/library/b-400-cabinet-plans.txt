@@ -1,0 +1,64 @@
+=== Page 1 ===
+BUILDING THE
+BOZAR
+The construction of the B-400 cabinet is a relatively challeng-
+ing project, and will probably be undertaken only by those
+experienced in fine cabinetwork. Hence we shall dispense with
+details of construction techniques, and merely stress a few hints
+and cautions regarding some of the more vital operations. The
+plan will be found overleaf.
+RIGIDITY. The B-400 enclosure. must be as rugged and rigid as possible. This is true
+Of any loudspeaker enclosure, but is especially important for the B-400 because the
+tremendous low-frequency power of the four Bozak B-199A Bass Speakers can easily
+cause severe cavity resonance in an inadequate structure, All joints, except the remov-
+able Back Panel, the Speaker Panel, and the Back of the Tweeter/Mid-Range Hous-
+ing, must be both glued and screwed. Where screws alone are used they should be
+at intervals of 6" or less.
+GRILLE CLOTH. This must be a non-organic material, such as woven Saran or other
+similar plastic, to permit free transmission of the high frequencies.
+WIRING. Use insulated # 18 hookup wire, and solder all connections.
+LINING. An material which will not settle or pack, such as
+Kimsul or Fibreglas, should be used where directed,
+GENERAL PROCEDURE. Complete the construction of the shell of the cabinet and
+apply the final finish before installing the Speaker Panel, Side Stiffeners, Braces,
+Crossover Network and Wiring, and the Acoustical Lining.
+SPEAKER PANEL. Drill holes for the # 10-32 fiat-head machine screws with which
+the B-199a's and B-209's will be attached, and apply a coat of flat black lacquer on
+the front of the panel. When the lacquer is dry, mount the Bass and Mid-Range
+Speakers. Then screw the B-200XA to the Back of its Housing with #8 round•head
+'ood screws, line the ends of its compartment with an inch or so of the damping
+laterial, and stuff some of the material into the pocket behind the Tweeters. Touch
+up screw-heads and other bright areas on the Speaker Panel, with black lacquer,
+ATTACH THE GRILLE CLOTH, stretching it slightly, and evenly so the weave will not
+distort. Bring it around the edges of the Panel and staple to the lh-inch thickness
+(not to the face or back), at intervals of lh•inch or so, and in all events closely
+enough so the material will not scallop.
+INSERT THE SPEAKER PANEL from the rear of the cabinet, bottom-edge first, and then
+tilt it forward into position. The 45 e angles on the ends of the cleats shown in
+the Side View overleaf, are to give clearance for this operation, Secure it with cleats
+screwed to both the Panel and the Cabinet Walls.
+INSTALL the Side Stiffeners and Braces. Note that there are two 2 x 4 Braces run-
+ning from front to back, and one running from top to bottom.
+INSTALL THE SPEAKERS, Solder leads to the terminals of the Tweeter Array. which is
+mounted on the Back of its Housing and is not yet installed, Stuff acoustical-damping
+material loosely but completely into the compartment behind the Mid•Range Speakers,
+and screw the Back of the Tweeter/Mid-Range Housing in place, Mount the N-104
+Network and wire it to the Speakers in accordance with the adjacent schematic.
+ACOUSTICAL LINING should now be installed. Attach it with staples to the top,
+bottom, and both ends of the cavity to cover these areas completely, Then staple two
+free-hanging full-length curtains to the top: one starts from each front corner and
+runs to the Back at an angle of 45 • so as to enclose the Speakers in roughly a
+truncated•triangular area. Bring hookup wires from the Network Input Terminals
+to a terminal strip on the Back, line the inside surface of the Back with of the
+insulating material, and attach the Back to the Cabinet with screws at 6-inch intervals.
+YOUR AMPLIFIER should bc capable of delivering at least 50 Watts of clean power
+at every frequency from 20 to 20,000 cycles, and all other associated equipment
+must likewise be of the highest quality.
+TO "PURER
+(8 ohms)
+Yew
+THE
+Prin'•d in
+BO ZAK
+SALES COMPANY
+BOX 1166 DARIEN • CONNECTICUT

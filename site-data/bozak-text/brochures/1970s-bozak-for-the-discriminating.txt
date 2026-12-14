@@ -1,0 +1,1099 @@
+=== Page 1 ===
+Dozek
+for the discriminating
+
+=== Page 2 ===
+Contents
+The Concert Grand
+. The Symphony Series
+. Compact Speakers
+Monitor C
+. The Bard
+. Bozak Electronics
+. Bozak Component Speakers
+Speaker "Growth"
+he most important single component
+in a high quality high fidelity music system is
+the loudspeaker. It is the most difficult choice
+the prospective buyer has to make. He is con-
+fronted by a large variety of similar looking
+brands with claims of new breakthroughs, lists
+of rave reviews, masses of magazine technical
+jargon about frequency response, distortion
+curves with meaningless tone bursts and dif-
+ferent design concepts. It is our purpose, in
+this introduction, to present to you, as simply
+as we know how, the premises on which
+Bozak designs are based, as well as the basis
+for validation by your listening.
+The ideal speaker
+The ideal loudspeaker may be defined as
+one that totally effaces itself. That is, the per-
+ception of sound radiated from it is very close
+to the original. However, since perceived
+sound quality is subjective and because non-
+relevant factors can distract, it is often decep-
+tive. With the following we hope to clarify this
+paradox.
+Sound, like many other phenomena in
+nature, is made up of two parts — one, the
+sustained which is the spectra or frequency
+content and, the other, the evanescent or tran-
+sient which has to do with the organization of
+the spectra. It is the evanescent part that is the
+key, and therefore exceedingly important, to
+the faithful perception of timbre in music and
+nuance in speech. A classical example is the
+case of saxophone and piano. Here both have
+the same spectra (frequency components)
+but sound vastly different. The difference lies
+in their evanescent components. The striking
+of the piano key results in an abrupt rise in
+intensity and then a slow decay. In case of the
+saxophone, there is a gradual rise to a sus-
+tained period followed by a decay. The eva-
+nescent term is most vital to percussion type
+hand clapping, human voice, ani-
+sounds —
+mal calls and the like. In the usual technical
+presentations and specifications, the sus-
+tained or spectra part gets all the attention
+while the evanescent is Often totally slighted.
+The reason is that there is no available in-
+strumentation for measuring it. You must de-
+pend on your ear.
+Foundation is bass
+In music, bass tones are the foundation
+tones and also are responsible for the sense of
+feel and ease, as well as rhythm. The sense of
+feel and ease are the critical aspects; rhythm is
+very easy to come by, but that is not true of the
+former two. A common cliché among Hi Fi
+buffs is "for good bass one must move a lot of
+air". This truly is an axiom. To claim that a
+small speaker in a small box is capable of
+good true bass is flying in the face of funda-
+mental physics. Bass power is a function of
+cone area and the travel or displacement of
+the cone. A large cone needs only moderate
+travel while a small cone would require a very
+considerable travel. The lower the bass pitch,
+the greater the travel; as a matter of fact, for
+each octave the pitch is lowered the travel
+must be increased 4 times. Also to do justice
+to the evanescent response capability such as
+that of a drum or tympani note, the inertia of
+the cone must be small. This rules out single
+large massive cones and small massive
+cones, as used in air suspension systems. A
+moderate size cone with Iow inertia, used in
+multiples, is the most practical approach to
+providing good evanescent (transient) aspect
+
+=== Page 3 ===
+plus the required power to provide a sense of
+feel. The Bozak Concert Grand, generally re-
+garded as the supreme in musical recreation
+uses a multiple of four 12-inch speakers. To
+meet the low inertia requirement these are
+compounded in our plant of gen uine wool
+and paper fibre by a special process exclusive
+to Bozak. This process yields a light almost
+foam-like structure with variable density from
+apex to outer rim that is not only light but
+remarkably rigid. It is totally devoid of paper
+crackle. Woofers having these cones are used
+in all Bozak Concert series models. The ex-
+ceptions are the B-201 Sonora and B-407A
+Monitor C models, designed for modern
+music, the rationale for which is elsewhere in
+this catalog.
+No Mid-range compromise
+While one may compromise bass region
+performance, even to the extent of total ab-
+sence of the fundamental and several early
+harmonics, there is no room for compromise
+in the mid-range region. This region has the
+most bearing on timbre in music, nuance and
+inflection Of speech and general clarity. Here,
+as in case of the bass speaker, inertia, rigidity
+and size are most critical. Source or cone size
+assume great importance. If it is too large, the
+sound will be highly directional; if too small, it
+can not handle effectively the lower frequen-
+Cies in this part of the spectrum.
+In the Bozak design concept we have
+adopted a 4"-diameter aluminum cone with
+very low inertia, but exceedingly rigid struc-
+ture, thereby avoiding cone break-up. The
+cone is fabricated in our plant in accordance
+with our (J.S. Patent 3,093,207. This size is
+such that its coverage starts at the beginning
+Double-corrugated,
+rubber-coated phenolic
+fabric outer suspension.
+Will not deteriorate with
+time or use.
+Voice-coil form is
+aluminum for better heat
+dissipation and greater
+power-handling capacity.
+Accurately machined
+magnet poles of low
+carbon, Iow-sulphur
+steel.
+Two-pound ferrite
+magnet in six-pound
+magnet assembly for
+maximum field strength.
+Genuine felted cone
+compounded from wool
+and paper in Bozak's own
+plant. Variable density
+structure eliminates
+spurious vibrations within
+the cone itself.
+Voice coil is
+layer-wound
+ribbon wire.
+Phenolic-treated
+voice-coil seat.
+Woofer
+Neoprene cork gasket.
+Rigid cast frame.
+Centering suspension of
+phenolic-treated fabric
+is attached to cone, not
+voice coil as others do.
+Flexible electrical leads
+attached to voice coil,
+unlike other speakers
+where solid-conductor
+voice-coil wires on cone
+are subject to vibrational
+failure.
+
+=== Page 4 ===
+of the melody range of music and includes the
+lower partials of the mid-range frequencies.
+Source size (cone size) is related to directional
+qualities. When the source size is small com-
+pared to wave-length, the sound is non-
+directional; as its size approaches the wave-
+length of frequencies it is emitting, it becomes
+increasingly directional. In our systems the
+sizes are so proportioned that the mid-range
+in the lower end is non-directional. However,
+since it is overlapped by the woofers, their
+larger size contributes a moderate degree of
+directionality. This same concept is used in
+the upper part of the mid-range band. Here
+the mid-range loudspeaker overlaps the
+tweeters, the mid-range providing a moderate
+degree of directionality, while the tweeter out-
+put is non-directional. These are among the
+factors that contribute to the realism found in
+Bozak loudspeakers.
+Smooth tweeter
+The tweeter in a sound reproducing sys-
+tem should, in addition to supplying the
+higher order partials of musical tone, provide
+the sound with warmth and sweetness. Tweet-
+ers come in horn types, cone, convex and
+concave dome type and variations based on
+the electro-static principle. The Bozak tweeter
+is a metal cone type unit having an effective 2"
+diameter. The cone is attached to a foam rub-
+ber washer which in turn is secured to the
+frame. The cone moves in this cushion of
+rubber. This heavy damping yields an exceed-
+ingly smooth response, free of peaks and res-
+onances. All high pitch instruments are heard
+with velvet smoothness, without any hint of
+spit-like qualities. The units are used in multi-
+ples to effect greater spatial coverage as well as
+provide greater power handling capability.
+These tweeters are used in all Bozak speaker
+systems.
+Patented rigid
+lightweight rubber-coated
+aluminum cone.
+Rigid
+cast
+frame.
+Accurately machined
+magnet poles of
+Iow-carbon, Iow-sulfur
+steel.
+Two-pound ferrite
+magnet in six-pound
+magnet assembly for
+maximum field strength.
+Aluminum
+dome.
+Solid
+die casting.
+7 oz. ferrite
+magnet.
+Cone
+center
+damper.
+Rigid
+center
+dome.
+Mid-Range
+Rubber
+dome
+damper.
+Tweeter
+Neoprene rubber
+outer suspension.
+Neoprene/ cork
+-X gasket.
+Flexible electrical
+leads attached to
+voice coil, unlike
+other speakers where
+solid-conductor wires
+on cone are subject
+to vibrational failure.
+Voice-coil form is
+aluminum for better heat
+dissipation and greater
+power-handling capacity.
+Centering suspension of
+corrugated phenolic-treated
+fabric for long life.
+Light anodized
+aluminum cone.
+Rubber
+damper.
+
+=== Page 5 ===
+In the preceding discourse we have
+indicated that our various loudspeakers are
+used in multiple for valid reasons given
+therein. In addition to the functional reasons
+mentioned there is also a desirable subjective
+effect. If a symphony needs more bass sound
+it adds bass instruments, or more violins for
+more violin sound. They do this rather than
+making an individual instrument louder. What
+actually happens, in both the case of
+loudspeaker and orchestra, is that there is an
+increase in total energy without concentration.
+This results in an openness and a feeling of
+ease.
+Orchestral analogy
+The orchestra analogy is important. It
+not only is fitting but also basic to the principle
+of sound recreation. A small orchestra or
+combo like a small loudspeaker produces a
+small sound. A big sound like symphony,
+organ and similar sounds requite a big
+loudspeaker system. Small speakers are
+mostly demonstrated with records of small
+groups, this often makes the choice between
+similar looking units difficult, one may be
+more brassie, another brighter and still
+another have greater presence, and so on.
+Which is the correct sound? Only prolonged
+listening on a variety of program types, includ-
+ing symphonic, will enable one to make a ra-
+tional choice. It is important that you evaluate
+at the same loudness levels. The louder sound
+is more impressive but not necessarily more
+realistic.
+From the preceding it may be evident
+that Bozak regards a 3-way system superior to
+a 2-way system, because it offers a greater
+degree of realism. An extremely important
+component to either of the two systems is the
+cross-over network which divides the audio
+spectrum into separate frequency ranges and
+feeds each to its appropriate loudspeakers.
+We at Bozak use a "slow" 6-dB-per-octave
+cross-over rate, which permits a gradual shift
+from speaker to speaker eliminating any
+sense of musical disembodiment often
+sensed in sharp cross-over systems. Also, the
+slow cross-over rate eliminates transient dis-
+tortion, commonly referred to as ringing,
+characteristic of systems with cross-over rates
+greater than 6 dB per octave.
+Infinite-baffle concept
+The enclosure concept used in the Con-
+cert and Symphony series systems is based
+on the infinite-baffle concept and therefore
+termed by us as an infinite-baffle type of en-
+closure because it isolates the front from the
+back waves of the loudspeakers as would a
+true infinite baffle. On the surface this would
+appear that the air suspension systems are in
+the same category. All similarity ends there,
+these do not belong in our method classifica-
+tion. We advocate and use the maximum en-
+closure volume circumstances permit. One
+can not get the musical qualities from a small
+box that a larger one affords. This proven
+practice also has its economic advantages in
+that it permits several options to the buyer.
+These are: (1) Start with a smaller system and
+gradually expand it by adding speakers, and
+build your own enclosure; (2) build system
+into the wall with subtle concealment only lim-
+ited by one's ingenuity; (3) buy a partial sys-
+tern in a larger enclosure and add as conven-
+ient; (4) a complete system. See the catalog
+section on speaker "Growth"
+In the opening paragraph we told you
+that the loudspeaker is the most important
+single element in a high fidelity music system.
+We do not intend to minimize this by calling
+your attention to the old adage: "A chain is no
+stronger than its weakest link." The next link in
+the chain is the power amplifier and pre-
+amplifier. While quality and, more often, suita-
+bility, do vary among amplifiers, they are not
+shrouded in a vague mistique, most generally
+the specifications are relevant.
+However, because the question of suita-
+bility arises, we have designed and built power
+amplifiers as well as pre-amplifiers ideally
+suited to drive Bozak loudspeakers. For
+further details see the descriptions and
+specifications in this catalog.
+Bi-Amplification
+Bi-amplification is at its very best with the
+large Concert and Symphony se ries
+loudspeaker systems. Here the power
+amplifier complement is doubled, frequencies
+are divided at 400 Hz, between bass and lower
+mid-range and mid-range and treble. This
+scheme affords an effective peak power per-
+formance for amplifiers of 4 times the ratings
+used with conventional high-level cross-overs.
+The electronic cross-over is placed ahead of
+the power amplifier, thus permitting tight con-
+trol by the amplifier of the speaker. It is the
+ideal for the purist audiophile.
+
+=== Page 6 ===
+GRAND Supreme Achievement in High Fidelity Loudspeaker Systems
+In most fields of endeavor there is one
+product that achieves enduring fame, usually
+because it sets performance standards so far
+in advance of its competitors that decades
+pass before others can equal it or because it
+has the kind of design simplicity that defies
+aging.
+Among automobiles the Rolls Royce Fly-
+ing Cloud is such a product, Among violins
+there is the Stradivarius.
+And, among loudspeakers for home
+music systems, the Bozak Concert Grand has,
+for a quarter century, been, and continues to
+be, the standard by which all others are judged
+— both for performance and for the ageless
+design and fine craftsmanship exemplified in
+its furniture enclosures.
+That a single loudspeaker should
+achieve and retain such a paramount position
+is not happenstance. The underlying reason,
+of course, is that the Concert Grand is the
+ultimate result of Mr. R. T. Bozak's personal
+engineering philosophy —
+to adhere as
+closely to the unchanging laws of physics as
+the latest technology will permit. It is a philos-
+ophy that applies not only to the Concert
+Grand, but also to every other speaker system
+in the Bozak line.
+The magnificent Concert Grand is com-
+prised of 14 component speakers in a cabinet
+designed to enclose the volume of air required
+B-410 Moorish
+to permit the four bass speakers to provide
+their optimum performance.
+The speakers — four B-199A bass, two
+16-ohm B-209B mid-range and eight B-200Y
+treble — provide every nuance of music in its
+true form — from bass in which each note is
+distinct. through mid-ranges so natural that
+every instrument of the orchestra is identifi-
+able to a sweet and clear treble without a hint
+of shrillness.
+Concert Grand's may be ordered wired
+for bj-amplification. in which bass frequencies
+are amplified separately from the upper regis-
+ters, if desired.
+In the 3-310B version in the Contem-
+B-410 Classic
+B-310B and
+B-410 Moorish
+B-310B Contemporary
+B-410 Classic
+Wes
+
+=== Page 7 ===
+porary enclosure and the B-410 in the
+Moorish enclosure, the treble speakers are ar-
+ranged in a vertical line, for the broadest pos-
+Sible horizontal distribution of high frequen-
+cies, in the center of the speaker so that
+speakers are symmetrical and left and right
+speakers are interchangeable. In the B-41 0 in
+the Classic enclosure, tweeters are arranged in
+a vertical line on one side or the other so that
+left hand and right hand speakers are sold in
+matched pairs.
+All cabinets have true walnut veneer sur-
+faces with a matte finish.
+Truly, there is only one way to under-
+stand what a vast difference there is among
+loudspeakers and that is to hear the Concert
+Grand for yourself.
+Frequency Response: 28 to 20,000 hertz
+Impedance: 8 ohms nominal
+Power-Handling Capacity:
+150 watts maximum; 60 watts minimum
+Crossovers:
+6 dB per octave at 400 and 2500 hertz
+
+=== Page 8 ===
+THE SYMPHONY For the Perfectionist without Concert Grand Space
+Admittedly not everyone whose musical
+perception would permit full appreciation of
+the Concert Grand has a room large enough
+to take full advantage of its power-handling
+capacity or to accommodate its enclosure.
+For those connoisseurs Bozak has de-
+signed the Symphony series of speakers.
+These speakers, Models B-4000A and
+3-4005, so closely approach the performance
+of the Concert Grand that, in a medium-sized
+room, even audio experts have difficulty dis-
+tinguishing between the two.
+The Symphony series speakers have
+identical components to the Concert Grand,
+the only difference being that the Symphony
+series has two B-199A bass speakers, rather
+than four, and one B-209B mid-range, instead
+of two. The essential difference, then, is in the
+power-handling capacity in the lower fre-
+quency ranges, compatible with the Sym-
+phony's intended use in rooms smaller than
+the auditorium-sized spaces required for full
+appreciation of the Concert Grand. Symphony
+speakers have a full complement of 8 B-200Y
+treble speakers.
+The result is a finely delineated musical
+performance, from rich, true, full-bodied bass
+B-4000A, Moorish
+through exquisite midtones to smooth, warm
+highs.
+Symphony series speakers are available
+wired for bi-amplification, if desired.
+model B-4000A, Symphony No. I, avail-
+able in two cabinet styles, is housed in a
+highboy enclosure with the tweeters in a line
+array at one side of the cabinet or the other,
+providing matched stereo pairs of left and
+right speakers.
+Model 3-4005, Symphony No. 2, also
+available in two cabinet styles, features lowboy
+cabinetry with the tweeters in a hemispherical
+Symphony No. 1
+B-4000A, modern
+Symphony No. 2
+ooaa
+aaaa
+B-4005, Century
+
+=== Page 9 ===
+array in the upper left or upper right, again to
+provide mirror-image pairs.
+The choice between the models is es-
+sentially one of visual taste; musical perform-
+ance is comparable.
+All cabinets have true walnut veneer sur-
+faces with a soft matte finish.
+Your Bozak dealer will be proud to let
+you judge the superlative performance of
+Symphony series speakers for yourself. He
+knows that it stands above all other speakers
+save the Concert Grand.
+Frequency Response: 35 to 20,000 hertz
+Impedance: 8 ohms nominal
+Crossovers: 6 dB per octave;
+at 400 and 2500 hertz
+Power-Handling Capacity:
+100 watts maximum; 50 watts minimum
+B4005, Moorish
+
+=== Page 10 ===
+COMPACT SP€AK€RS for
+
+=== Page 11 ===
+Realizing that it takes a room of gener-
+ous proportions to take full advantage of the
+power available from the Concert Grand or
+Symphony speakers, Bozak offers a complete
+range of smaller speakers for conventional
+rooms.
+These Bozak compacts contain the iden-
+tical component speakers found in the mag-
+nificent Concert Grand. The only differences
+are in the number of component speakers used,
+not in their quality. While the Minnesota Or-
+chestra might overwhelm your living room,
+the Budapest String Quartet would fit nicely; in
+either group, the musicianship of the indi-
+vidual players is beyond reproach.
+Because today's popular music has its
+bass content largely in the mid to upper bass
+region of the sound spectrum and because
+many listeners prefer added emphasis in that
+region, two of the compact speakers — So-
+nora, Model B-201A, and Tempo, Model
+B-301 FD — employ enclosure configurations
+specially developed by Bozak for modern
+music, rather than Bozak's traditional
+infinite-baffle-type cabinet. The Sonora has a
+ported enclosure, and the Tempo, a ducted
+system. This departure from standard Bozak
+design practice does not apply to any other
+systems.
+
+=== Page 12 ===
+RHAPSODY
+The largest of Bozak's line of compact
+speakers, the Rhapsody has ample power-
+handling capacity for any but the very largest
+rooms. A true three-way system, its speaker
+complement includes the famed 12-inch
+Bozak B-199A bass speaker; the patented
+B-209B mid-range driver and the dual B-200Y
+tweeter array.
+This combination of the very same
+speakers used in the largest Bozak systems,
+combined with a passive RC crossover net-
+work, provides a full spectrum of true sound
+from natural bass through clear midtonés to
+the highest shrill-free treble.
+A three-position Acoustical Contour
+switch permits adjustment of the output fre-
+quency response to accommodate varying
+room acoustics or individual preferences.
+Available as Model B-401, a vertical
+free-standing unit with a pedestal base and a
+sculptured foam grille, or as model B-402, a
+bookshelf version, which can be used verti-
+cally or horizontally, with a cloth grille. Both
+have all exposed surfaces in true walnut ve-
+neer with a waterproof matte finish.
+If your circumstances require a compact
+speaker, there is no better choice than the
+Rhapsody.
+Frequency Response: 40 to 20,000 hertz
+Impedance: 8 ohms nominal
+Power-Handling Capacity: 15 watts minimum;
+60 watts maximum
+Crossovers: 6 dB per octave at 800 and
+2500 hertz
+B-402, Rhapsody
+65 lbs.
+TEMPO
+The most compact three-way system in
+the Bozak line is available in two versions.
+model B-301 FD is a free-standing model
+with a pedestal base and a sculptured foam
+grille. Its exposed surfaces are true walnut
+veneer with a waterproof matte finish.
+Model B-301 CD is a bookshelf version
+without pedestal, usable vertically or horizon-
+tally. All surfaces except the back are covered
+with simulated walnut vinyl. The grille is in a
+color-coordinated fabric.
+Both enclosure types are ducted to pro-
+vide optimum bass performance for modern
+music.
+The speaker complement includes the
+B-301 FD. Tempo 11
+B-301CD and
+B-401 and
+B-402, Rhapsody
+B-401. Rhapsody
+65 lbs.
+8-301 ED, Tempo II
+40 lbs.
+
+=== Page 13 ===
+Bozak B-199A bass speaker; the B-450 mid-
+range, especially developed by Bozak en-
+gineers to provide true reproduction in such a
+small enclosure, and a single B-200Y tweeter.
+The result is bass without artificial boom,
+mid-range tones of a clarity not found in any
+other speaker of this size and shrill-free
+smoothness in the upper ranges.
+An L-C crossover network transfers the
+sound smoothly from one component
+speaker to another at a 6 dB per octave rate.
+An acoustical Contour Switch permits varying
+the output frequency response from Normal
+(flat) to Bright or Mellow to suit room acoustics,
+Frequency Response: 40 to 20,000 hertz
+Impedance: 8 ohms nominal
+Power-Handling Capacity: 15 watts minimum;
+50 watts maximum
+Crossovers: 6 dB per octave at 1200 and
+3600 hertz
+8-301 CD, Tempo II
+40 lbs.
+SONORA
+Among bookshelf speakers Model
+B-201 is distinguished by the openness, clarity
+and solidity of its sound. Its efficiency is such
+that it provides faithful reproduction even
+when driven by the Iow-powered amplifiers
+used in smaller rooms.
+To achieve this high-level of perform-
+ance in such a small two-way system, Bozak
+engineers developed both a special compo-
+nent speaker, Model B-800B, to handle the
+bass and mid-range frequencies and a vented
+enclosure to assure open bass tones.
+For treble frequencies a single B-200Y
+tweeter is employed. A smooth 6 dB per oc-
+B-201 A, Sonora
+B-201A, Sonora
+30 lbs.
+tave crossover is at 1800 Hz.
+Model B-201A employs an enclosure of
+Bozak's standard hardboard with decorative
+surfaces in simulated walnut vinyl with a
+matching fabric grille.
+Frequency Response: 45 to 20,000 hertz
+Impedance: 8 Ohms nominal
+Power-Handling Capacity: 12 watts minimum;
+60 watts maximum
+Crossovers: 6 dB per octave at
+1800 hertz
+
+=== Page 14 ===
+MONITOR C Studio Precision in Living Room Dress
+Based on the Bozak designs used in pro-
+fessional recording studios, where it is impor-
+tant for performers to hear their own work as
+precisely as possible, MONITOR-C has been
+incorporated into a fine furniture enclosure
+suitable for the home environment.
+MONITOR-C, Model B-407A, represents
+true state-of-the-art performance. It is charac-
+terized by an extremely smooth frequency re-
+sponse over the range from 35 to 20,000 hertz
+and by its ability to develop high power levels
+without break-up. With its minimal distortion
+and outstanding transient response, it lets the
+listener truly hear the "attack" of every or-
+chestral instrument — each in its true timbre.
+High frequency dispersion, due to the
+unusual and exclusive treble speaker array, is
+B-407A, monitor C
+
+=== Page 15 ===
+THE Informal Music, Outdoors or In
+1800 — uniform throughout the listening
+room. Extended bass response is clean and
+tight.
+A two-way system, MONITOR-C uses 12
+separate drivers to achieve its outstanding per-
+formance.
+Four special, patented Iow-distortion
+8-inch speakers provide true, boom-free bass
+and the crystal clear mid-range.
+Eight treble speakers are mounted in a
+sector-of-sphere configuration for maximum
+dispersion of the high frequencies so that tre-
+ble response is uniform throughout a listening
+room.
+All speaker cones are of aluminum so
+that changes in humidity have no effect on
+speaker performance. Further, the aluminum
+construction helps dissipate the thermal
+energy present when speakers are driven at
+high levels by powerful amplifiers.
+Frequency Response: 35 to 20,000 hertz
+Impedance: 8 ohms nominal
+Power-Handling Capacity:
+150 watts maximum; 70 watts minimum
+Crossover: 6dB per octave at 1800 Hz
+Portable and completely weather-proof,
+Bozak's Model B-l OOOA, The Bard, stands
+first among all outdoor speakers in quality of
+sound. You can use it outdoors year-round in
+any kind of weather, or you may prefer to
+bring it indoors in winter as an extra outlet for
+sound in your den or playroom.
+At pool or patio, or on your Christmas
+doorstep, it brings the music of the season to
+you with greater precision than many "indoor"
+speakers costing far more.
+You can install your Bard anywhere. It
+can be hung from a wall or ceiling; it can stand
+alone on its sturdy legs. Or its 20 pounds can
+be carried by its built-in handle.
+Utilizing a waterproof B-800Bc wide-
+range, low-resonance driver, the Bard is totally
+resistant to rain, sleet or snow. The only care
+required is an occasional washing with the
+garden hose! Its rugged steel hemispheric en-
+closure is available in eggshell white or soft
+beige baked enamel.
+Frequency Response: 50 to 1 hertz
+Impedance: 8 ohms nominal
+Power-Handling Capacity:
+60 watts maximum; 12 watts minimum
+A two-way system
+for the outdoor ultimate
+The Bard is now available as a m,'0-way
+system (Model B-1002) for those who seek
+living room quality outdoors.
+It employs the same enclosure as the
+standard Bard, but adds a B-200 tweeter
+mounted concentricaiiy with the B-800Bc
+driver.
+Frequency Response: 50 to 20,000 hertz
+Crossover: 6dB per octave at 1,800 hertz
+25 lbs.
+
+=== Page 16 ===
+DOZAK ELECTRONICS
+For the utmost realism
+For those to whom the utmost realism in
+the reproduction of musical performance is
+an important factor in life styles, Bozak has
+developed an Audio Signal Processing Center
+and a Power Amplifier to match the unsurpas-
+sed performance of its Concert Grand speaker
+system.
+Circuitry in the new electronic units is
+based on Bozak's experience in building com-
+plete sound reinforcement systems for some
+of the world's most critical professional audio
+applications —
+equipment for installation in
+such places as Ravinia, the Hollywood Bowl
+and the Busch Gardens in Williamsburg.
+Both the Model 919 and the Model 929
+were designed by BozakS own engineers in
+Bozak's own laboratories. Both models are
+manufactured in BozakS Connecticut factory
+to BozakS quality control standards.
+The units have been styled to please the
+most fastidious interior designer, yet to convey
+a sense of the high technology which lies
+within. Front panels of both units are finished
+in a soft matte black with two horizontal ac-
+cent bars in silver. On the Model 91 9, controls,
+designed for precise setting, are clearly
+marked in a type selected for legibility; when
+power is "on", the Bozak insignia and the
+power indicator light flow with a soft green.
+When the Bozak 929 is turned on, both
+meters are illuminated as well as the power
+indicator and Bozak insignia. When power is
+off, the meters are blacked out.
+The result is what audio connoisseurs
+have come to expect from equipment bearing
+the Bozak nameplate — the finest possible
+performance at the present state-of-the-art,
+true value from equipment which will give a
+lifetime of pleasure.
+
+=== Page 17 ===
+model 929 Audio Power Amplifier
+Designed for use in major home music systems, the
+Model 929 is at its best when driving full-sized speaker
+systems capable of accurately reproducing the full
+dynamic range of the Model 929 and of utilizing the power
+available from this magnificent amplifier — speakers such
+as those of the Bozak Concert or Symphony series or the
+new Bozak Monitor C.
+Power: 150 watts continuous minimum sine wave power
+per channel into 8 ohms from 20 to 20,000 Hz at less
+than 0.2% total harmonic distortion
+Frequency response at full output power:
+20Hz-20kHz
+Distortion at 1 kHz (THD): Less than O. I X
+Distortion from 20 Hz-20kHz (THD): Less than 0.2% at
+any output level
+IM-Distortion(SMPTE): Less than 0.2% at any output level
+Power bandwidth (—3 dB at 0.2% distortion): 6Hz-30kHz
+Frequency response at 1 watt: 3Hz- 100kHz ( 40 dB/'
+Subsonic filter "on" (12 dB/ Oct): 30Hz-20kHz ( +0. I
+Damping factor at 20 Hz & I kHz: Greater than 1 00
+Rise time—fall time: Less than 3 microseconds
+Signal to noise ratio (unweighted): Better than 1 00 dB
+Input sensitivity for 150W output: 1 .OV'
+Voltage gain: 32 dB
+Input impedance: 35k-100k ohm (100 k Pot)
+Line voltage: 120V-50/60Hz
+Available with power selector switch for 220/240V
+Fuse (Slo-blo): 7 amperes
+Power Consumption-Quiescent: 80W
+Full Sine-wave power: 520W
+Semiconductors: 48 Si-Transistors, I PUT. 2 SCR,
+24 Si-Diodes, I LED, 2 Bridge Rectifier
+Dimensions: Without cabinet H 7" x W 17%" x D 12"
+Weight: 46 lbs., 20.9 kg.
+model 919 Audio Signal Processing Center
+BozakS new mixer/preamplifier provides the sophisticated audio enthusiast with
+a degree of capacity and flexibility found in the control consoles of professional
+studios.
+With the model 919, an operator can mix a phono input with a microphone and
+with a choice of another input —
+phono, tape or tuner. Complete cueing flexibility
+permits him to cue among the inputs at will. Mode control provides for reversing
+and/or blending stereophonic channels for monophonic output and also for expand-
+ing the apparent breadth of a sound source.
+Truly the Bozak Model 919 is a component which belongs in the system of
+anyone to whom audio is a way of life.
+response:
+Phono (RIAA equal.):
+30 Hz- 15 kHz dB)
+Outputs:
+une and Cue:
+2V nominal into IO Ohms
+I OV maximum into 200 Ohms
+Tape:
+nominal into 2.2kOhms
+4V maximum into 1 C)kOhms
+Distortion (Line and Cue):
+Less than O. 20 Hz - 20 kHz at IOV output
+Input Sensitivity for Nominal
+Output Voltage:
+Phono l: 2 mV, 47k Ohm
+Microphone:
+300 'AV, 200 Ohm input transformer
+Phono II: 2 mV, 47k Ohm
+Tape l: 75 mV, 100k Ohm, 50k Ohm min.
+Tape II: 75 mV. 1 00k Ohm, 50k Ohm min.
+Tuner: 75 mV, 100k Ohm, 50k Ohm min.
+Auxiliary: 75 mV, 100k Ohm, 50k Ohm min.
+Tape Monitor l: 1 00 mV, 100k Ohm
+Tape Monitor II: 100 mV, IOOk Ohm
+Input Overload:
+Phonos: 250 mV (42 dB headroom)
+Microphone: 300 mV (60 dB headroom)
+Tape Monitors: 4V
+All other. IOV
+Note: The true walnut veneer enclosures illustrated are an optional accessory
+Export models available with multi-voltage power input switch.
+Hum and Noise:
+Shorted inputs, unweighted:
+20 Hz - 20 kHz, referenced to IOV output
+Phono: 74 dB
+Microphone: 74 dB
+All High-level: 80 dB
+Master gain down: 100 dB
+Tone Controls:
+push-button out "200 Hi': ± 4 dB at 80 Hz
+push-button in '"400 Hi': dB at 80 Hz
+push-button in "2 16 dB at 12 kHz
+push-button out "4 12 dB at 12 kHz
+Midrange: ±6d3 at 2.5 kHz
+Low Filter:
+-3 dB at 85 Hz, -20 dB dB at 30 Hz,
+12 dB/oct,
+Hi h Filter:
+dB at 6 kHz, —20 dB at 20 kHz,
+12 dB/oct.
+Balance Control:
+Infinitely attenuates left or right to zero
+Volume Controls:
+All stereo controls have better than
+3 dB tracking over usable range
+Power requ irements:
+Available with power select switch
+Semiconductors:
+53 Si-Transistors, (4 FET), 21 Diodes
+(2-Z), I Bridge Rectifier, no ICS
+Weight: 21 lbs., 9.5 kg
+Dimensions:
+Without cabinet H 7" x W 17%" x D 10%"
+
+=== Page 18 ===
+DOZÅK COMPONENT SP€ÅK€RS
+All Bozak speaker systems are combina-
+tions of these components. They have design
+and manufacturing features that are not du-
+•plicated by any competitive units. Untiring
+quality control ensures that no component
+ever leaves the Bozak factory without testing
+and inspection to assure that all specifications
+shown are met. This uniformity of Bozak
+component speakers assures compatibility
+and exchangeability of units even though they
+are manufactured years apart.
+Bass Speaker
+Response*, 35 to 4,500 Hz/lmpedance,
+specify 8 ohm or 16 ohm/ Power rating,
+watts/ Resonance, less than 35-Hz in free
+air/Dimensions, 121/2" OD, 5%" deep/Rec-
+ommended enclosure, infinite baffle stif-
+fened and acoustically lined/Cavity, 5 cu. ft.
+for one, 8 cu. ft. for two, 16 cu. ft for four/
+Weight, 91h" lbs.
+.. extended by use in multiples.
+Midrange Speaker
+Response, 65 to 16,000 Hz/Working range,
+150 to 3,500 Hz/lmpedance, specify 8 ohm or
+16 ohm/ Power rating, for use singly in Bozak
+25- to 75-watt Concert Series systems/Reso-
+nance, none acoustically, 86 Hz electrically/
+Dimensions, 61/2" OD, 3" deep/EncIosure,
+in bass cavity or 1/2 cu. ft. lined cavity/ Weight,
+B-200YAc
+Treble Array
+Response, 1500 to 20,000 Hz/lmpedance, 8
+ohms/Power rating, for use in Bozak 100-watt
+systems/ Dimensions, 12" wide, 6%" high,
+4%" deep/Weight, 14 lbs.
+Treble Speaker Dual Onit
+Response, 1500 to 20,000 Hz/lmpedance, 8
+ohms (two 16-ohm sections in parallel)
+Power rating, for use in Bozak 25-watt sys-
+tems/Dimensions, 61/2" wide, 31/4" high, 17/8"
+deep/Weight, 2k lbs./Mounting, coaxially on
+B- 199A, or as described elsewhere.
+Wide-Range Speaker
+(also used as bass or
+mid-range speaker)
+Response, 50 to 16,000 Hz/lmpedance,
+specify 8 ohm or 16 ohm/Power rating, 25
+watts/ Resonance, 38 Hz/Dimensions, 81/4"
+OD, 31/4" deep/Weight, 81/2 lb./Enclosure, 11/2
+cu. ft. min.
+Mid-Range/Full-Range Speaker
+Response, 100 to 8,500 Hz/lmpedance,
+specify 8 or 16 ohm/Power rating, 50 watts as
+system mid-range/Resonance, 120 Hz/ Dim-
+ensions, 41/4" square,2Y2"deep/Weight, 11/2 lbs.
+/EncIosure, volume determined by low frequen
+cy cut-off of cross-over.
+Full-Range
+Two-Way System
+One each B- 1 99 B bass and B-200Y mounted
+coaxially on a rugged cast-aluminum frame
+with 4-mfd condenser/ Response, 40 to
+deep/ Weight, 14k lbs./ Enclosure, infinite
+baffle, minimum 5 cu. ft. for one, 8 cu. ft. for
+two units.
+N-IOIA. High-level LC Passive 8-ohm Cross-
+over Network for Three-Way Speaker Sys-
+tems. Crossovers at 800 and 2,500 Hz at 6 dB
+per octave. Weight, 2!/2 lbs.
+N-104B. High-Level LC Passive 8-ohm
+Crossover Network for Three-Way Speaker
+Systems. Crossovers at 400 and 2,500 Hz at
+6 dB per octave. Weight, 21/2 lbs.
+Bi-Amping Networks
+N- 106A. A low-level electronic stereo two-way
+crossover used in bi-amplification in which
+separate amplifiers are used to drive bass and
+mid/treble frequency bands for utmost per-
+formance. It is inserted between the
+control/ pre-amplifier unit and the power
+amplifiers to separate low and mid frequen-
+Cies at low-level. Input power is 115-volt AC.
+Crossover is 6 dB per octave at 400 hz. One is
+required in a bi-amp system.
+N-107. A speaker network which, in bi-amp
+systems, provides midrange to-treble cross-
+over. It is a high-level passive LC-network re-
+quiring no external power. Crossover is at 6
+dB per octave at 2,500 Hz. One is required for
+each speaker system when using N- 106A.
+
+=== Page 19 ===
+SPEAKER "GROWTH' Budget Conscious
+As you may have noted in the introduc-
+tory section of this catalog, Bozak recom-
+mends using the largest speaker systems
+whith your room can comfortably accommo-
+date.
+However, Bozak realizes that not
+everyone with the space for major speaker
+systems has immediately available the in-
+vestment required for such systems.
+Fortunately, the compatibility and inter-
+changeability of Bozak component speakers,
+year after year, makes it possible for Bozak
+To Reach: Concert Grand
+Begin with
+speaker systems to "grow". You can invest in a
+large enclosure and a basic speaker system
+for a relatively small amount. Then, through
+the years, you can add component speakers
+until you have achieved the full complement.
+To aid you in such a venture, Bozak of-
+fers a step-by-step plan for ultimately acquir-
+ing the Concert Grand, Symphony No. I or
+Symphony No. 2 system.
+First, you buy the enclosure and the
+basic speaker system, then add components
+in one of the orderly sequences indicated in
+the drawings below.
+For those wishing to achieve maximum
+economies, Bozak even offers the B-4000A
+Modern enclosure in kit form. All lumber is
+pre-cut, and all necessary assembly hardware
+and instructions are provided. Anyone with
+minimum woodworking experience can as-
+semble the enclosures. The genuine walnut
+veneer surfaces can then be finished to your
+individual taste, or Bozak offers, as a kit, the
+materials to achieve the matte walnut finish
+provided on factory-assembled enclosures.
+Add two more
+Add second
+B- 1 99B 8-0hm Bass
+and
+second
+B-200Y Treble Pair
+E-410 or E-310B Enclosure.
+B-200Y Treble Pair
+and
+N-4 Condenser
+To Reach•, Symphony No. 1 and Symphony No. 2
+16-0hm Midrange
+and
+Crossover Network
+B- 199B B-C)hm Bass.
+a second
+B-209B 16-0hm Midrange,
+two B-200Y Treble Pairs
+and N-25 Condenser Bank
+Begin with
+E-4000 Enclosure,
+B-200Y Treble Pair
+and N-4 Condenser
+Add another
+B-200Y Treble Pair
+Add a second
+B-199B 16-0hm Bass
+Add two more
+B-200Y Treble Pairs
+and
+a second Y-4 Condenser
+Complete with
+B-209B 8-0hm Midrange
+and
+N- 104 Crossover Network
+
+=== Page 20 ===
+BOZAK Inc.
+RO. Box 1166, Darien Connecticut 06820
+Specifications in this folder are subject to change without notice.

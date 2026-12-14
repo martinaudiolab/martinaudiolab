@@ -1,0 +1,244 @@
+=== Page 1 ===
+TEFTORARY INSTALLATION & OPERATION
+FOR
+BOZAK MODELS 929 and 929PV
+TWO-CHANNEL AUDIO POWER AMPLIFIER
+(NOTE: This temporary manual Is being furnished to you In order that
+you may begin to enjoy the use of your Model 929 amplifier while the
+permanent manual Is being prepared. Congratulations on being one of
+the very first owners of this outstanding component for home music
+systems! A copy of the permanent Installation and operation manual
+will be sent to you, provided your warranty card Is returned, when
+printing Is completed) .
+The Bozak Model 929 Is a relatively high—powered amplifier Intended for
+very demanding applications In the reproduction of sound. Model 929PV is
+identical In every respect to Model 929, except that the power—level
+meters and associated circuitry are not included.
+Its design utilizes the most advanced circuitry and components available
+at the present state of the art. Modular design, a newly developed series
+output configuration and a triple protective circuit combine to assure the
+greatest possible reliability from a modern transistorized design.
+The two channels are capable of delivering their
+power simultaneously and continuously Into 8—0hm
+at less than 0.2% total harmonic distortion.
+The circuitry for the two amplifier channels and
+cults are on one plug—In printed circuit board.
+are mounted on individual extruded aluminum heat
+connectors to the maln mother board.
+full rated 150—watt RMS
+loads from 20Hz—20kHz
+for the protection clr—
+The output transistors
+sinks with plug—In
+The direct—coupled output stage Ig electronically protected against over—
+heat, short—circuits and overloads——there are no fuses in the output
+Should any of these faults occur In either channel, a relay
+circuit.
+circuit automatically disconnects the loads from both channels and an
+Indicator 1 Ight signals the fault.
+Octal sockets are provided for plug—In type balanced—line Input trans—
+formers or for high—pass and Iow—pass filters for bl—ampllflcation, in
+which case a plug—In power supply Is also required.
+
+=== Page 2 ===
+OPERATING INSTRUCTIONS
+Bozak amplifiers are rated, under conditions of suitable natural ventilation,
+for continuous power, both channels driven across
+width and at rated distortion and Impedance.
+Input sensitivity for 150W output.
+Total continuous sine—wave power..
+Frequency response
+2 OHz
+at full output power....
+Less
+Distortion at 1 kHz (THD)
+Dis tortion from 20Hz—20kHz (THD)
+Less
+Less
+IM-Distortion (SMPTE)
+the stated full power band—
+(150W/150W) Into 8 ohms
+than 0.1%
+than 0.2% at any output levo..'
+than 0.2% at any output level
+Power bendwidth
+6Hz-30kHz
+(—3 dB at 0.2% distortion)
+Frequency response at 1 watt.
+Subsonic filter ' 'on' ' (12 dB/ Oct)
+Greater than 100
+Damping factor at 20Hz & 1 kHz
+fall time. Less than 3 microseconds
+Rise time —
+Signal to noise
+(unweighted)
+Voltage gain
+Input Impedance
+Line voltage
+Fuse (slo—blo)
+ratio
+Power Consumption —
+Quiescent .
+At full sine—wave power
+Semiconductors : Model 929PV
+Model 929
+Dimensions.
+Weight — Model 929PV. . .
+Model 929
+Better than 100 dB
+(220V—50/60Hz available)
+... Inputs: RCA Type phono jacks
+Screw terminal block
+Outputs :
+...48 Sl-Trans1stors, 1 PUT, 1 SCR,
+24 SI—D10des, 1 LED, 1 Bridge
+Rectifier
+.1 SCR and 1 Bridge Rectifier
+additional
+Shipping
+Shipping
+. Net
+.Net
+45 lbs.
+53 lbs
+48 lbs.
+56 lbs
+
+=== Page 3 ===
+INSTALLATION
+The Model 929 amplifier should be located so that there Is free flow of alr
+around the heat sinks at the rear of the amplifier. Like all transistor
+amplifiers, the Model 929 generates heat during operation. Since transistors
+are heat sensitive, adequate ventilation Is imperative for proper operation.
+Where ambient temperatures are above 900 F (320 C) or In closed cabinets,
+forced ventilation or air conditioning Is advisable.
+Internal protective circuits will automatically shut the amplifier down If
+heat sink temperatures exceed 1850 F (850 C) to prevent permanent damage to
+the output transistors. The most common causes of such overheating are
+overdrive and inadequate ventilation, particularly if several electronic units
+are closely stacked. When amplifiers are likely to be driven Into overload
+for extended periods of time, a fan must be Installed facing the heat sinks
+of the amplifier.
+After secure physical mounting of the amplifier with adequate ventilation
+has been completed, electrical connections may be made.
+INPUT CONNECTIONS
+Right and left inputs are through RCA—type phono jacks on the rear of the
+The j acks are wired to s tandard octal sockets. When pins 6 anci
+chassis .
+7 of the octal socket are tied together with octal plugs (which are In
+place when the amplifier is shipped), the center pin on the Input plugs
+connect directly to the input potentiometers (level controls), thereby
+permitting the use of unbalanced Iow—impedance lines with levels suitable
+for driving the amplifier.
+OUTPUT CONNECTIONS
+The output connector of each amplifier Is on the rear apron of the chassis.
+It is a screw—terminal barrier strip with identification to assure proper
+phasing of the load. A specially engineered locking washer under the screw
+head accommodates wires of #14 gage or smaller diameter or regular spade
+lugs .
+The outputs are designed for a nominal 8—0hm load.
+Because the amplifier is
+essentially a constant—voltage device, the current Is inversely proportional
+to the load impedance.
+For example, if the amplifier is connected to a 4—0hm load, rather than 8 ohms,
+the current flow is doubled. Hence, while the amplifier can be used safely
+with loads having nominal impedances as Iow as 3 ohms, continuous full—power
+drive cannot be sustained because protective circuitry will intermittently
+interrupt the output until the level is reduced to within the safe current
+range of the transistors.
+
+=== Page 4 ===
+Conversely, if the amplifier Is connected to a load of more than 8—0hms,
+the load impedance will limit current flow and prevent use of the full
+150—watt power output. There will, of course, be no overloading of the
+output transistors under this condition.
+OPERATION
+Once the amplifier has been installed, and Input and output connections
+have been made, it should be plugged into a 115—120 volt, 50 or 60 hertz
+power source capable of providing 520 watts continuously. This means that
+the amplifier should be plugged directly into a three—conductor power outlet
+In the wall, rather than into an auxiliary power outlet on a pre—ampllf ier.
+The Input level controls——one for each channel——are located at the lower
+left of the amplifier front panel. These are screwdriver adj ustments and
+are normally used in the full ' 'on" (clockwise) position with the level
+being controlled at the Input a pre—amplifler. The
+amplifier is shipped with these controls in the normal position. For bi—
+amplification, some adj ustment of these controls may be necessary for
+(See section on bl—ampliflcation which follows).
+suitable balance.
+The green button labeled "Power" Is the push—on/ push—off power switch. It
+glows whenever the amplifier is on.
+The indicant light, adjacent to the power control, operates In two ways.
+In the case of overheating, the light will blink, and the load will be
+disconnected. After the amplifier has cooled off (usually about 5 minutes) ,
+the load will automatically be reconnected. The remedy for this situation
+is either to reduce the Input level to the point where the overload does
+not recur or to improve the ventilation around the amplifier heat sinks.
+In the case of a direct—current component or a subsonic pulse in the output,
+which could damage your loudspeaker, the load is also automatically dis—
+connected and the indicant light glows steadily. Provided there is no
+defect in the amplifier itself which might have caused the shut—off, the
+unit can simply be turned off and on again. It will go back to normal
+operation.
+The Model 929 is equipped with a subsonic pulse filter which prevents
+subsonic pulses from reaching the load circuit. The switch for this
+filter is on the rear of the amplifier.
+It is recommended that it be
+left in the 'ton" position at all times, since it affects only inaudible
+frequencies below 20 hertz and protects the continuity of performance.
+POWER METERS
+On Model 929, the output power meters are calibrated to provide a true
+average power reading when the amplifier is connected to an 8—0hm load.
+
+=== Page 5 ===
+MAINTENANCE
+The only routine maintenance required is to occasionally remove dust from
+the heat sink at the back of the amplifier. This is easily accomplished
+with a vacuum cleaner or compressed air.
+To clean the front panel of the amplIfIer, use only a soft cloth and a few
+drops of SNAP anti—static cleaner, a small bottle of which Is enclosed with
+your amplifier.
+Servicing should only be accomplished by qualified technicians .
+Preferably ,
+malfunctioning units should be returned, shipping charges prepaid, to Bozak,
+587 Connecticut Avenue, South Norwalk, Connecticut 06854.
+Inc.
+It is recommended that you retain the shipping carton in which you received
+your amplifier .
+In any correspondence, please refer to the serial number of your unit.
+BY-AMPLIFICATION
+The use of bi—amplificatlon was pioneered by Bozak several years ago when
+solid—state amplifiers reached the stage in development where their damping
+and full—power capacities became sufficient to take advantage of the ' 'bi—
+amp! t sys tern.
+In b I—amplification, high and Iow frequencies are separated before power
+amplification. Then, two separate power amplifiers are used——one to
+amplify the lower frequencies and the other, the middle and upper f re—
+quencies .
+The Model 929 has been designed with b I—amping specifically in mind. Not
+only does the circuitry lend itself particularly well to the advantages
+of the b I—amp technique, but the amplifier is provided with sockets to
+make conversion to a "bi—amp't amplifier a simple plug—in job .
+Two Model 929 amplifiers are required for a bi—amp ins tallation. One ampli—
+fier is converted for Iow—frequency—only amplification by the insertion of
+two Bozak CMA—14 Iow—pass filters, one for each channel, and of a Bozak
+CMA—28 power supply which furnishes the 25—voIt DC needed to energize the
+filters. The other amplifier is converted to a mid—and—hlgh—range—only
+amplifier by the insertion of two CMA—16 high—pass filters and a CMA—28
+power supply. Insertion of these filters and power supplies simply requires
+plugging them into sockets already provided on the Model 929 chassis.
+
+=== Page 6 ===
+Remove the chassis covers and remove the octal plugs from the filter
+receptacles. Replace them with the proper filters (CMA—14 for the Iow—
+frequency amplifier and CMA—16 for the high—frequency amplifier) .
+Plug
+in the CMA—28 power supplies and replace the covers. The amplifiers are
+now ready for bi—amp operation.
+In addition to converting the amplifiers, the speakers must be equipped
+with Bozak N—107A cross—over networks to separate the mid—range and high
+frequencies .
+BOZAK
+Bozak, Inc.
+Darien, Connecticut 06820
+Telephone :

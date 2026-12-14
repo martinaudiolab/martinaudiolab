@@ -1,0 +1,226 @@
+=== Page 1 ===
+The Vatican Pavilion
+R. T. Bozak
+The use of the power of music to
+stir men's souls
+is vividly dem-
+onstrated at the Vatican Pavilion.
+There millions of men of every race,
+creed and color have come to pass in
+awe before the beauty of Michael -
+angelo's Pieta while a solemn Gregorian
+chant fills the air. The planners of the
+pavilion in their effort to tell a story
+in sight, sound, and emotion, have skil-
+fully blended ancient art and modem
+science. The visitor is constantly sur-
+rounded by music.
+To understand the audio system
+Which was created for the Vatican
+Pavilion, one must understand the lay-
+out of the pavilion and the flow of
+traffic through it.
+The floor plan of the building re-
+sembles an egg -shaped spiral (see Fig.
+Visitors enter through a court-
+final works of art, reproductions of
+paintings, projected slides and motion
+pictures.
+While in the main chamber, ceiling
+heights are those of a two -story build-
+ing, only in the core structure is there
+actually a second story. At ground level
+inside the central core is the main
+Vatican exhibit, including a replica of
+the tomb of St. Peter. Above, on the
+second story, is a chapel used for fre-
+quent Masses daily.
+To provide the proper musical set-
+ting for each of the separate areas open
+to visitors, a complex of seven distinct
+sound systems has been installed. Five
+provide programmed material to vari-
+ous areas; one functions to provide
+sound reinforcement in the chapel, and
+the seventh is an emergency public ad-
+dress system.
+Fig. 1. (Left) Column speakers on wall near projection and control booth (notice
+open door at bottom of picture). (Right) Ceiling- mounted speakers are special
+adaptations of the Bozak "Bard" outdoor speaker system.
+yard and proceed down a long gallery.
+At the end of the gallery they enter the
+chamber where the Pieta, focal point
+of the pavilion, is on display. Three
+rows of moving platforms transport the
+visitor slowly past the sculpture, which
+is protected by a transparent plastic
+barrier.
+After viewing the Pieta, visitors are
+discharged into the oval main chamber
+of the pavilion. At the core of the large
+ehamber is a perfectly round structure
+-almost like a building within a build-
+ing. On the inner walls of the main
+chamber and the outer walls of the
+round core structure are told the story
+of the church at work today in orig-
+Any program source, amplifier, or
+loudspeaker network can be intercon-
+nected with any of the others. Similarly,
+any of the 20 microphone connections
+throughout the pavilion can be fed
+into any one of eight mixer inputs and,
+thus, fed to any area or taped on any
+of the tape machines normally used
+for program sources.
+The emergency public address sys-
+tem automatically ties all systems to-
+gether and adds speakers in areas not
+normally fed with sound -washrooms,
+priests' quarters, offices -when a micro-
+phone button in the manager's office
+is depressed. The relays, which tie all
+the amplifier inputs together, also dis-
+connect all program sources to prevent
+interference with announcements.
+Interconnection of the systems -or
+any of the components thereof -is ac-
+complished through a simple telephone
+cord patch system with earphone moni-
+toring. Low -level microphone circuits
+are all 200 -ohm balanced lines. To pre-
+vent confusion in making connections,
+mixer and tape machine outputs and
+amplifier inputs are 600 -ohm unbal-
+anced lines with zero feed level.
+The five normally programmed sys-
+tems use identical sound sources and
+amplifiers. Ampex Model 351 tape re-
+corders provide the signal and 200 -
+watt McIntosh MI- 200 -AB amplifiers
+provide the power to drive loudspeak-
+ers.
+The chapel sound system employs a
+pulpit microphone, two altar micro-
+phones and an organ pick -up as sources,
+and a 75 -watt McIntosh amplifier.
+Loudspeakers have been selected ac-
+cording to the requirements of the
+various zones in the building.
+As the visitor enters the courtyard
+approaching the pavilion's main en-
+trance, he hears a varied program of
+choral and instrumental music pro-
+jected from two weatherproof Bozak
+CM- 209 -18 sound columns mounted on
+either side of the balcony over the
+entrance. With their wide -angle dis-
+persion in the horizontal plane, the
+Bozak sound columns provide coverage
+for 5,000 people in the court, helping
+make the wait, engendered by the po-
+pularity of the pavilion, more pleasant.
+Once inside the gallery a visitor finds
+himself enveloped with sound, much of
+it specially- recorded at the Pius X
+School of Liturgical Music at Manhat-
+tanville College at the Sacred Heart.
+Actually, only your eyes can identify
+the sound source as a row of 12 hemis-
+pherical speakers mounted every 14
+feet, down the centerline of the ceiling.
+The speakers are a unique adaption of
+Bozak Model B -1000 Bards mounted
+to project toward the ceiling where
+the sound is reflected from a specially -
+developed metal plate to provide an
+omni -directional distribution pattern.
+At the end of the gallery, the visitor
+enters
+a softly -lighted passage.
+walks into a new sound, the beautiful
+simplicity of a Gregorian chant, which
+helps build the atmosphere as he steps
+AUDIO
+APRIL, 1965
+www.americanradiohistory.com
+AmericanRadioHistory.Com
+
+=== Page 2 ===
+GALLERY
+VATICAN EXHIBIT AREA
+FIRST FLOOR
+CHAPEL
+SECOND FLOOR
+PLEXIGLAS
+SCREEN
+from the passage into the presence of
+the Pieta. Then, as the ramp moves
+him to a position directly in front of
+the Pieta, the music gradually becomes
+focused, seeming to emanate from the
+vicinity of the statue.
+To achieve this effect, two Bozak
+Model B -140 speakers were used be-
+cause of their extended low- range. One
+is placed above and behind the visitors
+MIXER M2
+MIXE R# I
+NAIN
+CHANGER
+Fig. 2. Plan view of Vatican Pavilion
+at each end of the viewing platform.
+They are focused so that the sound is
+reflected off the plastic wall which pro-
+tects the Pieta precisely at a point in
+the center. Thus, visitors at either end
+of the platform hear the reflected sound
+from the speaker at the other end of
+the platform, while those directly in
+front of the statue hear the blended
+sound of the two speakers, seemingly
+directly from the Pieta.
+On exiting from the Pieta and en-
+PROJECT
+AND
+SOUND
+BOOTH
+ION
+tering the large main chamber of the
+pavilion, bright, hopeful music lifts
+the spirit of the visitor. It comes from
+two Bozak B -140's mounted above the
+entrance of the chamber so as to take
+advantage of the oval shape of the
+room to reflect sound throughout the
+chamber. Two sound columns, Bozak
+CM200 -10's, augment the sound in the
+(Continued on page 44)
+MIXER OUT
+MONITOR
+AUX
+TAPE MONITOR
+AMPLIFIER MONITOR
+MICROPHONE MIXER INPUTS
+TAPE OUTPUTS
+AMPLIFIER INPUTS
+TAPE MACHINES
+MICROPHONE PATCH PANEL
+M7 EMERGENCY
+M6 CHAPEL
+05 CRYPT
+M4 PUBLIC
+N3 PIETA
+02 GALLERY
+NI COURT
+POWER AMPLIFIERS
+UNIFYING
+CONTROL
+Fig. 3. Functional diagram of sound equipment used in Vatican Pavilion
+FROM MGR.
+COFFICE HIC.
+PREAMPLIFIER
+AUDIO
+APRIL, 1965
+www.americanradiohistory.com
+AmericanRadioHistory.Com

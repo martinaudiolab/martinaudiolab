@@ -1,0 +1,734 @@
+=== Page 1 ===
+—e JeJ/QLz Jouz/...
+
+=== Page 2 ===
+ONE LINE— ONE QUALITY
+There are only three basic Bozak Loudspeakers — the
+Bass, Mid-Range and Treble. Each is designed to cope
+with the special problems in its own range of frequen-
+Cies and, at the same time, to work harmoniously with
+the others in two-way and three-way Speaker Systems.
+They are one line, of one quality; none is ever "out-
+grown" nor becomes obsolete — in fact, they improve
+with age and use. The Bozaks are compatible in their
+physical and acoustical characteristics and, like building
+blocks, combine easily into speaker systems of various
+sizes that differ in realism and power by reason only of
+the number of individual speakers and the size of en-
+closure employed. Any Bozak Speaker System can be
+enlarged at any time by simply adding more Bozaks and
+modifying the Crossover Network. Through Systematic
+Growth, not a penny invested in Bozak equipment need
+ever be lost.
+All Bozaks are direct-radiators: that is, they never em-
+ploy horns. Their velocities of sound propagation are
+equal, rolloffs gradual, levels balanced naturally, and
+tonal qualities similar. In a Bozak Speaker System the
+several ranges overlap broadly and imperceptibly so that
+there is no consciousness of separation of the sound into
+different frequency ranges or in points of origin •on the
+speaker panel.
+The vanishingly-low distortions, phenomenal transient
+response, outstanding balance, high overall efficiency,
+and broad spatial coverage of the Bozaks give them a
+realism and listening ease that assure you sustained sat-
+isfaction ... pleasure that grows through the years with
+The Very Best in Sound.
+HOW IMPORTANT IS EFFICIENCY?
+Actually, efficiency is an extremely important aspect
+of loudspeaker performance. But first we must under-
+stand exactly what the word means, because the engineer
+and the layman have quite different definitions. The en-
+gineer applies the term to the ratio of the output power
+of a speaker to the input at any single frequency; to the
+layman, however, efficiency has come to mean merely
+the relative loudness of the sound from several speaker
+systems being compared at the same input (amplifier-
+gain setting), and the one that sounds loudest is thought
+to be the best "because it has the highest efficiency". This
+lay concept ignores the inti-
+mate and inescapable rela-
+tionship between emciency,
+balance and audio quality;
+two other factors are also
+overlooked; the sensitivity of
+the human ear is greatest in
+the middle frequencies; and,
+unless a definite attempt is
+made to the contrary in de-
+signing a speaker, it too will
+have its greatest efficiency in
+the same range. This mid-range "hump" will be from
+6 to IO db above the level of the bass and treble, and
+what impresses the layman is the loudness of this nar-
+row band of frequencies in the range of maximum hear-
+ing sensitivity.
+Obviously, for good audio quality, the response of a
+loudspeaker must be balanced, or "flat": that is, if you
+are to re-create sound naturally, the relative loudness
+of every audible frequency must be the same from the
+deepest bass to the highest treble. It requires anywhere
+from ten to 100 times the power to make the Iow fre-
+quencies as loud as the middle frequencies, so it is ap-
+parent that balanced sound requires not only bass-power
+from the amplifier but also high bass-efficiency in the
+speaker. The combination of unbalanced sound from
+an uncorrected speaker system, with the high mid-range
+efficiency of the ear, means a great deal of noise per
+but very little audio quality. And if the ampli-
+Watt —
+fier, too, is poor in bass-efficiency, the quality of the
+sound is all the worse. In other words, what the layman
+calls "high efficiency" is, to the engineer, nothing but
+unbalanced mid-range efliciency.
+It is difficult to produce a speaker that can handle the
+low frequencies efficiently and without distortion; it is
+also difficult to keep the middle frequencies in balance
+with the bass. Hence, the usual practice is to just build
+a speaker the easy way and rationalize the resulting
+unbalanced mid-range and loudness into a virtue that
+some call "efficiency."
+But Bozak does it the hard way. The B-199A was de-
+signed, and is built, to have the highest efficiency, clean-
+est response, and finest balance possible in a low-fre-
+quency speaker at the present state of the art. (More in-
+formation on this will be found below). The B-209, the
+only available loudspeaker designed solely and specifi-
+cally for the middle frequencies, is balanced in power
+against the bass foundation of the B-199A. The power
+of the Bozak Treble Speakers, too, is proportioned nat-
+urally to that of the others. Accordingly, in a Bozak
+Speaker System the loudness of the bass and treble in
+relation to the mid-range is far greater than in other
+speaker systems and the same as that in nature. Bring
+the apparent loudness of the Bozak up to the same level
+as the mid-range "hump" in any other system, and the
+full beauty of its robust, true-pitch bass, crystal-clear
+middles, and sweet, natural highs — their relative loud-
+ness "naturalized" by the inherent qualities of the speak-
+ers — will be strikingly evident.
+HOW BIG SHOULD A WOOFER BE?
+Cone-size in Iow-frequency speakers is another point
+usually argued with more heat than light. A loudspeaker
+is merely a highly-refined air pump: the volume of air
+it can move is the product of its frontal area and its
+lateral displacement, and hence a small-diameter cone
+with great displacement will move as much air as a large
+cone with less displacement.
+The small cone is inherently capable of cleaner re-
+sponse, because its lesser mass and inertia enable it to
+follow the abrupt start-and-stop of transients with great
+
+=== Page 3 ===
+Jiu
+faithfulness. The difficulty lies in designing it for great
+movement, to develop power, without introducing distor-
+— but the rewards of success far outweigh the
+tions
+heartaches. Such a low-frequency speaker is the Bozak
+B-199A. Its medium-size 12" cone, with a displacement
+of a full quarter-inch, develops more and far cleaner
+power than even 15" commercial speakers. When in-
+creased power-handling capacity above 20 Watts, and
+extension of the bass range below 40 cycles, are re-
+quired, the B-199A's are used in multiples without loss
+of the desirable qualities inherent in its smaller cone.
+Under Variable-Density Cone and Magnet-Size below
+you will find explanations of how the B-199A attains its
+phenomenal purity of tone without sacrifice of power.
+T E ECONOMICS OF MAGNET-SIZE
+Loudspeaker quality is not always proportional-to the
+size of the magnet. Some magnets are big because they
+have to do double duty, working with both bass and
+treble voice-coils in certain coaxial speakers; others are
+big because size is impressive, or for other reasons. As
+magnet-size increases a point of diminishing returns is
+reached — at which not only does the cost become un-
+reasonable, but efficiency begins to increase more rapidly
+in the middle frequencies than in the bass, and balance
+begins to suffer. Magnet-size alone does not determine
+transient response, either: the proper proportioning of
+the weight of the moving system (cone plus voice-coil)
+with the compliance of the suspension and the charac-
+teristics of the magnetic field, control this factor. Since
+Bozak magnets work with only a single voice-coil, these
+three variables are balanced exactly as required for the
+very highest audio quality and a realistic cost in each
+of the three Bozak Loudspeakers.
+BAFFLED BY BAFFLES?
+Many engineers are, too — even though they should
+know better. Keep it always in mind that the basic
+purpose of a baffle is simply to isolate the waves pro-
+duced by the front of the speaker from those generated
+at the back, and that the design of the baffe can have a
+strong influence on the behavior of Iow-frequency waves.
+Ideally, the response of a bass speaker
+nearly perfect as possible, and the role
+of the bame should be as passive as
+possible, neither adding nor subtract-
+ing anything in the pattern of waves.
+There are many types of "active" baf-
+fles intended to extend or smooth-out
+bass response, but they introduce har-
+monics and often deteriorate or de-
+should
+Stroy any transient response the speaker may possess. No
+"active" baffle should ever be used with the Bozaks.
+The most passive of all baffes is the true infinite
+baffle (a very large wall); close second, and more prac-
+tical in the average home, is the infinite-baffle enclosure
+(a rugged, acoustically-lined, totally-enclosed box of
+adequate size) . Neither of these will affect the phenom-
+enal transient response or outstanding smoothness of
+the B-199A, and both permit use of its full bass range.
+Further, it permits mounting the Bass, Mid-Range and
+Treble Speakers on a single panel in one plane at equal
+distances from the ear, thus eliminating phasing prob-
+lems and simplifying use of B-199A's in multiple. An
+infinite-bame enclosure is simple in design and easy to
+build well, and only an infinite bame will retain in a
+Bozak Speaker System the superb balance and purity
+inherent in the individual speakers.
+D RECT RADIATORS
+All Bozaks are direct-radiators. The fact that they do
+not propagate their sound through horns is a vital fac-
+tor in their tonal quality. Bozak Sound is radiated di-
+rectly from the diaphragms, which gives
+equal velocities of propagation and
+smooth spatial coverage in all ranges, as
+well as an esthetic unity that ties the
+entire audible range together. The mid-
+range and treble in a Bozak Speaker Sys-
+tem are free of the distressing quality
+associated with horn-loaded drivers at
+no matter how loud the
+high levels —
+sound from Bozaks, you suffer no dis-
+comfort: you merely have to talk louder
+to make yourself heard.
+THE VARIABLE-DENSITY CONE,
+originated by Bozak, was developed to achieve the
+smooth response that is characteristic of the B-199A and
+B-209. The special felted-paper pulp is compounded in
+the Bozak plant, with different formulations for the bass
+and mid-range speakers, and the cones are treated for
+maximum hardness at the apex and gradual softening
+toward the edges. This structure gives the cones Iow mass
+and inertia, with high effective stiffness, and prevents
+breakup ("flapping") and the radially-propagated .waves
+that are the primary cause of "peaky" response. Their
+Iow resonance (below 40 cycles) is revealed by the "dead-
+cone" sound of the dull thud when flicked with a fin-
+gernail. In both the B-199A and B-209 the cones act
+virtually as perfect pistons within their respective ranges
+in a three-way system.
+TRANSIENTS WELCOMED
+One of the most severe tests of any loudspeaker is its
+ability to handle transients, those intense, instantaneous
+surges of power that accompany the attack and decay
+of such instruments as the piano and bass drum and
+which give individuality to different instruments with
+similar harmonic characteristics. These vital, evanescent,
+components of sound can find no more gracious host
+than a Bozak Speaker System with infinite baffling. The
+superb transient response of the Bozaks is one of the
+secrets of their outstanding clarity and listening ease.
+J DGE FOR YOURSELF
+When you are comparing
+loudspeakers, remember
+that cursory listening can
+be misleading. Give them
+all a fair hearing. Listen to
+a wide variety of material,
+listen as long and as care-
+fully to each as you can,
+so that you may distinguish
+the "spectacular" from the
+realistic. Trust your own
+ears and stand on your own feet when you make your
+choice. Regardless of the opinions of the "experts", the
+ultimate judge of your music system, and your speakers,
+is yourself — for it is you who must live with the sound.
+
+=== Page 4 ===
+The Bozak Speaker Systems shown here are all formed by various combinations of
+the three basic Bozak Loudspeakers and Crossover Networks described on the
+pages following. They are mounted and wired ready for use, in the infinite-
+baffle enclosures illustrated. The cabinets are of heavy plywood, glued and
+screwed and braced internally to prevent cabinet resonance; heavy lining
+and curtaining with acoustical-damping material eliminate cavity
+resonance. All are available in beautifully finished mahogany,
+THE SUPREME B-310
+Long recognized as The Supreme Accomplishment in
+the Reproduction of Sound, this magnificent Bozak
+four-woofer three-way Speaker System re-creates the
+"biggest" and most complex music with unsurpassed
+realism and listening ease. From a whisper to an
+orchestral crescendo . . .
+from the lowest notes of the
+organ to the shimmering overtones of the triangle
+. the B-310 preserves faithfully the precise dy-
+namics and unique tonal character of every voice and
+instrument with smooth coverage of the entire room.
+walnut or birch veneer, with harmonizing grille cloth of
+woven-plastic material that permits free transmission
+of all audible frequencies. Plans and instructions
+for building all Bozak enclosures are
+available on request.
+THE B-302A GEM In an E-300 Enclosure, the
+minimum recommended for a single Bozak woofer, this
+compact three-way Speaker System delivers a quality of
+sound far above the promise of its size and price. From
+40 cycles to 16,000 its response is clean and balanced .. .
+typically Bozak in its realism and listening ease. Use a pair
+for binaural (two-channel stereophonic) program material,
+or for distributing monaural sound throughout large rooms.
+Equipment
+Complement
+— Four B-199A, one
+Response
+cycles.
+Crossovers — 400 and 2500 cycles.
+Impedance
+— 8 Ohms.
+THE CHARMING B-305 PROVINCIAL
+Authentically styled for period interiors, this acoustical-
+twin of the Contemporary B-305 charms the eye as
+happily as it pleases the ear . . .
+adds a grace note to
+the living room and a pure voice to a fine music system.
+Specifications of the Provincial are the same as of the
+Contemporary (far right), except that it is 40" wide,
+20" deep and 31" high, and weighs 120 pounds.
+power-Rating — 50-60 Watts con-
+tinuous, peaks to 100 Watts.
+Enclosure
+— Infinite Baffle: 36"
+wide, 19" deep, 53" high.
+Weight — 210 pounds.
+*The B-310A is available with two
+Equipment
+Complement
+— one B-207A, one
+Response — 40 to 16,000 cycles.
+Crossovers — 800 and 2500 cycles.
+Impedance
+— 8 Ohms.
+Power Rating — 20 Watts contin-
+uous, peaks to 40 Watts.
+Enclosure
+— E-300 Infinite Baffle:
+Weight — 65 pounds.
+Equipment
+Complement — One B-207A.
+Response — 40 to 16,000 cycles.
+Crossover — 2500 cycles.
+Impedance — 8 Ohms.
+— 15 Watts con-
+Power Rating
+tinuous, peaks to 30 Watts.
+Enclosure — E-300 (see B-302A).
+Weight — 60 pounds.
+
+=== Page 5 ===
+gysüeos
+Structurally, these Speaker Systems differ only in the size and shape of their enclosures
+and in the number of loudspeakers employed: all Bozak Loudspeakers are one line,
+of one quality, identical in the smallest and largest Speaker Systems alike. The
+power-handling capacities, bass ranges and realism of these Speaker Systems
+are detailed in the specifications. These same Systems are available assembled
+and wired on panels, as described on Page 8, for installation in a wall
+or existing infinite-baffe enclosure of adequate rigidity and volume;
+they may also be assembled from components purchased separately.
+From the B-300 to the B-310, there is a Bozak Speaker System
+for any size of listening room and for any amplifier
+power. Each, in its class, is unrivalled for
+realism and listening ease —
+The Very Best in Sound.
+The E-300 Enclosure is styled for
+tasteful interiors with limited space.
+It is also available as a complete
+kit for economical- assembly at
+home with every needed part.
+THE DISTINGUISHED B-400
+For the first time —
+a truly fine Speaker System in a
+lowboy cabinet! The fourteen Bozak Loudspeakers in this
+four-woofer, three-way System re-create the mass and
+impact of a full orchestra, the most delicate details of a
+single instrument, with a realism approaching the original
+performance. The restrained elegance of its styling makes
+the B-400 "at-home" in contemporary and traditional
+interiors alike . . .
+and only the Bozak B-31() rivals the
+"on-stage" quality of its magnificent room-wide sound!
+Equipment
+Complement
+— Four B-199A, two
+Response
+cycles.
+Crossovers
+— 400 and 2500 cycles.
+Impedance — 8 Ohms.
+Power Rating — 50-60 Watts con-
+tinuous, peaks to 100 Watts.
+Enclosure
+Infinite Baffle:
+wide, 21" deep, 341/2" high.
+weight — 220 pounds.
+THE ELEGANT 3-305 CONTEMPORARY
+When the listening room will not accommodate one of the
+larger Bozaks, this smartly-styled two-woofer three-way
+System will bring sustained satisfaction to the most critical
+music-lover. B-305 sound is clean and full throughout the
+crystal-clear middles balanced
+entire audible spectrum —
+naturally against a robust, true-pitch bass and sweet, non-
+metallic highs, with a wide-angle listening area of 1200.
+THE LITTLE GIANT B-300 With a B-207A
+two-way coaxial in the E-300 Enclosure, this is the smallest
+Speaker System capable of delivering sound worthy of the
+Bozak name. An opening is pre-cut for the B-209, closed
+with a removable wood panel, for easy conversion to a
+B-302A System for maximum precision in the mid-range.
+Equipment
+Complement
+— Two B-207A, one
+Response
+Crossovers — 800 and 2500 cycles.
+Impedance —
+16 Ohms.
+power Rating — 30 Watts contin-
+uous, peaks to 60 watts.
+— Infinite Baffle; 361/2"
+Enclosure
+Weight
+— 110 pounds.
+
+=== Page 6 ===
+These Loudspeakers and Crossover Networks, are the "building blocks"
+from which are assembled all Bozak Speaker Systems. They are one line of
+one quality, and each is designed not only to dd the best possible job in its
+own field but also to work perfectly in concert with its team-mates. All Bozaks
+are inherently matched in level and tonal quality, and combine without level-
+LOUDSPEAKERS
+ing devices, tuning of the enclosure, or problems of phasing, into Speaker
+Systems with power-handling capacities from 15 Watts up. By merely adding
+more Bozaks and modifying the Network, any Bozak System can be increased
+in realism and power at any time; and as it grows, it remains always in
+balance and retains the listening ease that is the earmark of Bozak Sound.
+BOZAK B-199A BASS
+for use in Bozak two-way and three-way systems
+The clean, smooth, powerful Iow-frequency re-
+sponse of this unique 12-inch loudspeaker is un-
+equalled by that of any other woofer available
+today, regardless of size. The required infinite-
+baffe mounting retains its superb transient response
+and freedom from peaking, and provides the robust,
+true-pitch, enveloping bass foundation for the bal-
+anced structure of Bozak Sound. The remarkable
+performance of the B-199A is the result of the
+very Iow mass of its variable-density cone .
+overhanging voice-coil .
+. rubberized-cloth edge-
+suspension .
+powerful Alnico-V magnet .
+rugged cast-aluminum frame . . . correct resolution
+of the area, mass and displacement of the cone in
+relation to the built-in damping. In efficiency and
+purity of tone the B-199A exceeds even the largest
+commercial woofers
+and where even greater
+bass-range, power-handling capacity and realism
+are required, they are used in multiples without
+loss of the qualities inherent in the individual units.
+MULTIPLE USE OF B-199A
+NO. Of Minimum Encl. Minimum
+B-199A's Volume
+5 cu ft
+8 cu ft
+16 Cu ft
+Bass
+40 cps
+35 cps
+28 CPS
+Power
+Capacity
+15 Watts
+30 Watts
+50-60 Watts
+BOZAK B-209 MID-RANGE
+for use in Bozak three-way systems
+The intelligibility of speech and individuality of
+musical instruments depend on the clarity of the
+mid-range. Design features of the B-209, found
+in no other loudspeaker, give it an unrivalled
+ability to re-create the most massive music with
+such precision that every instrument and tone
+retains the ear-marks of its personality. The spe-
+Cial structural features and felted-paper pulp of
+the variable-density diaphragm .
+rubberized-
+cloth edge suspension . . .
+foam-rubber abutment
+under the dome . . .
+balance between the char-
+acteristics of the magnetic field
+and other variables .
+. all
+combine for critical damping
+and superb transient response
+that retain the fullest subtlety
+of detail of all musical sounds.
+Its level and tonal quality
+match that of the other Bozaks,
+and its presence in a speaker
+system is betrayed by only
+the "transparency" and clarity
+of the middle frequencies.
+Response — 200 to 3500 cycles.
+Crossoverst —400 (or 800) and 2500 cycles.
+Impedance — 8- and 16-0hm Models.
+Power Rating—For use in 50-Watt Systems.
+Resonance — None Acoustically.
+Voice Coil — Ribbon wire on 11/2" Aluminum Form.
+— 1 h -lb. Alnico-V Magnet.
+Field
+Weight — 61/2 pounds net.
+Dimensions — 61/2" OD, 31/2" deep.
+Mounting — In woofer cavity or in
+BOZAK B-200X TREBLE
+for use in Bozak two-way and three-way systems
+The direct-radiating paper-and-
+dural cones Of this dual-unit
+high-frequency speaker give it a
+sweet, natural musical quality
+that harmonizes perfectly with
+the other Bozaks, and its angled
+mounting extends the smooth
+spatial coverage to a full 1200.
+Even with center-wall placement
+of a Bozak Speaker System the entire room can
+enjoy full-range realism. The exclusive patented*
+rubber damping affords smooth, natural frequency
+response without the "peaking" and metallic
+harshness associated with so many "high-fidelity"
+systems. Both power-handling capacity and spa-
+tial coverage are increased by use of the B-200X
+in multiples and arrays such as the B-200XA.
+Response — 2000 to 16,000 cycles.
+Horizontal Coverage
+Impedance— 8 Ohms (two 16-0hm Sections in
+parallel).
+Power Rating — For 15-Watt Systems. • •
+Field — Two 8-ounce Alnico-V Magnets.
+Weight — 2% pounds net.
+Dimensions —61/2" wide, 31/4 " high, 21/2" deep.
+Mounting — Coaxially on B-199A, or in separate cavity.
+Response — See Table above; 4500-cycle top
+in all cases.
+Impedance — 8 Ohms; 16-Ohm on special order.
+Power Rating — See Table above.
+Resonance — Below 40 cycles in free air.
+Voice Coil — Ribbon wire on 1
+Aluminum Form.
+Field — 1 1/2 -pound Alnico-V Magnet.
+Weight — 8 pounds net.
+Dimensions — 121/2" OD, 57/8" deep.
+Mounting
+— 1 1 Diameter Cutout.
+Enclosure — Infinite Bane, lined acoustically an
+cross-braced. see Table above' for volumes.
+1 .cu-ft lined enclosure;
+51/2 -diameter Cutout.
+• —US Patent
+— Use in multiples for greater power and realism.
+t — Recommended values.
+BOZAK
+TWEETER SYSTEM
+Specifications
+Dimensions
+This handsome, discrete cabinet mounting of the
+B-200XA permits addition of the remarkable
+Tweeter Array to existing woofer enclosures when
+you desire the warmth, natural musical values,
+and broad spatial coverage that can be found in
+no other high-frequency speaker. In walnut, ma-
+hogany or birch veneer with harmonizing grille.
+— See B-200XA for electrical and acoustical details.
+
+=== Page 7 ===
+BOZAK B-207A COAXIAL
+a complete two-way system in itself —
+a basic component of the finest three-way systems
+Here, in a single compact unit fitting over standard cutouts for
+12" and 15" speakers, one Bass and two Treble Speakers on
+a cast-aluminum frame form a complete two-way wide-range
+Speaker System with all the features of Bozak Design and ear-
+marks of Bozak Sound. A vital factor in the performance of
+the B-207A is the acoustical slot between the tweeters (a fea-
+ture found in no other speaker), which disperses widely the
+upper-middle frequencies from the woofer. With infinite-baffe
+mounting and a fine 20-Watt amplifier, it is ready to reveal
+the full beauty of modern wide-range, Iow-distortion program
+material. Bozak power, precision and balance throughout the
+entire audible range assure you lasting listening pleasure —
+and, at the same time, provide a basis for Systematic Growth
+into larger Bozak Systems. Add an N-10102 Network and a
+Bozak B-209 Mid-Range —
+with, if you wish, more B-207A's
+— thereby increasing the power and realism of your Speakers.
+Response—40 to 16,000 cycles;
+extended downward by use
+in multiples.
+I m pedance
+— 8 Ohms.
+Power Rating
+— 15 Watts con-
+tinuous, peaks to 30 Watts.
+Dimensions—OD 15" , depth 7".
+Bane Opening
+— Fits standard
+cutouts for 12" and 15"
+Speakers.
+Weight
+— 13 pounds.
+Enclosure — Infinite Bame; min-
+imum 5 cubic feet, optimum
+9 cubic feet. See Table un-
+der B.199A.
+BOZAK
+TWEETER ARRAY
+for use in Bozak 50-Watt
+three-way systems.
+No other high-frequency speaker of any type equals the
+B-200XA in true musical values, smoothness of coverage
+throughout the entire room, and warmth that makes listening
+a continuing pleasure at even the highest levels of volume.
+Here, truly, is tomorow's tweeter! Four B-200X Dual Tweeters,
+mounted on a sturdy cast-aluminum frame to form a sector
+of a sphere, distribute sweet, natural sound over a full 1800
+horizontally and with the widest vertical dispersion, with a
+balance and tonal quality completely compatible with the
+other Bozaks. It is available in an enclosure as the B-100.
+Response
+Horizontal Coverage
+Impedance — 8 Ohms.
+Power Rating — For use in 50-Watt Systems.
+Field
+— Eight 8-ounce Alnico-V Magnets.
+Weight — 1 11/4 pounds.
+Dimensions
+Mounting — Outside woofer cavity.
+BOZAK N-25 CONDENSER BANK
+Added to the this acces-
+sory gives the 8-0hm Crossovers
+at 400 and 2500 cycles needed
+BOZAK CROSSOVER NETWORKS
+These are all-electric devices, built ruggedly and honestly, that separate
+the audio spectrum into three ranges and distribute them to the proper
+speakers in a Bozak three-way System. Unlike conventional speaker
+systems, the Bozaks overlap the adjacent ranges broadly, so there is no
+sense of "disembodiment" of instruments. The "slow" 6-db-per-octave
+Bozak Networks are inherently free of transient distortion ("ringing").
+BOZAK N-10102
+CONVERTIBLE CROSSOVER NETWORK
+This unit is engineered for easy
+conversion to facilitate Systematic
+Growth of a Bozak Speaker Sys-
+tem from a B-302A into a B-305
+by a simple change of taps, and
+the addition of the N-25 Condenser
+Bank. The available characteristics
+are: For the B-302, 8-0hm Cross-
+overs at 800 and 2500 cycles; for
+the B-305, 16-0hm Crossovers at
+B-310A and B-400, 8-0hm Cross-
+overs at 400 and 2500. Complete
+instructions are given in the special
+illustrated Bulletin upon request.
+— 8" wide, 6" deep,
+Dimensions
+Weight — 5 pounds.
+BOZAK N-103
+CROSSOVER NETWORK
+16 Ohms
+— 6 db per octave, 400 and
+2500 cycles. FOR B-305 SYSTEMS.
+For the luxury of the subtle en-
+hancement of the mid-range by a
+400-cycle crossover in the B-305.
+— 8" wide, 8" deep,
+Dimensions
+Weight — 6 pounds.
+BOZAK N-104
+CROSSOVER NETWORK
+8 Ohms
+— 6 db per octave, 400 and
+2500 cycles. FOR B-310, B-310A and
+B-400 SYSTEMS.
+When the growth capabilities of the
+are not required: ready-
+to-use with a four-woofer three-
+way Bozak Speaker System.
+— 8" wide, 8" deep,
+Dimensions
+Weight — 6 pounds.
+
+=== Page 8 ===
+SYSTEMATIC GROWTH WITH
+The goal of everyone who has learned to appreciate the Bozaks is a B-310 or B-40(V—
+finest of the Bozak Speaker Systems, unrivalled by any others. Bozak alone, with a ca-
+pacity for Systematic Growth with compatible loudspeakers of uniform quality, enables
+you to achieve your goal by easy stages without the penalty of •scrapping "outgrown"
+speakers and networks. You can start modestly with wide-range two-way B-207A:
+then, by adding "one-line, one quality" Bozaks and modifying the crossover network,
+increase the power and realism of your speaker system step-by-step until you achieve
+The Supreme Accomplishment in The Reproduction of Sound — one of the magnificent
+four-woofer, 50-60 Watt giants of the Bozak family. Since the enclosure is an infinite
+baffle, it can be built for the largest system you expect ultimately to have, with a remov-
+able back and unused speaker-openings closed with removable panels: thus only a
+screwdriver, pliers and soldering iron are needed for enlargement of the system and
+there will be no problem of "tuning" the cavity or carpentry. The pictures at the right
+show graphically the simple process of Systematic Growth with Bozak Loudspeakers.
+23" wide,
+21 pounds
+high, 3/4" thick
+32 pounds
+wide,
+98 pounds
+thick
+wide, 24" high, 3/4" thick
+45 pounds
+31" wide, 47" high,
+thick, 93 pounds
+All Bozak Products are Designed and Manufac-
+tured by The R. T. Bozak Manufacturing Company
+All statements about the quality and performance
+of the Bozak Loudspeakers and Speaker Systems
+are predicated on their being mounted in a rigid,
+resonance-free infinite baffe enclosure of ade-
+quate size and rigidity, powered by associated
+equipment of the highest quality, and used with
+true wide-range, Iow-distortion program material.
+PANEL-MOUNTED BOZAK SPEAKER SYSTEMS
+All Bozak Speaker Systems are available on heavy plywood
+panels, completely wired with Crossover Networks and ready
+for installation in a wall, an existing suitable infinite-baffle
+enclosure, or an enclosure you may build yourself. Their elec-
+trical and acoustical characteristics are the same as those of
+cabinet-mounted systems described elsewhere in this catalog.
+SOLD BY
+THE
+Printed in U.S.A.
+All Bozak products, provided they are registered
+with Bozak by the original purchaser, within' ten
+days and by means of the Registration Card supplied,
+CtnRuh{
+are guaranteed for one year against failure due to
+defects of materials and/or craftsmanship. Be sure to
+fill out and mail your Registration Card promptly.
+BOZAK SALES COMPANY
+BOX 1166 • DARIEN • CONNECTICUT
+EXPORTS: ELECTRONICS MANUFACTURERS'
+EXPORT COMPANY, PLAINVIEW. NEW YORK

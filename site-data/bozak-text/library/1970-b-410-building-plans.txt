@@ -1,0 +1,385 @@
+=== Page 1 ===
+BOZAK B-410 Concert Grand
+Loudspeaker Enclosure
+The Bozak Concert Grand has long been recognized as the finest instru-
+ment available for the reproduction of music in the home.
+Yet, a person with moderate skills and access to a modest assortment of
+woodworking tools can build the Model B-410 enclosure for the Concert
+Grand from these plans in a surprisingly short while for only the cost of
+the materials used.
+Then, thanks to Bozak's unique speaker "growth" plan, he can begin im-
+mediately enjoying Bozak quality reproduction — all at a total cost lower
+than that of many "bookshelf" speaker systems.
+From time to time, as the size of his listening room, his appreciation for
+reproduction quality and his budget grow, he can add component speakers
+in logical sequence until he finally achieves the finest of all loudspeaker
+systems — Bozak's Concert Grand.
+CONSTRUCTION HINTS
+I.'SKILLS REQUIRED. In presenting •these plans, Bozak assumes
+that the user has at least a fundamental knowledge and will be
+able to interpret the plans without detailed step-by-step instruction.
+2. TOOLS REQUIRED. Certain basic power woodworking tools
+are necessary to successfully complete this project. They are a
+power saw, an electric drill, a router or saber saw, cabinet clamps
+and a dado blade for the power saw.
+3. MAKE A DRY RUN. Before making the final assembly and
+gluing the parts together, assemble them "dry" to be certain they
+fit. Then disassemble an&reassemble with glue. In gluing, you
+must-work rapidly since thencommended glues begin setting up
+almost immediately they are applied.
+4. LUMBER. Exposed surfaces — top, sides, door frames and
+base —should be of %-inch Flakecore or plywood to which is
+veneered the surface wood of your choice. Flakecore is a com-
+pacted wood product which is superior to both plywood and solid
+lumber in its physical and acoustical characteristics. Where
+Flakecore or similar materials are not available, plywood will be
+satisfactory.
+For the bottom, back and speaker panels, no surface veneer is
+necessary.
+All braces, stiffeners and cleats may be made from solid lumber.
+5. ABOUT GLUE. Most modern glues have excellent holding pow-
+er, but some of them may cause a stain on the wood. At the Bozak
+factory a urea formaldehyde base glue is used. This Is a two-part
+glue which must be mixed immediately before using. Polyvinyl-
+based glues are also satisfactory, although they are not com-
+pletely waterproof. Gluing should be done in a room which can
+be kept warm and dry at least over night.
+6. ACOUSTICAL LINING. It is extremely important that the en-
+closure be lined to damp out cavity resonance and to absorb
+excess sound energy. Top, bottom, back and sides are lined
+and, in addition, a free hanging curtain is suspended from top to
+bottom just behind the speakers. Bozak uses and recommends
+11/2-inch Tufflex Cellu-Down manufactured by Wood Conversion
+Products Company. If Tufflex is not available, a low-density
+(h-pound-per-cubic-foot) glass fiber material may be used.
+7. CUT OUT ALL SPEAKER HOLES. Even though you do not
+intend to install a full complement of component speakers im-
+mediately, be sure to cut out all of the speaker holes. Cover those
+you do not use with pieces of wood which can be easily removed
+when you install additional speakers in the future.
+8. FASTENING. All joints except the back, which should be re-
+movable, should be glued. All corner cleats should be glued and
+screwed. Allow to dry in a warm room overnight before the
+clamps are removed. In addition to glue, screws are used in
+certain places, as indicated in the hardware list.
+9. GRILLE CLOTH. The grille cloth should be of a light silken
+material chosen to complement your room decor and the finish
+you select for your speaker enclosure. Similarly, the metal over-
+lay grille, if you choose to use one, is a matter for your choice.
+Be sure to paint the outer speaker panel black so that it will not
+be visible through the cloth.
+IO. FINISHING. Carefully sand all surfaces, removing all traces
+of glue, scratches and so on. Deep scratches and dents may be
+raised by wetting the affected area and then applying a hot
+spatula.
+A finish closely resembling the Bozak oiled walnut factory applied
+finish can easily be obtained by using the cabinet finishing kit
+available from Bozak. This kit is designed to give professional
+results using the techniques of the home workshop.
+A Word of Caution: We must alert you to use extreme care in
+sanding your cabinet in preparation for finishing. Hardwood
+veneers on modern prefabricated panels are extremely thin. Use
+fine sandpapers, care and patience. You cannot hurry the finish-
+ing process.
+
+=== Page 2 ===
+•PARTS REQUIRED
+For reference throughout these instructions, parts will be lettered
+as follows:
+A / Top
+B / Side, Left
+C / Side, Right
+D / Base Sides
+E [Base, Front/Back
+F / Base Corner Brace Blocks
+G / Door Stile, Center
+H / Door Stile, Sides
+I / Door Stile, Top/Bottom
+J / Speaker Panel, Inner
+K / Speaker Panel, Outer
+L / Back Panel
+M/ Bottom
+N / Grille Cloth Frame
+O / Stiffener, Side
+P / Stiffener, Top/ Bottom
+Q / Brace, Front-to-Back
+R / Brace, Side-to-Side
+S / Cleats, Corner
+T / Cleats, Back Retaining, Top/Bottom
+U / Cleats, Back Retaining, Side
+V / Spacers, Wooden Strip
+W/ Retainer, Grille Frame
+X / Plastic Mid-Range Domes (from Bozak)
+HARDWARE REQUIRED
+WOOD SCREWS
+— For speaker panel sub-assembly
+For front-to-back brace to speaker panel
+For side-to-side brace
+For back to cabinet
+Total
+— For base corner brace blocks
+For front-to-back brace sub-assembly
+For front-to-back brace to cabinet back
+Total
+#8 — For back retaining cleats to
+cabinet sides, top & bottom
+For cabinet corner cleats
+For stiffeners
+For base to cabinet
+For mid-range and bass speaker mounting
+For crossover network to cabinet bottom
+Total
+#8 — For speaker panel to center door stile
+For grille assembly retainers
+ASSEMBLY PROCEDURE
+1. Cut out all parts in accordance with the dimensioned draw-
+ings. Letter parts in accordance with the parts list for easy
+identification.
+2. Make all sub-assemblies — speaker panel, grille, door, front-
+to-back brace and base.
+3. BE SURE TO MAKE A "DRY-RUN" ASSEMBLY BEFORE
+MAKING THE FINAL GLUED ASSEMBLY.
+4. Prepare working area by padding with old carpet and news-
+papers to protect veneered and finished surfaces.
+5. To top, bottom and sides attach back retaining cleats. These
+should be set in %-inch from the rear edge, and centered length-
+wise on the sides. They should be glued and screwed in place.
+6. Assemble top, sides, bottom and speaker panel into a box-like
+enclosure. In addition to gluing, screw the four corner cleats in
+place as shown, using a carpenter's square. Check for square-
+ness and allow to dry.
+7. Insert stiffeners flat against top, bottom and sides with their
+forward edges against the speaker panel. They should be both
+glued and screwed in place.
+8. Attach door assembly. Glue all joints, but screw only through
+back of speaker panel into center door stile. Attach base to
+cabinet, using both glue and screws.
+9. Sand out scratches and excess glue spots.
+IO. Finish base and cabinet and allow to dry.
+11. With cabinet on its back, slide grille assemblies up between
+speaker panel and door assembly. Hold in place with retainers
+through which screws are angled into the speaker panel.
+12. Mount your initial söeaker complement. Screw squares of
+% -inch plywood over unused speaker cutouts. Wire speaker
+complement and crossover network. Place plastic isolating domes
+over mid-range speakers.
+13. Line top, sides, bottom and back with Celludown or fiberglass
+sound absorbent, attaching it with lh-inch staples inserted at ran-
+dom, the fewer staples, the better. In cutting pads, be generous;
+no harm is done by overlapping at the corners. A flap will have
+to be cut in the bottom pad to allow for the crossover network.
+14. Hang a curtain of sound absorbent material the full width and
+height of the enclosure just behind the speakers. This curtain
+should be stapled to the top, but allowed to hang freely.
+15. Punch a hole through the sound absorbent blanket on back
+and lead the wires from the network through the slot in the center
+of the back.
+16. Screw back to cabinet. Do not glue.
+17. Solder network leads to terminal board and screw terminal
+board to cabinet back.
+18. Connect to the appropriate terminals of your amplifier.
+SHEET METAL SCREWS
+3/4" #8 — For treble speakers
+1/2" #6 — For plastic mid-range domes
+For terminal board
+DECORATIVE KEYHOLE PLATES and NAILS
+
+=== Page 3 ===
+-Z DEEP TYP
+TOP
+I REQ
+SIDE. LH SHOWN
+B 1 LH REQ
+C I RH REQ.
+BACK PANEL
+I REQ.
+GRAIN
+X DEEP
+FIVE
+DIAM HOLES CSK
+CENTERS,
+BOTTOM
+I REQ.
+— FROM EDGE
+SIX DIAM HOLES CSK
+ON 6 — CENTERS,
+FROM EDGE
+k X I SLOT
+A x DEEP
+5 TYP
+TYP
+SIDE STIFFENER
+2 REQ.
+TOP /.BOTTOM STIFFENER
+2 REQ.
+
+=== Page 4 ===
+DOOR STILE,
+CENTER
+I REQ.
+DOOR STILE.
+CENTER ASSY
+1 REQ.
+DOOR STILE,
+SIDE
+2 REQ.
+7 DIA
+2 HOLES
+——4 HOLES NO-22 DR
+ON DIA TYP
+II DIA
+HOLES
+OUTER SPEAKER PANEL
+I REQ.
+2 HOLES
+4 HOLES NO.22
+ON 6" DIA TYP
+12 1 DIA
+4 HOLES
+INNER SPEAKER PANEL
+• I REQ.
+I TYP
+I Typ
+TY p
+DEEP
+DOOR STILE, CENTER
+DOOR STILE
+TOP / BOTTOM
+4 REQ.
+STRIP
+SCREW
+AND GLUE
+OUTER SPEAKER PANEL K
+INNER SPEAKER PANEL
+SPEAKER MOUNTING PANEL
+SUB - ASSEMBLY
+1 REQ.
+DOOR FRAME ASSEMBLY
+3 x DEEP
+
+=== Page 5 ===
+SPACER
+4 REQ.
+WOOO STRIP
+l" x— TYP
+X DEEP TYP
+GRILLE CLOTH
+2 REQ.
+NOTE:
+STAIN BEFORE APPLYING
+GRILLE CLOTH.
+TYP
+— TYP
+SECTION A-A
+WOODEN SPACER
+GRILLE CLOTH
+(GATHER AND STAPLE)
+METAL GRILLE
+
+=== Page 6 ===
+STIFFENERS
+SIDE - TO - SIDE BRACE R
+SCREW
+SPEAKER PANEL
+SECTION B-B
+GRILLE CLOTH
+WOODEN SPACER
+SCREW
+4 HOLES
+PINE
+X PLASTIC DOME
+INSULATION
+SIDE-TO -SIDE
+BRACE
+FRONT-TO-
+BACK BRACE
+WIRE GRILLE
+GRILLE FRAME
+RETAINER
+SIDE-TO-SIDE TIE BRACE
+CORNER CLEATS
+x x 14. 'REQ.
+BACK RETAINING CLEATS.
+TOP / BOTTOM
+, 2 REQ.
+BACK RETAINING CLEATS. SIDE
+X 2 REQ.
+GRILLE FRAME RETAINER
+REQ .
+—X— X t4z.
+ASSEMBLY
+4 HOLES
+CSK FOR 9 FLAT HD SCR
+FAR SIDE
+BASE ASSEMBLY
+TYP
+BASE SIDE
+2 REQ.
+2 REO.
+BASE CORNER BRACE BLOCKS
+X X 3}. 4 REQ.
+(GLUE AND SCREW)
+GRAIN
+TO'BACK
+REQ.
+I REF
+OIA 2 HOLES
+CSK FOR X 1
+TIE BRACE
+X 4 CENTERED
+Q FRONT-
+FLAT
+HO SCR
+FRONT / BACK
+2 REQ.
+BASE
+
+=== Page 7 ===
+BOZAK'S UNIQUE "SPEAKER GROWTH" PLAN
+Lets you begin enjoying Bozak quality sound the minute you
+complete your Concert Grand enclosure.
+Then lets you add speakers in logical steps until you have
+the full Concert Grand.
+Such a system of speaker "growth" is possible only because
+of the absolute uniformity of quality found in Bozak compo-
+nent speakers. so well matched are all Bozak speakers that
+special selection and balancing are completely eliminated.
+Starting at any stage you choose, you simply add additional
+speakers in the same way an orchestra leader adds instru-
+ments to increase the depth and power of a symphony. Wire
+in accordance with the schematic diagrams.
+Stage 2
+Add:
+B.200Y Treble Pair
+Stage 4
+Add:
+Midrange
+2 B.200Y Treble Pair
+makl
+Stage 1
+Required:
+B.200Y Treble Pair
+N4 Condenser
+Stage 3
+Add:
+Midrange
+N.10102A Three-Way
+Crossover Network
+Delete:
+N4 Condenser
+stage 5
+Add:
+2 B.199A Bass
+N.25 Condenser Bank
+. in series on
+Midrange
+to amplifier
+to amplifier
+CSohm)
+to amplifier
+designed by The R. T. BOZAK Manufacturing
+to amotifier
+t Ohm'
+Darien, Connecticut 06820
+@Registered
+Printed in U.S.A.

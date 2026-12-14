@@ -1,0 +1,165 @@
+=== Page 1 ===
+MODEL CM-109-23 for INDOOR service
+MODEL CM-109-23Wfor OUTDOOR service
+for Bi-amplifier operation
+using low-level electronic crossover
+THREE-WAY
+ULTRA-HIGH-QUALITY,
+EXTRA-HEAVY-DUTY
+COLUMNAR SPEAKER SYSTEM
+FOR THE PERFORMING ARTS
+The CM-109-23W is a most advanced loudspeaker
+system designed for the performing arts. The im-
+pact and realistic presence of live sound, com-
+pletely free of the painful effects and coloration of
+high intensity horns, make it ideal for any applica-
+tion requiring high sound levels.
+This superior performance is the result of advanced
+design and manufacture, incorporating both a
+three-way system and provisions for bi-amplifica-
+tion. Bi-amplifier operation results in lower inter-
+modulation distortion and increased power con-
+version efficiency. The drivers in each range of the
+3-way system radiate as essentially rigid discs of
+size proportioned for broadest spatial coverage,
+freedom from peaks and, above all, outstanding
+transient response.
+It is the most efficient of all the Bozak line-array
+systems and has the highest power handling ca-
+pacity, capable of producing effortless program
+peaks of 129 dB without hazard to the loudspeaker
+system.
+Highest professional playback quality
+Highest power handling capacity
+Broad frequency response
+Full bass
+Broad high frequency dispersion
+Outstanding transient response
+Peak-free response
+Three-way system
+Tri-line array
+Completely waterproof drivers
+The frequency range of the system is 30 Hz to 16
+kHz with a power band width of 65 Hz to 13 kHz.
+Its peak-free response virtually eliminates multiple
+reflection patterns thereby affording the highest
+loop gain without the need for room equalizing or
+feedback stabilizing schemes.
+The CM-109-23W is a three line, three-way loud-
+speaker system with 6-dB-per-octave crossover at
+800 Hz and 2500 Hz. It must be used in a bi-amp
+system in conjunction with a low-level electronic
+crossover.
+There are six 8-inch drivers in a 91/4-cubic-foot
+enclosure to assure full bass. The effective radiat-
+ing power is that of two 15" bass drivers. The
+midrange section is made up of nine 41/4-inch and
+the treble section comprises eight 2-inch drivers.
+There is a built-in high-level LC network for cross-
+over between the midrange and treble lines. Two
+power amplifiers of equal power are required. One
+feeds the bass section while the other feeds the
+midrange and treble sections.
+
+=== Page 2 ===
+Frequency Range
+Power Bandwidth .
+Crossovers
+Sound-Pressure Level
+Nominal Impedance
+Power-Handling Capacity
+Horizontal Polar .
+Vertical Polar .
+Drivers
+Enclosure
+Dimensions
+Finish
+Shipping Weight
+SPECIFICATIONS
+. 30 to 16k Hz
+65 to 13k Hz
+126 dB at 150 Watts, 4 Ft on-axis reference
+8 Ohms
+Output of two 150-Watt RMS amplifiers
+in conjunction with CMA-13 Crossover
+900 at 5 kHz
+300 at 5 kHz
+100% waterproof
+%-inch plywood
+Marine plywood
+Beige enamel standard
+250 pounds
+ARCHITECTS' AND ENGINEERS' SPECIFICATIONS
+Indoor Service — Model CM-209-23
+Outdoor Service — Model CM-109-23W
+The loudspeaker shall be a three-way, three-line Colum-
+The loudspeaker shall be a three-way, three-I ine Colum-
+nar loudspeaker system. The bass array shall comprise
+nar loudspeaker system. The bass array shall comprise
+six 8-inch drivers mounted over an inverse-tapered slot.
+six 8-inch drivers mounted over an inverse-tapered slot.
+The midrange section shall comprise nine 41/2-inch
+The midrange section shall comprise nine 4th-inch
+drivers, and the treble section shall have eight 2-inch
+drivers, and the treble section shall have eight 2-inch
+drivers. Both midrange and treble drivers shall be
+drivers. Both midrange and treble drivers shall be
+mounted over inverse-tapered slots. Each section shall
+mounted over inverse-tapered slots. Each section shall
+be series-parallel wired. The gap flux density of all
+be series-parallel wired. The gap flux density of all
+drivers in all of the sections shall be 14,000 Gauss. The
+drivers in all of the sections shall be 14,000 Gauss. The
+diaphragms of all of the drivers shall be totally non-
+diaphragms of all of the drivers shall be totally non-
+hygroscopic. They shall be made of anodized aluminum
+hygroscopic. They shall be made of anodized aluminum
+with neoprene-rubber surface damping.
+with neoprene-rubber surface damping.
+The system shall be wired for Bi-amplifier operation
+The system shall be wired for Bi-amplifier operation
+between the bass and midrange sections. There shall be
+between the bass and midrange sections. There shall be
+a high-level LC crossover between the midrange and
+a high-level LC crossover between the midrange and
+treble sections.
+treble sections.
+The frequency range Of the speaker system shall be
+The frequency range of the speaker system shall be
+30 Hz to 16 kHz. The power bandwidth shall be flat
+30 Hz to 16 kHz. The power bandwidth shall be flat
+within ± 5 dB, 65 Hz to 13 kHz. The horizontal polar
+within ± 5 dB, 65 Hz to 13 kHz. The horizontal polar
+pattern at all frequencies 5 kHz or lower shall not
+pattern at all frequencies 5 kHz or lower shall not
+deviate more than ± 3 dB from mean over an angle Of
+deviate more than ± 3 dB from mean over an angle of
+900. The vertical polar shall be 300. The system must be
+900. The vertical polar shall be 300. The system must be
+completely free of any buzzes or rattles with program at
+completely free of any buzzes or rattles with program at
+full rated power.
+full rated power.
+The loudspeaker shall be capable of delivering a
+The loudspeaker shall be capable of delivering a
+981-dB SPL at 100 feet on-axis when driven by two
+98 -dB SPL at 100 feet on-axis when driven by two
+150-Watt amplifiers in conjunction with a CMA-13 elec-
+150-Watt amplifiers in conjunction with a CMA-13 elec-
+tronic crossover.
+tronic crossover.
+The enclosure shall be made of %-inch plywood,
+The enclosure shall be made of 3/4-inch Marine ply-
+epoxy-glued. The interior shall be lined with a density
+wood, boat-hull grade, epoxy-glued. The interior shall be
+of h-lb.-per-cubic-foot fiberglass.
+lined with a density of 1/2-lb.-per-cubic-foot fiberglass.
+The dimensions of the enclosure shall be 57" x 223/4"
+The dimensions of the enclosure shall be 57" x 22%"
+x 15%". The loudspeaker shall be Bozak Model CM-
+The loudspeaker shall be Bozak Model CM-109-23.
+R. T. BOZAK MANUFACTURING CO.
+Designed and Manufactured by THE
+587 Connecticut Avenue, South Norwalk,
+Printed in U.S.A.
+REVISED JULY 1972

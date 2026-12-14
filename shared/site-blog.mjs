@@ -82,6 +82,14 @@ export function applyPostBar(html) {
  * @param {object} content        normalized site content
  * @param {Object<string,string>} indexByFolder  section folder -> that section page's HTML (missing sections are skipped)
  */
+// A blog page with no posts yet ("No posts yet. Check back soon.") is kept out of search engines: Google reports an
+// empty page as a "soft 404". The tag goes as soon as a post is listed (the build runs on every publish).
+const NOINDEX = '<meta name="robots" content="noindex">';
+export function markEmptyPage(html, empty) {
+  const without = html.split(NOINDEX).join("");
+  return empty ? without.replace("</head>", () => NOINDEX + "</head>") : without;
+}
+
 export function renderBlogHub(content, indexByFolder) {
   const posts = [];
   SECTIONS.forEach((section, order) => {
@@ -112,7 +120,7 @@ export function renderBlogHub(content, indexByFolder) {
     active: BLOG_HUB.href,
     bodyClass: "home",
     beforeMain: blogHeroHtml(content, "all", BLOG_HUB.name),
-    head: blogHeroPreload(content, "all"),
+    head: blogHeroPreload(content, "all") + (cards.length ? "" : NOINDEX),
     scripts: '<script src="' + jsUrl("hero.js") + '" defer></script>'
   });
 }

@@ -7,6 +7,7 @@ import { spawnSync } from "node:child_process";
 import { ROOT } from "./_root.mjs";
 import { applyGlobals } from "../shared/site-render.mjs";
 import { normalizeContent } from "../shared/site-content.mjs";
+import { listingsOf } from "../shared/site-posts.mjs";
 
 const content = normalizeContent({});
 
@@ -42,8 +43,15 @@ const content = normalizeContent({});
     assert.ok(robots.includes("Sitemap: https://example.test/sitemap.xml"));
     const sitemap = fs.readFileSync(path.join(work, "site", "sitemap.xml"), "utf8");
     const locs = Array.from(sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)).map((m) => m[1]);
-    for (const wanted of ["https://example.test/", "https://example.test/shop/", "https://example.test/about", "https://example.test/request", "https://example.test/stereo/"]) {
+    for (const wanted of ["https://example.test/", "https://example.test/shop/", "https://example.test/about", "https://example.test/request"]) {
       assert.ok(locs.includes(wanted), "sitemap lists " + wanted);
+    }
+    // a blog page with no posts yet is kept out of search engines (Google calls an empty page a "soft 404")
+    for (const folder of ["stereo", "radio", "test-equipment"]) {
+      const page = fs.readFileSync(path.join(work, "site", folder, "index.html"), "utf8");
+      const empty = listingsOf(page).length === 0;
+      assert.equal(page.includes('<meta name="robots" content="noindex">'), empty, folder + ": noindex only while it has no posts");
+      assert.equal(locs.includes("https://example.test/" + folder + "/"), !empty, folder + ": in the sitemap only with posts");
     }
     assert.ok(locs.every((u) => !/admin|404|\.html$/.test(u)), "no admin, 404 or .html urls");
     assert.equal(new Set(locs).size, locs.length, "no duplicates");

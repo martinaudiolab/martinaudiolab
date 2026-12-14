@@ -1,0 +1,116 @@
+=== Page 1 ===
+BUILDING THE
+BOZAR
+This 5-cubic-foot infinite-baffle enclosure is the smallest that can yield, from a Bozak
+one-woofer two-way or three-way speaker system, a quality of sound worthy of the
+Bozak name. Like all loudspeaker enclosures, it must be built as ruggedly and rigidly
+as possible — particularly so because the tremendous low-frequency power of the
+Bozak B-199A can easily cause vibration of a structure that might be satisfactory
+with other bass speakers. Because of its "passive" nature, we do not recommend the
+E-300 enclosure for use with any loudspeakers other than Bozaks.
+MATERIALS. Wood: For the Base, and for the Speaker and Side Panels
+that will be concealed by the Grille Cloth. use fir plywood Y.' or
+thicker; for the Top use veneered Y. plywood. with matching solid
+wood for the Molding Strips. Make all joints with both glue and
+screws, except for the removable Back Panel and the 6" x 6" Cover
+for the B-209 cutout; attach the Back with wood screws at untervals
+of 6" or less. The Grille Cloth should be a non-organic material. such
+as woven Saran or similar plastic. to permit free transmission Of the
+high frequencies. Insert staples diagonally to the weave. For the
+Acoustical Lining use Kimsul or Fibreglas. Or a similar insulating
+material that will not settle and pack. Wiring should be with insulated
+hookup wire, with all connections soldered.
+GENERAL PROCEDURE. Assemble the cabinet completely. except for
+attaching the removable Back Panel, and insert the four *10-32
+machine screws in the four holes around the B-209 cutout. Paint the
+Speaker Panel and Side Panels with flat black lacquer before attach-
+ing the Grille Cloth or installing the Speakers. If you are not using
+a B•209 Speaker at this time, close its cutout with the 6" x 6- Cover,
+and paint the cover black. After the lacquer is dry and before in-
+stalling the Speakers ...
+Anach Starting at one vertical rear edge, staple the
+cloth at Ih•inch intervals the full height oi the narrow 11-6 -inch thick,
+ness of the Panel (not on its face), making sure the weave-lines are
+parallel with the edges of the Panel. Then work around the side, front
+and far side of the cabinet, stapling only along the top edge and
+keeping the weave straight with a slight, even tension; make sure the
+staples are within the area to be covered by the Molding and are
+diagonal to the weave. Then staple down the second rear edge, and
+come back around the bottom to your starting point, stapling within
+the area to be covered by the Molding.
+Install the Speakers. Attach the B-207A Coaxial Speaker with the
+Ya " round-head wood screws supplied with it, and the B.209 (if
+used) with the four machine screws already installed. Lay the cabinet
+face-down on the floor for this operation. and be careful not to dam-
+age the cones at any time.
+The B-207A is a two-way speaker system complete in itself. and needs
+only to be connected with a terminal strip in the Back Panel.
+The B-302A is a three-way speaker system, employing the B-207A, the
+B-209 Mid-Range. and an N-10102 Crossover Network. Complete in-
+structions for wiring are included with the Network, and a schematic
+is appended hereto. Connect the Network Input with a terminal strip
+in the Back.
+The Acoustical and Curtaining is installed last Of all. Staple
+ieces, cut to size, to all inside surfaces except the back of the Speaker
+anel. Then staple a full-length free-hanging curtain the full width
+of the Top as shown in the Plan Overleaf.
+To connect the Speakers with the Amplifier, use ordinary rubber-
+covered lamp cord for runs up to 25 feet. heavier for longer runs.
+For the B-207A, your amplifier must be able to deliver at least 15
+clean Watts at every frequency from 20 to 20.000 cycles; for the
+system. a minimum of 20 Watts is recommended. All equip-
+ment in uniformly qpality.
+4.gnc.•ser
+TO AMPURER
+(8 ohms)
+ø-207A SCHEMATIC
+Piece
+Qty
+BILL OF
+Description
+Top
+Panels, Side
+panel. Speaker
+Back
+Bottom
+Base. Front and Back
+Bose, Sides
+Molding. Front
+Molding. Top and
+Bottom
+Cleats, Corner
+Cover, 8-209 cutout
+Acoustical Lining
+Grille Cloth
+MATERIALS
+Finished
+Dimensions
+Veneered Plywood
+Fir Ply;ood
+% Fir Plywood
+Fir Plywood
+Fir Plywood
+Fir Plywood
+% " Fir
+Solid Wood. to match
+veneer
+Solid Wood, to match
+veneer
+%lid pine
+Fir Plywood
+Ximsul Or Fibregla•
+Acoustical Grade
+¯ about
+23 fee'
+18 square feet
+TO AMPLIRER
+B-S02A SCHEMATIC
+THE
+Printed
+All products are tes"ned and Built
+by the R. T. M.nufacturing Company
+Jhe "Lew
+SALES COMPANY
+BOX 1166 • DARIEN • CONNECTICUT
+EXPORTS: ELECTRONICS MANUFACTURERS'
+EXPORT COMPANY. PLAINVIEW. NEW YORK

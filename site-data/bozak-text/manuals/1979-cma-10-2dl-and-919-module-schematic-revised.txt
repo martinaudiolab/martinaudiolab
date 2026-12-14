@@ -1,0 +1,250 @@
+=== Page 1 ===
+SOX US.
+
+=== Page 2 ===
+TAPC
+cur
+scarcrop
+cec
+BOZA' INC
+
+=== Page 3 ===
+Microphone
+Input
+Resistors
+RII
+Capacitors
+(All 1/8W, 5%, carbon film
+B-GmbH SZC 0309 unless noted)
+.68ufd
+22ufd
+IOOufd
+47ufd
+IOufd
+RIO
+RII
+not assigned
+not assigned
+C9 not assigned
+Transistors
+PNP
+NPN
+NPN
+Evox.
+Frako EP—2
+RMC Disc
+?rako EP-2
+RMC Disc
+Frako EP-2
+Frako EP-2
+RMC Disc
+RMC Disc
+Siemens
+Siemens
+Si emens
+P.C.I.
+
+=== Page 4 ===
+2. E dB Linc or
+Mon i tor
+cue
+Amu
+Resistors
+Capacitors
+RIC)
+RII
+B-GmbH
+B-GrnbH
+B-GmbH
+B-GmbH
+IOH (2.
+Pot
+l/gw
+l/ew
+RIO,
+5) P i her
+B-GmbH
+B-GmbH SZC-0309
+B-GmbH
+B-GmbH
+B—GmbH
+B-GmbH
+B-GmbH
+B-GmbH
+A-B EB-39G1
+A-B ÆB-39G1
+IRC/TRW
+C5, CIO
+Diodes
+3 . 3ufd
+47uEd
+47ufd
+220ufd
+Ma t s u 0
+Prako ESP-2
+RMC Disc
+Frako EP—2
+Frako EP-2
+Dll
+Transistors
+QI, 05 BCL07B siemens
+Q2, 06 BC 177B Siemens
+Q4, Qe 2N6108 RCA
+XQ3,XQ7 Heat Sink Boza
+XQ4,Xg8 Heat Sink Boza
+P.C.I.
+
+=== Page 5 ===
+To Pilo
+Lamp
+zower flex a y tsoara
+RII
+BWI-I
+RIO
+Capacitors,
+Resistors
+(All l/gw,
+B-ChbH SZC-
+5% carbon film
+0309 unless noted)
+2W WW IRC/TRW
+Not åssxgneä
+RIO
+RII
+IOOOuf
+22ufd
+IOOufd
+IOufd
+220ufd
+Frako
+Prako
+Frako
+Frako
+Prako
+15V Zener Sescosem BZX55--Cl?
+Potentiometer
+Diodes
+UPI
+Phi ler
+Bridge Rect. Gen. Int. W02M
+not assigned
+Kl 4PDT Relay Babcock NF4-24V-1200Q
+Transistors
+NPN
+Not assigned
+PNP
+NPN
+RCA
+Siemens
+Siemens
+* can be substituted by 2N3773
+
+=== Page 6 ===
+IRI A.A Phono Input Arap,
+Resistors
+(All 1/ e, carbon film
+B—GmhiI SZC 0309 unless noted)
+Capacitors
+22ufd
+IOOufd
+4 7 u fd
+. oxau fd
+RIO,
+RIX,
+Transistors
+PNP
+NPN
+NPN
+Matsuo Tan.
+Frako EP—2
+RMC Disc -z5i
+Frako EP—2
+RMC Disc
+Matsuo
+Ma suo
+Siemens
+Siemens
+Siemens
+S i emens;
+th rough 20 not
+assigned
+330SQ for Model
+1500 for Model
+
+=== Page 7 ===
+RIO,
+Summing Amp
+Resistors
+B-GmbH SZC
+RIO
+Capacitors
+5%, carbon film
+0309 unless
+noted)
+Cll
+CIS
+IOufd
+47u fd
+not assigned
+IOufd
+RIO
+Transistors
+NPN
+cil
+Frako ETF'
+Matsuo
+Frako EP-2
+Frako EP-2
+Siemens
+Teledyne
+P.C.I.
+Wire
+Eor Model 919
+j umper for Model
+
+=== Page 8 ===
+Tone control
+Resistors
+Amp
+RI 3R12
+Capacitors
+(All L/ew, 5%, carbon film
+B—Gmbil SZC—0309 unless noted)
+RIG
+47 ufd
+IOpf
+47ufd
+IOufd
+Transistors
+NPN BC
+FET 2N
+R18 Not assigned
+RIB
+Frako EP-2
+RMC Disc
+Matsuo
+Frako EP-2
+Siemens
+Teledyne
+P.C.I.
+
+=== Page 9 ===
+Tone Control Board
+RII
+cil
+NOTE:
+Schematic shows 2 individual boards; 1 for left,
+right. Both circuits are not on same board.
+Comp. Resistors
+Capacitors
+RII
+Pot
+Pot
+cil
+L for
+Siemens
+Siemens
+Siemens
+Vogt
+Con tact Pin
+CB rrc-1—3

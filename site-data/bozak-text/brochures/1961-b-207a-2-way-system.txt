@@ -1,0 +1,82 @@
+=== Page 1 ===
+YOUR BOZAK
+Is a complete two-way speaker system
+incorporating features not to be found
+in any other make of loudspeaker. Prop-
+erly mounted and fed a good, clean
+signal from an amplifier of adequate
+power, it will give you the finest sound
+obtainable for anywhere near its price.
+SPECIFICATIONS
+With a frequency response of 40 to 16,000 cycles, the B-207A consists
+of a Bozak B-199A Bass Speaker ( woofer) and a coaxially mounted Bozak
+B-20()X Treble Speaker (tweeter) on a rigid cast frame. By a unique
+combination of acoustical and electrical design features, the B-207A has a
+2,500-cycle 6 db. per octave crossover point. The 4 mfd. condenser, con-
+necting the tweeter to the woofer (see schematic overleaf), keeps the
+low frequencies from entering the tweeter, while the coaxial mounting Of
+the tweeter on the woofer attenuates the woofer high frequencies. This
+attenuation is achieved by the slit between the tweeters which, by virtue
+of its acoustical properties, broadly disperses from the woofer the higher
+frequencies that are normally very directional and beaming from a radiator
+this size. Thus the coaxial assembly serves not only as a convenient uni-
+versal mounting for either a standard 12" or 15" speaker baffle cutout,
+but, more important, it functions as an acoustical crossover. Because of this,
+the coaxial assembly is superior to a separately mounted woofer and
+tweeter combination.
+MOUNTING THE B-207A
+You can best enjoy the unrivaled realism and listening ease of the B-207A
+if you mount it in an infinite baffle. This means installation in a large
+rigid wall or in a sturdy, totally enclosed, braced and internally lined cabinet
+of the proper size. The Bozaks must never be used in a resonant enclosure
+or psuedo horn, as this type of mounting will upset the balance, degrade
+the smoothness, and slur the crisp transient response that are so charac-
+teristic of Bozak speakers. For practical reasons the customary mounting
+is an infinite-baffle enclosure, the size of which is determined by the space
+available for the cabinet and the number of bass speakers you gxpect
+ultimately to have. Acoustically, the larger the enclosure the broader the
+bass range will be: 5 cu. ft. is the smallest recommended for a single
+B- 199A, though 7.5 cu. ft. represents the optimum when size is balanced
+against quality. Minimum volume for a two-woofer system is 8 cu. ft.; for
+a four-woofer system, 16 cu. ft. Plans are available for most Bozak enclosures.
+For a one-woofer system — the two-way B-30() or three-way
+Printed in U.S.A.
+
+=== Page 2 ===
+the Bozak E-300 enclosure, with 5 cu. ft. is an excellent choice. You can
+purchase this cabinet ready-made or as a kit including every needed part;
+or we can provide you with plans and instructions to build it yourself.
+This enclosure provides an opening in the speaker panel for the Bozak
+B-209 Mid-Range Speaker required for growth into the one-woofer three-
+way B-302A System. Should your objective be a two-woofer B-305, or
+one of the four-woofer systems, you can install the B-207A in the larger
+cabinet and close the unused openings with removable panels.
+If you wish to install your B-207A in an existing piece of furniture or
+speaker cabinet, it must be sturdy, of adequate volume, completely closed,
+and internally braced and lined as shown in the E-300 plans.
+HOOKUP FOR B-207A
+The B-207A should be powered by an amplifier capable of delivering 20
+watts or more of clean signal at any frequency from 20 to 20,000 cycles,
+and preferably with a damping factor between 8 and 20, though Bozak
+speakers are not critical as to damping factor. Automatic Impedance-
+Matching devices should not be used, and Loudness Controls at only the
+very lowest levels. Connect the B-207A to the 8-0hm tap on the amplifier,
+using at least lamp cord for distances up to 25 feet and heavier wire
+for longer runs.
+GUARANTY
+Your B-207A, like all other Bozak Speakers and Speaker Systems, is guar-
+anteed for one year against failure due to defective materials and/or
+craftsmanship. Your Warranty will not become effective unless you return
+to us, within 10 days of your purchase of the B-207A, the Registration Card
+attached to the Warranty supplied with it.
+(8 ohms)
+4.MFD Condenser B.199A
+(8 ohms)
+TO AMPLIFIER
+(8 ohms)
+B-207A SCHEMATIC
+THE R. T. BOZAK
+1166 • DARIEN,
+BOX
+SALES CO.
+CONNECTICUT

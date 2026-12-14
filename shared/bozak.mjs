@@ -270,7 +270,23 @@ export function renderBozakCollection(content, catalog, key) {
 }
 
 /** One document: its details, then the reader (a PDF), the picture, or the photo set; then the previous and next. */
-export function renderBozakItem(content, catalog, item) {
+/**
+ * A PDF's text (scripts/ocr-bozak.py: "=== Page N ===" before each page's text) under the document, folded:
+ * search engines read it, and so can a visitor looking for a model number. Most of it is OCR of old scans.
+ */
+export function documentTextHtml(text) {
+  const pages = [];
+  String(text || "").split(/^=== Page (\d+) ===$/m).forEach((part, i, all) => {
+    if (i % 2 === 1 && all[i + 1] && all[i + 1].trim()) pages.push([part, all[i + 1].trim()]);
+  });
+  if (!pages.length) return "";
+  return '<details class="bz-text"><summary>Text of this document</summary>' +
+    '<p class="bz-text-note">Read from the scanned pages by machine (OCR), so expect misread words. The pages above are the original.</p>' +
+    pages.map(([n, t]) => '<section><h2>Page ' + esc(n) + "</h2><p>" + esc(t).replace(/\n/g, "<br>") + "</p></section>").join("") +
+    "</details>";
+}
+
+export function renderBozakItem(content, catalog, item, texts) {
   const c = collectionOf(item.collection);
   const list = catalog.items.filter((i) => i.collection === item.collection && hasPage(i)).sort(byDate);
   const at = list.indexOf(item);
@@ -304,7 +320,8 @@ export function renderBozakItem(content, catalog, item) {
     '<article class="bz-item"><header class="bz-head"><p class="bz-kicker">' + kicker + "</p>" +
     "<h1>" + esc(item.title) + "</h1>" + '<p class="bz-meta">' + facts + "</p>" +
     (item.description ? '<div class="bz-description">' + paragraphs(item.description) + "</div>" : "") +
-    (download ? '<div class="bz-actions">' + download + "</div>" : "") + "</header>" + body + pager + "</article>";
+    (download ? '<div class="bz-actions">' + download + "</div>" : "") + "</header>" + body +
+    (item.type === "pdf" && texts ? documentTextHtml(texts[item.file]) : "") + pager + "</article>";
   const what = c.noun[0] === "document" ? "Bozak document" : "Bozak " + c.noun[0];
   return archiveShell(content, {
     title: item.title + (date !== "Undated" && !item.title.includes(date) ? " (" + date + ")" : "") + " - " + BOZAK_NAME + " - " + content.site_name,
@@ -407,7 +424,7 @@ export function driverIndex(catalogInput) {
 export const DRIVER_INDEX_FILE = BOZAK_FOLDER + "/drivers.json";
 
 /** Every archive page, as { "bozak/...html": html }. */
-export function renderBozak(content, catalogInput) {
+export function renderBozak(content, catalogInput, texts) {
   const catalog = normalizeCatalog(catalogInput);
   const pages = {};
   pages[BOZAK_FOLDER + "/index.html"] = renderBozakHome(content, catalog);
@@ -415,7 +432,7 @@ export function renderBozak(content, catalogInput) {
     if (!catalog.items.some((i) => i.collection === c.key)) continue;
     pages[collectionPath(c.key)] = renderBozakCollection(content, catalog, c.key);
   }
-  for (const item of catalog.items) if (hasPage(item)) pages[itemPath(item)] = renderBozakItem(content, catalog, item);
+  for (const item of catalog.items) if (hasPage(item)) pages[itemPath(item)] = renderBozakItem(content, catalog, item, texts);
   if (crossoverItems(catalog).length) pages[collectionPath(CROSSOVERS_PAGE.key)] = renderBozakCrossovers(content, catalog);
   if (catalog.drivers.length) pages[DRIVERS_PAGE.file] = renderBozakDrivers(content, catalog);
   return pages;

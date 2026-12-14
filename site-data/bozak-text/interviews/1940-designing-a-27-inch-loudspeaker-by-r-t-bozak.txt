@@ -1,0 +1,366 @@
+=== Page 1 ===
+DESIGN of a
+27-inch LOUDSPEAKER
+For the Lagoon of Nations Display at the N. Y. World's Fair, 2000 watts of audio power are
+handled by a group of dynamic loudspeakers of extremely large size and high power-handling
+capacity. Details of the design,
+By R. T. BOUK
+Chief Bnøjn«r
+United'
+NE of the problems
+with the Lagoon of Nations
+displayed at the New York World's
+Fair was to estimate the noise level
+resulting trom location of the loud-
+speaker system in the center of the
+great fountain display. The sound
+had not only to penetrate the cur-
+tain of water. but to ride sufficiently
+above the noise to provide coverage
+of crowds of 100,000 or more spread-
+ing in a great oval with its inner
+edge an average of some 200 feet
+from the loudspeaker location.
+The solution of this problem was
+found in the installation of very
+large 27•inch dynamic loudspeakers
+developed especially for the job.
+These units, so far as is known,
+represent one of the most ambitious
+undertakings in loudspeaker develop-
+ment to date. The large size was
+dictated by the desire to use a small
+number of individual units. Where
+large volume of sound is to be han-
+dled there are distinct advantages
+in utilizing the smallest possible
+number of reproducer units. If the
+angle of coverage is such that it can
+be handled by a single high-power
+speaker rather than a cluster of
+smaller ones, definite reductions in
+both phase and amplitude distortion
+are often possible. Large cone area
+is obtained in either case but a
+single large cone handling the entire
+power has greater travel-amplitude
+and the resulting higher velocity
+provides improved propulsion on low.
+frequency transients.
+In the loudspeaker under discus•
+Sion, tor instance, the voice coil
+moves over a range or three-quarters
+including provision for voice-coil travel, are here described
+Of an inch under full low-frequency
+load. The result of this piston action
+on the air ig to impart to tho listen-
+ers a combination of feeling and
+sound the same as do a beaten bass.
+drum or the rumbling notes of the
+great organ, providing a highly im-
+pressivc sense of realism.
+A question naturally arises as to
+-whether a large moving structure
+of such great mass and capable of
+such swing amplitude -can at the
+other extreme follow the extremely
+rapid reversals and minute move-
+ments involved in the reproduction
+of a 10,000 cycle tone. Thc answer
+is rx:rhaps best provided by the
+sound pressure characteristie of this
+speaker as shown in Fig. 1.
+Such wido and flat response ig not
+obtained without special measures
+involving materials and design, both
+electrical and mechanical. Mass must
+be held to a minimum the flux
+requirements are to be kept within
+practical limits lx?cause it is only
+by maintaining a high ratio of mag•
+netomotive force (in the voice coil)
+to mass that operation is
+obtainable.
+Voice Coit
+In order to reduce mass to a
+practical minimum, at the same time
+producing a moving structure cap-
+able of withstanding the strain (proe
+portionately far greater than in
+smaller speakers) to which it is sub-
+jected by the high power and wide
+naal torm ot speaker.
+cbadinq 'bafilo
+Fig. 2 Effect 01 different
+gnd mggut
+structure. oa frequency
+•poaso the final
+speaker employed hyper.lroa
+and the bigh-fldetlty coae
+Frequerey—cps
+near,inl
+mth
+June 1940 ELECTRONICS
+
+=== Page 2 ===
+Zone C
+JOO'/,OOOCPS
+Zone B
+Zone A
+Fiq. 3—Divislon of three frequency tangos
+Oi tho polylibrous cone
+ßfægnei coding
+neh
+along
+tho
+structure
+Fig. 4---Croas•EoetiongI scalo -view 01 the cono gnd magnet
+structure. The magnet woighs 450 pounds, including tho coil
+Sible mass. The weight of a 27-inen
+cone produces an inertia value in
+excess of the stiffness factors of any
+known types of paper. As a result,
+in experimental tests employing
+standard papers there was found the
+usual tendency for the cone to break
+up into various nodes of active and
+inactive areas which shifted eon-
+tinually with frequency. In addition
+the high-frequency waves evidenced
+a natural tendency to travel over the
+cone surface and be reflected baek
+by the rim. One result Of this was
+to prolong transient impulses; an-
+other was to produce non-linear re-
+$ponse due to the varying phase
+relationships between exciting and
+reflected waves.
+Reference to Fig. 2, Curve 3,
+shows the response characteristic
+of a speaker using a cone of standard
+paper. Curve 2 of this same figure
+shows the improvement accomplished
+through substitution of a special
+polyfibrous cone material used in the
+27-inch unit. This has the effect not
+only of extending the frequency
+response range but of improving
+linearity.
+The structure of this special mate-
+rial is, such that its compliance
+varies gradually from extreme stiff-
+ness at the apex to considerable sup-
+plenesg at the rim. The stiff apex
+area reproduces all impressed fre-
+quencies, as indicated in Zone C, Fig.
+g, which illustrates in simple form
+the condition resulting when fre-
+quencies of 7000, 1000 and 100 cps
+are impressed simultaneously on this
+type of cone. The more compliant
+surrounding structure serves to ab-
+sorb the 7000-eycle frequency, sub-
+stantially confining its reproduction
+to a definitely prescribed area just
+adequate to provide the small re-
+Fig. S—-Tho lield coil. shown in com-
+parison with a 12-lneh engineer's rule.
+Flux density, 21.000 lines per og em
+voice-coil excursions, work was car-
+ried on from several angles.
+The voice coil is wound with alu-
+minum ribbon to provide less weight
+than copper for equivalent current
+carrying capacity. The ribbon form
+permits better utilization of winding
+space with a reduction in the num-
+ber of turns required and a smaller
+gap with resulting increased flux
+densities for a given weight of mag-
+net metal.
+The next step was to provide the
+means for coupling this coil to the
+diaphragm; a means which must
+provide light weight, great rigidity
+(to transmit minute forces with the
+minimum Of loss through compli-
+ance), freedom from warping, irn-
+perviousness to heat and moisture.
+Fortunately, development work in
+ELECTRONICS —June 1940
+the laboratory had just been com-
+pleted on a voice-coil form of a metal
+named "Aeim". This material is
+highly tempered and provides a
+higher ratio of stiffness and tensile
+strength to weight than any form
+material encountered. As a result
+of this development it was possible
+to reduce the voice-coil form to
+paper thinness and still retain more
+than adequate rigidity and strength
+to withstand the high shock loads
+imposed on the moving system. This
+also meant further reduction in gap
+width, together with increased heat
+dissipation and consequently im-
+proved power-handling ability for
+the voice coil.
+Turning to the cone, there are
+obviously other considerations in-
+volved than solely that of least pos-
+
+=== Page 3 ===
+quired coupling to the air. This ab-
+sorption prevents the waves from
+reaching the rim and thus avoids re-
+flection. In Zone B both the 1000 and
+100•cycle tones are reproduced but
+beyond this zone the 1000-eycle fre-
+queney is absorbed. Here again the
+area of Zones B and C are sufficient
+to provide proper coupling to the air
+for this 1000-cycle frequency. In
+Zone A only the 100•eycle frequency
+is present and this area is isolated
+from the rim by compliance rings
+and by the action of the fibers of a
+felt rim construction.
+Actually this cone is not limited to
+three gradations of compliance, nor
+are the areas of different compliance
+sharply defined. The variation is a
+gradual one such that any frequency
+will be provided with active area to
+provide correct air coupling but bee
+yond the limits of that area the
+energy is dissipated in the form of
+frictional heat developed in the eom-
+pression and stretching of the fibers
+in the more compliant areas. In ad*
+dition to the prevention of rim re-
+flection this cone design provides
+high damping and as result there
+is no troublesome overhang.
+The Magnet
+Having achieved a moving struc-
+ture of the required characteristics
+there remained the problem of pro-
+viding adequate magnetic flux to
+drive this large surface at the high
+velocities required, particularly in
+the reproduction of strong bass tran-
+9ients in which long axial travel of
+the voice coil is involved. At the very
+high frequencies it is also esseritial
+that the magnetomotive force be
+magaet Structure
+gap tot COIL BY tho a
+very thin metal tho Vosee
+and qap c:earance. htqb flux
+density
+speaker completely assembled.
+Excepting the main physical
+enco compared with
+the la:tqe 01 the magnet pet
+bo the cooe bousloq
+maintained at high level because al-
+though the amplitude Of travel of
+the voice coil is minute, terrific
+velocities are attained and to change
+the direction of such rapidly moving
+mags involves considerable force.
+An interesting illustration of the
+difference in response characteristics
+obtainable through improvement in
+magnet design is found by referring
+to Fig. 2. Curves 1 and 2 are for the
+same moving structure but with dife
+ferent magnets. Not only was over-
+all efficiency increased but due to a
+characteristic of the special iron em-
+ployed, the voice-coil impedance was
+maintained substantially constant up
+to 10,000 cpsæ, with consequent radi-
+eal improvement Of response at this
+end of the range. In thc final 27-
+inch speaker this special iron is
+utilized.
+Figure •l shows a section of the
+entire 27-inch speaker assembly with
+details of the design which provides
+flux density Of 21,000 lines per sq
+cm in the gap. Such is the concen•
+tration of magnet metal that the
+complete pot with field coil weighs
+close to 450 pounds, of which the
+copper in the field coil contributes
+65 pounds. The front plate of the
+magnet required special attention in
+order to maintain flux uniform even
+beyond the edges of the gap so that
+voice-coil excursions of in each
+direction could be experienced withe
+out variation of the ficid density.
+To accomplish this the front ring
+takes the unusual shape shown, ex-
+tending as tar as possible in the
+forward direction with just enough
+clearance to prevent being struck by
+the cone during maximum move-
+ments.
+Also of interest in Fig. 4 is the
+detail of the felt rim assembly.
+will be noted that compliance rings
+are provided only at the edge of the
+cone, the graduated compliance of
+the cone material itself making them
+unnecessary other points. In ad.
+dition to the rings a felt backing is
+also provided. This has been found
+to offer definite advantages in rapid
+damping of the lower fr«tueneies,
+particularly in the case of powerful
+transients where hangover would bo
+serious. The voice coil diameter is
+6 inches. and the pot diameter 14
+inches.
+The curve of Fig, 1 shows the
+response characteristic of the final
+development mounted in a 12(Å)
+cubic-foot closed baffle. It will be
+noted that the response is flat within
+S db from 2S to 10,000 cps.
+This speaker is intended primar-
+ily for mounting on a flat battle
+(open or closed) of suitable dimen-
+sions. With such a ballle the
+ciency is high and the frequency
+response approximately that of Fig.
+1. Thus for normal high-power. high
+fidelity sound installations this eom-
+bination provides an extremely effec-
+tive reproducer system and one of
+the utmost simplicity inasmuch as it
+avoids the complications ot space
+phasing where several speakers are
+employed and of properly blending
+the outputs of tweeter combinations.
+Where higher efficiency is re-
+quired (the emciency of thig speaker
+is already approximately 6 per cent
+higher than the typical smaller
+speaker) it can be economically ob.
+tained through the use Ot a horn
+baffle of good design. Such inerea;ed
+efficiency will be limited to the low.
+frequency end of the range and the
+addition of one or more auxiliary
+high-frequency speakers will be re-
+quired to reestablish an overall flat
+response. But this may prove more
+economical than general increase
+in power and speaker equipment suf-
+ficient to provide equivalent in-
+creased output.
+June ELECTRONICS

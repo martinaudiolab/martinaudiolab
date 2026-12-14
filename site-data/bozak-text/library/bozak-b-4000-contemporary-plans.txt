@@ -1,0 +1,679 @@
+=== Page 1 ===
+HOW TO BUILD YOUR OWN BOZAK
+Figure 3
+Figure 2
+Figure 1
+LEFT-HAND SPEAKER
+The Bozak B-4000 (the Symphony No. 1)
+is recognized as one of the world's great
+speaker systems, surpassed in realism by
+only the Bozak Concert Grand, the B-310A.
+EXPLODED VIEW OF CABINET.
+Like all Bozak Speaker Systems, the B-4000
+Can be attained step-by-step through
+a building-block
+Systematic Growth —
+concept pioneered by Bozak and still prac-
+RIGHT-HAND SPEAKER
+All parts are identified by letters in the text
+and illustrations:
+Midrange
+/ Base
+he-music—loverGth the only with
+and experience can build his own B-4000
+and enjoy the double satisfaction of a hand-
+some piece of cabinetwork and superb
+sound. With the plans and specifications
+given here the project is straightforward,
+pleasant, and rewarding.
+For stereo, two B-4000s are required—
+identical except that the Speaker Panels
+are mirror-images of each other in place-
+ment of the Speakers (Figure 2).
+SPEAKER COMPLEMENT
+Bass .
+two 16-ohm B-199As
+. one 8-ohm B-800
+four pairs 8-0hm B-200Ys
+CROSSOVER NETWORK N-105: 6 db/octave
+SPECIFICATIONS
+Useful Range .
+at 400 and 1500 cycles
+Minimum Amplifier Power
+Impedance ..
+30 watts
+. 8 ohms
+this plan you build the complete enclosure
+with all Speaker cutouts for the complete
+system, but install the speakers in two or
+three stages. Unused cutouts are closed
+with removable panels until the additional
+speakers are added. Because only Bozak
+Speakers are designed as one line of one
+quality, and are best used in an infinite
+baffle or infinite-baffe enclosure such as
+this, it is only with Bozaks that you can
+start small and gradually expand a speaker
+system so easily and enjoy such realistic
+sound at every step.
+Performance of the Symphony No. I
+depends on strict adherence to the
+plans and specifications given here,
+since every detail of design and
+structure contributes to the purity
+and realism of the sound. It would
+be a good idea to read through all
+instructions before beginning work.
+IMPORTANT — the B-199A
+bass speakers MUST be 16-ohm
+B-l Stiffener, long ........... .
+B-2 Stiffener, short .
+B-S Wedges, tweeter
+Panel, right* Side .
+Panel, left* Side .
+/ Top
+Back .
+Cleats, back
+H-I short
+Strips, Masonite 2
+/ Feet
+K-2 back .
+Panels, Grille
+L-1 full-width
+L-2 half-width
+Brace, front-to-back .
+*the designations "right" and "left"
+throughout are based on the observer facing
+the front of the cabinet.
+
+=== Page 2 ===
+MATERIALS REQUIRED
+The ideal structural material for the
+cabinet Base, Top, and Side Panels is
+veneered % "-thick Flakecore —
+a com-
+pacted-wood product that is far superior to
+lumber, and preferable to plywood, for its
+acoustical properties and dimensional sta-
+bility. If Flakecore is not available,
+veneered plywood will be satisfactory. For
+the Speaker Panel B and Back F, the
+material need not be veneered. Solid wood
+should be used for the Tweeter Wedges B-S,
+Cleats G and H, Feet K, Grille Panels L,
+and Brace M.
+FASTENERS
+WOOD SCREWS
+#9 Flat-Head, 2" long (12 required) : 8
+for Feet K to Base A; 2 for Cleat M-I
+to Brace M ; 2 for Back F to Brace M.
+for Back F to Cleats H-1 and H-2.
+#9 Flat-Head, 11/4" long (81 required) :
+24 for Back Cleats H-1 and H-2 to
+Cabinet; 24 for Corner Cleats G to
+Cabinet; 4 for Brace-Cleat assembly
+M/M-I to Speaker Panel B; 29 for
+wooden Grille Panels L-1 and L-2 to
+Speaker Panel B.
+SHEET-METAL (or wood) SCREWS:
+#6 Pan-Head (or oval-head), h" long
+(34 required) : 32 for B-200Ys, 2 for
+Terminal Block to Back F.
+MACHINE SCREWS
+#8-32, 2" long, with nuts and washers—
+(12 required) : 4 each for two B-199As
+and one B-800.
+NAILS
+#16-6A Finishing-Head Brads % " long
+(16 or 20 required) : for Masonite
+Strips J to Speaker Panel B.
+STAPLES
+with teeth 3/ 16" long (about 100 re-
+quired) : for attaching Grille Cloth to
+Masonite Strips J and Speaker Panel B.
+with teeth h" to % " long (several score
+requiredY: for attaching Acoustical
+Lining to the Cabinet.
+WASHERS (Burrs)
+5/16"-diam. holes (29 required) : for use
+under heads of #9 Grille-Panel Screws.
+OTHER PARTS
+ACOUSTICAL LINING / (about 30 square
+feet) : Tuffex Celludown preferred ;
+alternatively Fiberglas with a density
+of % pound per cubic foot.
+GLUE / urea-formaldehyde preferred; al-
+ternatively a polyvinyl or other glue
+prepared expressly for use with wood ;
+do not use an "all-purpose adhesive".
+TERMINAL BOARD / with two terminals :
+solder lugs on back, screws on the front.
+HOOKUP WIRE / #18 insulated: about 6
+feet of each color (orange and green
+suggested )
+GRILLE CLOTH / to trim to 42%" x 24%":
+a woven inorganic material such as
+Saran, with at least 30% open area; do
+not use organic material, as it absorbs
+the high frequencies and attenuates
+the treble.
+PAINT / a small amount of flat black
+enamel for the Speaker Panel.
+GENERAL HINTS
+1 / CUT ALL PIECES precisely according to
+the plans, paying close attention to
+all notes and cautions on the drawings and
+in the text. The main parts of the Cabinet
+(Base, Panels and Top) will, when accu-
+rately machined, all go together perfectly
+and form a self-supporting structure. In
+the final assembly the glued tongue-and-
+groove joints will be supplemented by glued-
+weight on the top can take the place of
+clamps if you do not have them.
+2 / WHEN MACHINING the Side Panels C
+and D, locate the tongues an4 grooves
+so that, after assembly, the grain will run
+the same way in each.
+8 / WHEN GLUING, keep the temperature of
+Che room at 700 F (21 oc) or higher;
+and, no matter how anxious you are to hear
+your new Symphony No. I, allow at least
+the time recommended by its manufacturer
+for the glue to set. Always remove prompt-
+ly, with a damp cloth, any glue that has
+oozed out of the joints or smeared on the
+surface.
+4 / IMPORTANT NOTES ON SPEAKER PANEL B :
+a. If you are building a stereo pair, be
+sure to observe the right and left config-
+urations of the Speaker Panels as shown
+in Figure 2; the panel in the plans is for
+the left-hand member of a stereo pair.
+b. After making the sieaker cutouts
+and machining the tongues, grooves, and
+recesses for the Masonite Strips J as
+shown plans, attach the Stiffeners
+B-l and B-2 with glue in their grooves,
+and reinforce them with a couple of nails
+driven through the lower surface of the
+horizontal" member - into the •butt-end of
+the vertical piece.
+c._Paint the entire front of the Speaker
+Panel, including the inside edges of the
+speaker cutouts, with flat black enamel;
+keep the enamel off the tongues.
+5 / Attach the Back Cleats H-1 and H-2
+with glue and screws, % " from the
+rear edges of the Base, Top, and Side
+Panels before assembly, using a piece of
+% "-thick scrap as a guide for accurate
+positioning.
+6 / Wherever screws go directly into
+Flakecore and are not aided by glue in
+retaining a part, self-tapping (sheet-
+metal) screws are preferred.
+A / CABINET ASSEMBLY and
+FINISHING
+1 / Before the final assembly, have a
+dry-run to make sure all parts fit properly
+and to familarize yourself with the
+sequence :
+Do not force joints— sand
+tongues if necessary for a
+snug but not tight fit.
+a. / Insert the lower tongue of
+Speaker Panel B in the Base A ;
+b. / Insert Side Panels C and Dand
+check that ali joints close tightly with hand
+pressure.
+c. / Put the Top E in position and
+check that all joints close fully.
+2 / GLUED ASSEMBLY OF CABINET
+a. / If_you do not have clamps of
+proper size, procure weights totallin"
+pounds or more to be placed on top of the
+assembled, glued Cabinet;
+b. / Assemble the Cabinet, follow-
+ing the procedure outlined under A-I pre-
+ceding, applying glue to mating tongues
+and grooves as you go along;
+c. / Clamp, or place weights of 50
+pounds or more on the Top;
+d. / With a damp cloth remove all
+glue that has oozed out of joints or smeared
+on the surface;
+e. / Attach Corner Cleats G with
+glue and screws;
+f. / Maintaining room tempera-
+ture at 700 F or higher, allow at least the
+recommended time for the glue to set;
+g. / After the glue has set, attach
+Feet K with 2" #9 screws.
+8 / SPEAKER-PANEL PREPARATION
+a. / Lay the Cabinet on the floor,
+face-up. Place the four wood Grille Panels
+L-1 and L-2 in position and trace their out-
+lines with mpenciI.The Panels Will later
+secured with screws from inside the cabinet,
+so determine locations for the screws that
+will clear the Speakers, the Stiffeners B-l
+and B-2, and the Brace Cleat M-1. Then drill
+guide-holes (about 5/32" diam) in the
+Speaker Panel for the 11/4" #9 screws, but
+do not countersink for the heads (washers
+will be used under the headSto prevent the
+screws from penetrating through the %
+inch thick Wood Grille Panels). Put the
+Grille Panels back in position and mark,
+on their rear surfaces, the locations of these
+screw holes; then, at these marked points,
+drill small holes about %-inch deep to pre-
+vent the screws from splitting the Panels.
+b. / On the back of the Speaker
+Panel, mark the locations of the mounting-
+screw holes in the frames of the two
+B-199As and the B-800, and drill holes for
+the #8-32 machine screws; insert the
+screws from the front of the Panel, run-up
+their washers and nuts, and put a dab of
+black paint on the heads.
+
+=== Page 3 ===
+c. / Attach the Tweeter Wedges
+B-g with screws and glue, thin ends down,
+at the locations on the rear surface of the
+SfeakeF Panel as shown in Figure 6. The
+B-200Ys will be attached with self-tapping
+screws.
+/ FINISHING
+a. / Carefully sand all surfaces
+that will be exposed, with special attention
+to any possible glue stains and being careful
+not to cut through the thin veneer.
+WARNING: Never use a grit
+coarser than 00 on veneer, and
+finish with 00000 grit. Always
+sand with the grain.
+b. / As to the choice, and actual
+application, of the finish, consult your local
+paint store and adhere strictly to the in-
+structions supplied by the manufacturer of
+thehishing materia s.
+B / GRILLE
+1 7 The Grille Cloth, as noted, should be
+cut 42%'ölong by 24%" wide, being sure to
+follow the weave accurately and to keep
+opposite edges parallel. It will be stapled to
+the Masonite Strips J at each end, and the
+Strips then nailed into the recesses at the
+top and bottom of the Speaker Panel. This
+.gperation is a bit tFicky: four hands will
+be better than two, and pay close attention
+to all instructions.
+a. / As shown Figure 4a, staple
+one end of the Grille Cloth to the ynpaipted
+side of one of the Masonite Strips, with the
+end of the Cloth close to one edge of the
+Strip, with the staples diagonaU to the
+weave and about % inch apart;
+b. / Nail this Strip into the upper
+recess (Figure 4b), black side out and the
+Cloth over the top of the Cabinet (Figure
+4c) will facilitate this operation ;
+c. / Then drop the Grille Cloth
+down over the face of the Speaker Panel
+and attach, to its other end, the second
+Masonite Strip in a similar fashion — so
+that, when the Strip is seated in the Aower
+recess, the stapled side will lie against the
+cabinet, the black side will face out, and the
+_CIoth will stretch. % inch. Separate the
+strands of the Grille Cloth and drive in
+eight or ten brads in the areas that will later
+be covered by the wood Grille Panels
+(Figure 4d).
+d. / Finally staple the long edges
+of the Grille Cloth to the edges of the
+Speaker Panel (Figure 5d), keeping the
+staples about one inch apart and within the
+%-inch width that will later be covered by
+the lateral Grille Panels L-2 ; be careful not
+to sce)lop the Cloth.
+ple&side -Z TAttach the four wood Grille Panels
+using about ten of the brads. Folding the L-1 and L-2, with washers under the heads
+Figure -4a
+Staples
+Figtne 4b
+Recess
+—diagonal to weave
+Speakér Panel B
+Gtille Cloth tear surface
+Figure 5a
+COD
+TO AMPLIFIER
+(8 Ohm)
+8-4000 SCHEMATIC
+Grille Cloth
+front surface
+Figure 4c
+Figure 5b
+TO AMPLIFIER
+Figtre 4d
+•Lower Masonite Strip
+1 Grille
+Panels J'
+Upper
+Masonite Stop
+Figure 5c
+TO AMPLIFIER
+(8 Ohm)
+Staples
+Stretch cloth
+nail in areas that
+Will be covered
+by wood Grille Panels
+
+=== Page 4 ===
+of thé 11/4" #9 wood screws, taking care not
+to drive the screws in too deeply or to split
+the Panels.
+C / INSTALLING THE SPEAKERS
+1 / GENERAL
+BE CAREFUL NOT TO PIERCE OR OTHER-
+WISE DAMAGE THE SPEAKER CONES. Minor
+dimples in the domes of B-200Y will not
+normally affect their performance, but
+should be avoided as a matter of principle.
+The acoustical lining will be in-
+stalled after the Speakers.
+If you are installing a partial
+B-4000 System initially, proceed to para-
+graph 3 of this section.
+2 / FULL B-4000 SYSTEM (8 ohm)
+c. / Referring to Figure 5a, in-
+stall all. speakers in their respective cut-
+outs; use self-tapping screws for mounting
+the B-200Y's;
+b. / Screw the N-105 Network to
+the floor of the cabinet;
+c. / With the hookup wire, make
+soldered connections between all #1 speak-
+er and #1 network terminals, then between
+all #2 speaker and network terminals as
+shown in the schematic Figure 5a;
+d. / Solder about 36 inches of
+twin hookup wire to the input terminals
+on the network;
+He. / Temporarily connect these
+leads to the 8-ohm tap on your amplifier
+and turn on the music system with a tape
+or record. Gently wiggle all soldered con-
+nections and-re-solder any that are noisy.
+f. / elf yoüi• room is very "ll€e" be-
+cause of large areas of bare wall and floor
+and little upholstered furniture, the treble
+may dominate. In this case you can add a
+this is a 15-ohm 4-
+"Brilliance Control":
+watt variable resistor, wired-in as shown
+in Fgure 5a.
+g. / Disconnect the leads from the
+amplifier, and proceed to Section D — the
+lining of the cavity.
+8 / PARTIAL SYSTEM — 1
+(1 woofer, 2 pair tweeters; 16-ohm)
+If you are installing only a portion
+of the full B-4000 System, cut panels of the
+% "-thick cabinet material to close the un-
+used openings until they are needed, and in
+them drill holes for the #8-32 machine
+screws to match the speaker-mounting-
+screw holes in the Speaker Panel. Paint
+their front surfaces black, and secure them
+to the inside face of the Speaker Panel
+with the machine screws.
+a. / As shown in the schematic
+Figure 5b, install the 16-0hm B-199A bass
+speaker in the lower cutout, and the two
+pair of B-200Y in the upper part of the
+tweeter slot (on the wedges) using the
+self-tapping 1/4" #6 screws. Note that Cl,
+the 4-mfd condenser, is in series with the
+tweeters ;
+b. / Close the unused speaker
+openings with the panels prepared.
+c. / Solder connections between
+all #1 terminals, and then between all
+#2 terminals, as shown in Figure 5b;
+d. / Solder about 36 inches of
+twin hookup wire to the terminals on the
+B-199A, attach them temporarily to the
+16-ohm tap of your amplifier, as test all
+soldered connections as directed in para-
+graph 2-d above;
+e. / Disconnect the leads and pro-
+ceed to Section D — the lining of the
+cavity.
+/ PARTIAL SYSTEM — 11
+a. / Install the second 16-ohm
+B-199A and the two additional pair of
+B-200Ys; add a second Cl (4-mfd con-
+denser) in parallel with the one already
+installed in the tweeter circuit, or sub-
+stitute one C2 (8-mfd), and re-wire the
+speakers in accordance with the schematic
+Figure 5c.
+b. / Using the 8-ohm tap on your
+amplifier, check soldered connections.
+c. / If your room is very ' 'live"
+because of large areas of bare wall and
+floor, with little upholstered furniture, the
+treble may dominate. In this case you can
+— a 15-ohm
+add a "Brilliance Control"
+4-watt variable resistor, wired-in as shown
+in Figure 5a.
+a. / Install the B-800 speaker for
+the midrange;
+b. / You can now either remove
+the condenser in the tweeter circuit and
+substitute a complete Bozak N-105 Cross-
+over Network, or add the separate Chokes
+Figure 5a.
+c. / After re-wiring per Figure
+5a, connect the network to the 8-ohm tap
+on your amplifier and check all soldered
+connections.
+NETWORK COMPONENTS
+CI—4 mfd
+C2—8 mfd
+(or 2 CIS)
+Lz—l.l MH
+RI —ohms, 4 watts
+D / ACOUSTICAL LINING
+1 / First install the 2 x4 Front-to-Back
+Brace CScrew its Cleat M-1 to one end,
+and then screw and glue the Cleat to the
+Speaker Penel at the point shown by the
+brokery lines in Figure 6. Then determine
+the exact point where it will meet the Back,
+and drill two holes in the Back for the 2"
+#9 screws.
+2 / Cover all inside surfaces of the
+Cabinet and Back, except the Speaker
+Panel, with the acoustical-damping mate-
+rial. Staple it around the corners, using
+staples with teeth h" to % " long. When
+_)ining the Back keep the edges clear for
+about I inch all around and allow holes for
+the Brace M and the Terminal Board. To
+keep the lining loose and effective, staple
+only at the edges at intervals of 8 to 10
+inches.
+3 / Then staple a free-hanging curtain
+the full width of the Top and the full depth
+of the interior, about midway between the
+front and back of the cavity; attach it at
+the top only. If you use a single wide piece
+poke it over with •Smallest pOssü)le
+hole; if you use two narrower pieces, make
+sure they overlap and fill the entire width
+of the cavity.
+E / USING YOUR 8-4000
+I / Solder the leads from the speaker
+system to the Terminal Board in the Back,
+and screw the Back firmly in position with
+2" #9 screws to the Brace and 1%" #9
+screws around the edges into the Cleats.
+2 / Connect the B-4000 to the 8-ohm
+taps of the amplifier (16-ohm if you are at
+the first stage with only one B-199A). For
+runs up to ten feet use #18 lamp cord; for
+longer run9„use #16 or heavier.
+NOTE: To insure proper
+phasing, interconnect #1 ter-
+minals on network and termi-
+nal board then #2 terminals.
+3 / With a stereo pair, observe the right
+and left configurations of the speakers and
+place the cabinets six or eight feet apart
+against one of the narrower walls of the
+room. Direct them straight into the room. In
+some acoustical environments it may be
+desirable to reverse the normal right/left
+positions. Adjust the Brilliance Control, if
+installed,for optimum balance.
+4 / Use only associated equipment of
+the highest quality, because the outstanding
+realism of the Symphony No. I will reveal
+every deficiency of program material,
+program source, preamp/control unit, and
+power amplifier. The entire system should
+be capable of delivering to the speakers at
+least 30 watts at every frequency from 20
+to 20,000 cycles with the lowest possible
+distortions. For best results the amplifier
+should have a damping factor between 8 and
+20, though this is not critical. Automatic
+Impedance-Matching should never be used
+with Bozaks, and Loudness Controls at only
+the very lowest levels, since both these de-
+vices tend to degrade the natural quality of
+Bozak Sound.
+/ If you are proud of your handiwork,
+send us a photo of your Symphony No. 1 in
+your listening room and we will send you a
+Bozak insigne to mount on the front grille.
+
+=== Page 5 ===
+Figure
+SPEAKER PANEL B u required)
+BACK F (l required)
+on 5%" centers, %" from edge.
+Centerline
+Four 3/16 "-diam holes
+on 5%" centers, %" from edge.
+MATERIAL / %" Flakecore or plywood (need not be veneered)
+SIDE PANELS C and D (l each required)
+Eight 3/16
+"<iiam holes
+FRONT VIEW
+LEFT-HAND MEMBER
+OF STEREO PAIR
+•jtÉTfongues on all four
+edges, 1/4" deep by %"
+Routing for Stiffeners B-l
+and B•2, shown by broken
+lines, is %" wide by h"
+deep; attach B-l and B-2
+before assembling cabinet.
+Attach Tweeter Wedges B-3
+after assembly.
+NOTE / Machine tongues 1/64"
+thinner and shorter than
+corresponding grooves.
+Hole for Brilliance Control;
+Slot h" x 1", for Terminal Block.
+Figure
+NOTES:
+Base A /
+Figure 7
+Figure 9
+NOTES / Before machining, make sure grain in both panels Will run the same way
+after assembly of the cabinet
+Attach Back Cleats H-2 before assembling the cabinet.
+Tongue
+Section (enlarged)
+Groove
+Top and/or Bottom
+—.8 Outside Surface
+MATERIAL / Flakecore or plywood — need not be veneered.
+BASE A and TOP E u each required)
+Ends — Section (enlarged)
+Front Edge
+MATERIAL / 3/4" Flakecore or plywood, veneered on one side
+Grooves in veneered side.
+Top E/
+Grooves in unveneered side.
+Both /
+Finish bevelled surfaces with
+self-adhesive strips of matching
+veneer.
+Attach Back Cleats before
+assembly of cabinet.
+MATERIAL / Flakecore or plywood, veneered on one side.
+NOTE / Machine tongues 1/64"
+thinner and shorter than
+corresponding grooves.
+THE R. T. BOZAK MANUFACTURING COMPANY DARIEN [CONNECTICUT
+
+=== Page 6 ===
+Figure
+FEET K. (2 each required)
+Rear Foot — 2 required
+Drill two 3/16 "-diam holes and counterbore 12" diam x 1/4" deep
+Front Foot K-1 — 2 required
+Figure
+SPEAKER-PANEL STIFFENERS
+B-l and 8-2 (1 each required).
+B-l Horizontal
+B-2 Vertical
+Stiffener.
+Stiffener.
+NOTE / Cut tongue a scant wide by W deep
+on each. Install on Speaker Panel before assembly
+of cabinet.
+MATERIAL / Flakecore or plywood, %" thick x
+about 52" long x 2" wide.
+Figure 14
+Figure 12
+TWEETER WEDGES 8-3 (2 required)
+B.200Y here.
+MATERIAL / Solid lumber x
+x about 15" long.
+MATERIAL
+Solid Lumber 1%" x 1%" x about 12"
+Figure 13
+Figure 15
+WOOD GRILLE PANELS L-1 and L-2. required)
+groove
+MATERIAL / h" solid lumber — L-1, 2 pieces x 41"; L-2, 2pieces x 41".
+FRONT-TO-BACK BRACE M (l required)
+NOTE / Drill 3/16"-diam hole in each corner of
+Cleat M-1, and attach to Brace M with glue and
+two 2" #9 Flat-Head Wood Screws.
+Cleat M.I, Plywood, 2" x 6";
+one required.
+MATERIAL / Brace, Solid Lumber, 2" x 4" x 13".
+MASONITE
+GRILLE-CLOTH STRIPS J
+(2 required)
+NOTE / Paint one side of each with
+flat black enamel.
+MATERIAL / hardboard, IW'
+wide x about 50" long.
+Figure 16
+BACK and CORNER CLEATS
+MATERIAL
+Solid Lumber; x %" Basswood

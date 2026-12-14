@@ -1,0 +1,27 @@
+=== Page 1 ===
+For complete details on the wiring of the B-800BR drivers,
+refer to the
+wiring schematic provided.
+Frequency Range:
+System Resonance:
+Impedance:
+Amplifier Power Requirements:
+Crossover:
+Speaker Complement:
+Dimensions:
+Weight:
+8 ohms nominal
+70 watts minimum Average power
+150 watts maximum into 8 ohms
+6 dB/Octave at 2,000 Hz
+4 - B-800BR, 8 ohms, Bass/Midrange units
+1 - B-200ZA, 8 ohms, Treble Array
+(comprising 8- B-200Z, 16 ohms,
+single tweeters)
+oys
+MONITOR C
+8 OHMS
+B-BOOBR
+Designed and Manufactured in the USA by
+Bozak, Inc.
+587 Connect It Avenue, Norwalk, Conn. 06854

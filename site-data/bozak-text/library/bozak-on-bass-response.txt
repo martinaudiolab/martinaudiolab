@@ -1,0 +1,743 @@
+=== Page 1 ===
+Attachment 1
+Page 1 of 7
+March, 1967
+Page 2
+Bozak Says . . .
+The
+Bozak Dealer
+'SURPRISINGLY GOOD' BASS NOT GOOD ENOUGH
+In this issue of the Bozak Dealer
+there is a discussion of the technical
+requirements for producing true bass
+sounds. Thus, it seems in order for me
+to discuss some of
+the business and
+musical aspects
+related to good
+bass response.
+As the founda-
+tion of music,
+bass tones do far
+more than contri-
+rhythm.
+bute
+They actually
+RUDY BOZAK
+perform the more important function
+of providing music with a sense of
+ease and feel. It is in the latter func-
+tion that the high fidelity reproduc-
+tion of true bass is so important—
+without it, there can be no musical
+realism.
+In the age of compact and minia-
+ture speakers, many of you have been
+selling small systems with
+surpris-
+ingly good bass."
+An Illusion
+The fact is that thc "surprisingly
+good bass" is not the real bass of music
+at all—it is an illusion of bass created
+by the presence of the higher over-
+tones or harmonics of the real bass.
+There is no question that this ap-
+parent bass performs the rhythmic
+function, but it leaves much to be de-
+sired so far as contributing a sense of
+ease or feel is concerned.
+At Bozak we consider this to be
+most important. You cannot achieve
+musical realism without the funda-
+mental bass tones, and you cannot re-
+produce those fundamental tones in a
+small enclosure; the laws of physics
+won't permit it.
+Don't sell large loudspeaker systems
+short; there isn't any substitute for
+them.
+
+=== Page 2 ===
+March, 1967
+The Bozak Dealer
+Attachment 1
+Page 2 of 7
+Page 3
+ENCLOSURE IMPORTANT IN BASS
+While the enclosure or "baffle" in
+which loudspeakers are mounted ap-
+pears to be a passive component of
+a speaker system, the truth is that it
+plays a very important role in de-
+termining sound quality.
+To understand how a baffle func-
+tions, let us review some very ele-
+mental facts about loudspeakers.
+A speaker cone acts like a piston,
+compressing the air ahead of it and
+rarefying the air behind it. These
+variations in air pressure act on our
+eardrums to create sound.
+If, however, the rarefied air from
+behind the moving cone and the com-
+pressed air from in front of it meet,
+they will cancel each other so we hear
+nothing.
+The classical solution to this prob-
+lem of cancellation is to mount the
+speaker in a wall of infinite size so
+that sound waves could not pass from
+behind the speaker to interfere with
+the front waves. Such a wall would
+be a true "infinite baffle."
+Since a true infinite baffle is imprac-
+tical, we trap the back waves from
+the speaker cone in a completely en-
+closed cabinet which performs the
+same isolating function as an infinite
+baffle. Indeed, for brevity's sake, the
+completely enclosed box is referred
+to as an "infinite baffle."
+This completely enclosed box, par-
+ticularly in practical sizes, has charac-
+teristics which are different from the
+theoretical infinite baffle.
+Like A Spring
+When the cone is moving back-
+wards, it actually compresses the air
+in the enclosure. The compressed air
+pushes back against the cone, much
+like a spring. This spring-like action
+raises the resonant frequency of the
+cone and its suspension over what it
+would be in free air or in an in-
+finite wall and, in so doing, raises the
+Iow frequency cutoff of the speaker.
+The larger the enclosure, the less
+this effect is noted. However, no
+matter how large the enclosure be-
+comes, the effect is still present to
+some degree.
+In addition to trapping the sound
+waves from the rear of the speaker,
+the enclosure must also dispose of
+the energy they represent. The absorp-
+tion of this unwanted sound energy
+is the function of the damping mater-
+ial inside the enclosure.
+Basic Requirements
+There are certain basic require-
+ments which an infinite baffle type of
+enclosure must meet if it is to func-
+tion to best advantage.
+First, the enclosure must be rigid.
+Should there be any movement in its
+sides, a loss of bass will result, and
+there is a possibility of a peak in the
+frequency response.
+Second, it must be well damped
+with plenty of sound absorbing
+material to dissipate the energy
+of the trapped waves. In Bozak en-
+closures a free hanging curtain of
+sound absorbent is used in addition
+to completely lining the enclosure.
+This curtain not only plays a major
+part in sound absorption, but it is
+also positioned to minimize the pos-
+sibility of standing waves being set up
+within the enclosure. Such standing
+waves are a cause of ' 'boomy" bass in
+speakers.
+Third, it should be as large as
+possible in order to provide the best
+Iow frequency transient response.
+Stiff Spring
+Some speaker manufacturers ad-
+vance the theory that an enclosure as
+small as I cubic feet with a very
+stiff air spring—the so-called air sus-
+pension system—can function as well
+as a larger enclosure.
+This is maybe the case with steady,
+sustained tones, but a different set of
+conditions applies to transients which
+occur in music.
+Let's look at the results of some en-
+closure testing conducted in Bozak's
+Ia bora tories:
+Figure 1 shows the current drawn
+by a speaker system in a typical small
+enclosure built on the air sus-
+pension principle. Note the excessive
+current drawn on the first cycle as a
+tone is applied. This current repre-
+sents the energy needed to compress
+the air in the box against its very
+stiff "spring". Now note the final
+"bounce" in the wave form at the
+right, after the applied tone has been
+cut off. This indicates that the speaker
+is actually feeding energy back into
+the amplifier; it is the release of the
+energy stored in the enclosure's
+"spring.'
+How does this affect the musical
+performance of the speaker? Instead
+of crisp, clean notes, it tends to make
+the beginning and end of tones fuzzy.
+Figure 2 shows the current drawn
+by the same speaker—a B-199A—when
+mounted in a wall—the nearest thing
+to a true infinite baffle.
+In Figure 3, we see the results of
+placing the same speaker in an en-
+closure having a volume of 8 cubic
+feet. It is very cliffcult to distinguish
+this larger enclosure from the wall
+installation.
+2 ft3 vol.
+Figure 4 shows 80-cycle tone bursts
+applied to speakers in enclosures of
+various sizes. Note how in the 1.5-
+cubic-foot enclosure more than three
+cycles are required for the amplitude
+to reach its full value, while in the
+7.3-cubic-foot enclosure, full value is
+reached in the first cycle.
+(Continued on Page 4)
+
+=== Page 3 ===
+Attachment 1
+Page 3 of 7
+March, 1967
+Page 4
+ENCLOSURE
+The Bozak Dealer
+(Continued from Page 3)
+In the illustrations note par-
+ticularly the shape of the envelope
+which would be required to surround
+the oscilloscopic patterns.
+These relate to the ability to faith-
+fully reproduce music in the follow-
+ing way: A piano tone and a saxo-
+phone tone have exactly the same har-
+monic content. Yet, they sound vastly
+different. Thc difference is in the ar-
+rangement of the harmonics. The
+piano has an instantaneous rise. r I'he
+saxophone has a gradual rise.
+Almost any speaker can follow the
+gradual rise of a saxophone note. But
+to faithfully reproduce music, a
+speaker must also be able to follow
+the instantaneous conditions of per-
+cussive instruments.
+In thc conditions illustrated, all
+wave forms were applied instan-
+taneously, like a piano. Only the
+larger speaker enclosures were able to
+produce the square envelope needed
+to reproduce such wave patterns faith-
+fully. The smaller enclosures rounded
+off the tones, reducing their realism.
+Which all goes to prove that there
+is no substitute for a full-sized speaker
+enclosure when it comes to the realis-
+tic reproduction of music.
+This physical fact can a double-
+edged sword for Bozak dealers. It
+means that there is opportunity to
+upgrade your past customers into
+larger speaker systems. It also means
+that you can use Bozak's unique
+'speaker growth" concept to start new
+customers on the way toward the
+"very best in music" with a large en-
+closure immediately, but with less
+than a full coinplement of speakers
+installed. Then, periodically they will
+return to you lor additional conm-
+ponent speakers until they have com-
+pleted one of the major Bozak sys-
+terns.
+
+=== Page 4 ===
+Page 2
+The Bozak Dealer
+Attachment 1
+Page 4 of 7
+SETTING THE RECORD STRAIGHT
+by R. T. BOZAK
+Since there are no units of measure
+for determining sound quality and be-
+cause we recognize that individual
+Rudy Bozak
+tastes vary widely,
+it has been and
+continues to be
+the policy of Bo-
+zak that all its
+products must be
+designed and built
+in strict accord-
+ance with the laws
+of physics. Our
+aim is and has
+been to give the listener the finest and
+most realistic reproduction of sound
+without resorting to gimmicks.
+Although we are constantly being
+imitated in various ways (but never
+equalled), we proudly claim that no-
+body has a loudspeaker as good as
+Bozak, let alone better.
+When you make the best of loud-
+speakers you don't need some self-
+appointed expert to sell your product.
+Most reviews are innocent enough, and
+we wish our competitor good luck in
+their publicity efforts. However, when
+a review like the one by Larry Zied in
+the December American Record Guide
+comes along, we don't hesitate to chal-
+lenge the credibility of the so-called
+findings. You will find the facts on
+the next page.
+
+=== Page 5 ===
+Attachment 1
+Page 5 of 7
+Page 3
+The Bozak Dealer
+TRUE BASS SOUNDS CANNOT BE CREATED,
+It is an axiom of long standing that
+true bass sounds require large volume
+displacements which vary inversely as
+the square of the frequency ratio.
+Accordingly, out of deference to the
+axiom, some people use a corner horn
+to get bass response, some make big
+woofers up to 3(Y' in diameter, while
+we use a multiple of 12" woofers.
+Figure 1 is reproduced from our
+March 1968 Bozak Dealer and gives
+some quantitative da'ta relating to cone
+size, frequency and displacement for a
+0.1 acoustic watt output in an infinite
+baffle. This requires an audio power
+Displacement vs. Frequency
+LAWS OF PHYSICS STILL INVIOLABLE
+Figure 2 is a frequency response as
+oscillograms of output at 40 and 50 Hz
+(Figures 5 and 6).
+measured in an anechoic chamber of
+It's interesting to recall that in 1939
+the Bose loudspeaker without its equal-
+Frank Sheppard was able to produce
+izer. Figure 3 is the response of the
+bass where none existed by generating
+Bose loudspeaker with its associated
+harmonic distortion, a concept which
+equalizer. Figure 4 is the picture of
+was later marketed by a leading radio
+the 34 Hz output of the Bose that so
+set manufacturer. We're impressed by
+impressed Larry Zied. As an additional
+how ancient history tends to repeat
+example of what happens, we present
+itself.
+Blue
+Green
+Red
+Green
+Blue
+Figure 5
+Red
+Green
+FREQUENCY IN CYCLES PER SECOND
+Figure 2
+Blue
+Green
+FREQUENCY IN CYCLES PER SECOND
+Figure 3
+a z 156 Cm.
+4-12" spkrs
+at 0.1 watt Output
+Amplitude
+a = radius of disc (cm.)
+W: power (ergs per sec.)
+p = density of air
+Frequency
+Figure I
+amplifier output of up to 100 watts or
+more depending on the efficiency of the
+loudspeaker.
+When some dealers try to compare
+the Bose with our Concert Grand or
+when Larry Zied waxes enthusiastic
+about bass that isn't there (as he did
+in the December 1969 issue of the
+A merican Record Guide) we feel com-
+pelled to present the facts as they really
+are for all to see.
+Figure 4
+Figure 6
+
+=== Page 6 ===
+Attachment 1
+Page 6 of 7
+PAGE 2
+Bozak
+says:
+THE BOZAK DEALER
+We've been hearing a lot again about
+"New Technology" in loudspeaker design.
+Nobody seems to know exactly what it
+means this time, but we gather that it refers
+to a mixture of so-called "Air-Suspension"
+and "Equalization" to create big bass in a
+small box. Neither of these techniques is
+really new, and both have a questionable
+relationship to genuine High Fidelity. In
+evaluating the results of this "new" tech-
+nology you must keep in mind some basic
+characteristics of the speaker that control
+the quality of the sound. One of these is
+Resonance.
+To achieve a low bass, the speaker must
+have a low Resonance Frequency.
+Air Suspension systems (more accurately
+"pneumatic restoration") employ a small
+box to present a very stiff rear load to the
+cone; to compensate for this the designers
+increase the weight of the cone to achieve
+the desired low Resonance Frequency.
+With music you have percussives and
+other complex wave forms. These require
+excellent Transient Response in the
+speaker. A heavy moving system just isn't
+agile enough to follow transients. Its slow
+attack and delayed release ("hang-on") slur
+these evanescent components of music, as
+can be heard by experienced ears and dem-
+onstrated by oscillograms.
+Then there's the matter of Bass Power.
+As is common knowledge, and as we have
+consistently emphasized, bass power varies
+with the volume of air moved, and the lower
+the frequency the more air you have to
+move.
+With a small box you can't displace
+enough air to develop good power in the
+lower frequencies. As an antidote for inad-
+equate cone-size and cone-travel we are
+offered Equalization—which is, in the last
+analysis, not much different from the "bass
+boost" that we have always had with tone
+controls. Old timers know that boosting the
+bass under these conditions increases dis-
+tortion—and we have established by test that
+the increase is not just a few percent but
+can be as much as 1000%!. (For collateral
+reading see Bozak Dealer for May 1970,
+March 1968, and March 1967.)
+You can defy the laws of physics and
+produce an illusion—but that's a price we
+won't pay in a box of any size.
+
+=== Page 7 ===
+Attachment 1
+Page 7 of 7
+WINTER 1973
+PAGE 4
+Transient Response as
+Indicated by
+Tone Burst Tests
+A steady state sine wave test used
+for frequency response evaluations
+does not present a meaningful fig-
+ure of merit that can be related to
+how complex sounds or tones will
+be reproduced. While theoretically
+a perfectly flat response should also
+have perfect transient, this is not
+true in practice since we know of no
+perfectly flat transducer. One can-
+not say that smooth response is
+analogous to flat response.
+For a long time now, the Tone
+Burst method of testing has been
+regarded as the best method for a
+reliable figure of merit of the tran-
+sient capabilities of a loudspeaker.
+In recent years there have been sev-
+eral technical articles in profes-
+sional circles presenting refined
+techniques on this subject, espe-
+cially those of several European
+workers.
+So it is only natural that in recent
+times every one is "tone bursting,"
+so much so that much of it is not
+only meaningless, but sometimes
+ridiculous particularly when applied
+to low frequencies such as a multi-
+cycle 20 Hz burst.
+THE BOZAK DEALER
+Since in music, as well as in some
+sounds in nature, there is often a
+pitch change within the first cycle
+of the signal, the reproduction by
+the transducer of the first cycle is of
+utmost importance. It is for this reæ
+son that the single cycle tone burst
+is the most meaningful evaluation,
+but not commonly used. The multi-
+cycle burst so badly clouds the im-
+portant first cycle that its value is
+lost.
+We have always subscribed to the
+concept of evaluating loudspeaker
+performance, ours and ours vs.
+competitors, with one or two cycle
+bursts. We use these tests in all our
+development and evaluation work.
+It is because our designs are tested
+and evaluated by these techniques
+that we know how well we do. So
+our representations of most out-
+standing transient response are not
+just plain audacity, but are gen-
+uinely factual.
+
+=== Page 8 ===
+Attachment 2
+Page 1 of 2
+Illtlnt05h
+from
+the
+Loudspeaker
+Scientists
+McIntosh
+A NEW TECHNOLOGY
+A NEW LOOK
+A NEW PROMISE
+DESIGNING FOR NATURAL BASS
+Research programs have one common advantage for
+the alert scientist and engineer. The thousands of hours
+of effort, analysis, conjecture, and synthesis uncover
+opportunities to make meaningful contributions. Most
+of these opportunities are discovered just where lesser
+men saw only problems. One of the great opportuni-
+ties that the McIntosh acoustics research team un-
+covered was a design for natural sound of bass
+instruments.
+When a bass drum is struck, the motion of the dia-
+phram pumps a large volume of air. The reproduction
+of such a sound image requires the motion of the same
+volume of air or, at least, a significant fraction of it.
+Because the other design objectives of low intermodu-
+lation distortion and widely dispersed radiation dictat-
+ed a maximum cone diameter of 10 inches the Iow
+frequency loudspeaker had to be designed with large
+excursion (back and forth movement) to achieve the
+air volume movement necessary. Our design objective
+was the development of a low frequency loudspeaker
+with one half inch peak to peak cone excursion.
+Remember that, even with this large excursion, the
+THE SOUND OF REALITY
+straight line relationship between driving force and
+movement had to be maintained.
+To achieve this linear relationship our engineers
+employed a long voice coil winding, a very light edge
+and centering suspension and an air spring. The air
+spring is the natural result of mounting the speaker in
+a relatively small air tight extremely rigid box. When
+the cone moves inward, it reduces the volume of air
+thereby increasing its pressure. The increased air
+pressure returns the cone to the center of its travel
+when the electrical signal returns to zero value. When
+the cone moves outward, the volume of air increases
+reducing the air pressure in the box. The air pressure
+in the room can now restore the cone to its center
+position when the electrical signal again reaches zero.
+One of the properties of an air spring is an almost
+perfectly straight line relation between volume and
+pressure for such small changes in volume. This in-
+sures a low level of distortion at low frequencies and
+also a low level of intermodulation distortion.
+The linear air spring was combined with a stiff
+heavy cone, a long heavy voice coil winding and a
+very large and massive magnet structure to achieve
+almost perfect transient response for bass frequencies.
+
+=== Page 9 ===
+I Ac ustica O utp t
+npu
+20 HERTZ TONEBURST
+Figure 8A
+Acoustical Outpul
+iiiiiiiiilllii
+liiilillliiiiill
+liiiiiii iiiii
+Electrical. Input
+100 HERTZ TONE-BURST
+F igure 8C
+The above oscillograms show the degree of accuracy
+with which the system reproduces tone bursts at 20
+hertz (Figure 8A), 50 hertz (Figure 8B), 100 hertz
+(Figure 8C), and 150 hertz (Figure 81)).
+Design engineers, in the past, have not taken ad-
+vantage of this opportunity to obtain excellent tran-
+sient response because of the price that must be paid
+for it. That price is a reduction in bass response, as
+shown in the graph figure 9.
+100 Frequency in Hertz
+F igure 9
+Attachment 2
+Page 2 of 2
+Acousticpi Output
+Ellectricäi npu,'t
+50 HERTZ TONE-BURST
+Figure 8B
+Acoustical Output
+iiiii
+iiiiiiiliiililil
+E I nput
+150 HERTZ TONE-BURST
+Figure 8D
+There are two ways around this problem. In the
+older technological approach to loudspeaker system
+design, flat frequency response was obtained by com-
+promising the transient response using mechanical
+resonances in the speaker and its enclosure. This has
+been the traditional solution with its emphasis on
+cost reduction rather than reproduction accuracy.
+Then there is the new approach. To restore the
+system to a flat frequency response while preserving
+nearly perfect transient response, an electrical signal
+is supplied having an exactly opposite curve to the
+curve of the reduction in bass response. (Figure 9)
+Supplying this electrical signal introduces an equalizer
+into the system. The combination of the loudspeaker
+system and the equalizer produces both a flat response
+and an excellent transient characteristic, free of ring-
+ing, down to 20 Hz.
+As if this advantage were not enough, the equalizer
+brings another additional improvement to the system.
+The room in which the loudspeaker is placed can
+substantially alter its sound balance. The equalizer can
+be designed to compensate for different rooms and for
+different positions of the loudspeakers in any room.
+
+=== Page 10 ===
+Tone Burst Test Setup and Measurement
+Attachment 3
+(Bass Frequencies Only)
+Page 1 of 1
+C.G. Pounds, P.E.
+Right Channel Bozak B-4000A Symphony
+Right Channel McIntosh ML-10C
+Test Equipment Picture 1: HP Sound
+Meter, Frequency Counter, Oscillator
+and Antenuator plus Wavetek Function
+Generator & Fluke Digital Oscilloscope
+Test Equipment Picture 2: Fluke
+Multimeter (AC RMS Volts, DC Volts &
+Frequency Counter), HP Antenuator
+and McIntosh MC2300 Power Amplifier
+
+=== Page 11 ===
+Right Channel Bozak B-4000A Symphony
+Attachment 4
+Item: 10 Cycle Tone Burst Test at 50 Hz
+Page 1 of 4
+C.G. Pounds, P.E.
+Time [Seconds]
+Speaker Input [Volts]
+Time [Seconds]
+Speaker Output: Sound (Air) Pressure Change [Pascal]
+
+=== Page 12 ===
+Right Channel Bozak B-4000A Symphony
+Attachment 4
+Item: 10 Cycle Tone Burst Test at 100 Hz
+Page 2 of 4
+C.G. Pounds, P.E.
+Time [Seconds]
+Speaker Output: Sound (Air) Pressure Change [Pascal]
+Time [Seconds]
+Speaker Input [Volts]
+
+=== Page 13 ===
+Right Channel Bozak B-4000A Symphony
+Attachment 4
+Item: 10 Cycle Tone Burst Test at 200 Hz
+Page 3 of 4
+C.G. Pounds, P.E.
+Time [Seconds]
+Speaker Input [Volts]
+Time [Seconds]
+Speaker Output: Sound (Air) Pressure Change [Pascal]
+
+=== Page 14 ===
+Right Channel Bozak B-4000A Symphony
+Attachment 4
+Item: 10 Cycle Tone Burst Test at 300 Hz
+Page 4 of 4
+C.G. Pounds, P.E.
+Time [Seconds]
+Speaker Output: Sound (Air) Pressure Change [Pascal]
+Time [Seconds]
+Speaker Input [Volts]
+
+=== Page 15 ===
+Right Channel McIntosh ML-10C
+Attachment 5
+Item: 10 Cycle Tone Burst Test at 50 Hz
+Page 1 of 4
+Note: McIntosh MQ-101 Equalizer not in use.
+C.G. Pounds, P.E.
+Time [Seconds]
+Speaker Input [Volts]
+Time [Seconds]
+Speaker Output: Sound (Air) Pressure Change [Pascal]
+
+=== Page 16 ===
+Right Channel McIntosh ML-10C
+Attachment 5
+Item: 10 Cycle Tone Burst Test at 100 Hz
+Page 2 of 4
+Note: McIntosh MQ-101 Equalizer not in use.
+C.G. Pounds, P.E.
+Time [Seconds]
+Speaker Input [Volts]
+Time [Seconds]
+Speaker Output: Sound (Air) Pressure Change [Pascal]
+
+=== Page 17 ===
+Right Channel McIntosh ML-10C
+Attachment 5
+Item: 10 Cycle Tone Burst Test at 200 Hz
+Page 3 of 4
+Note: McIntosh MQ-101 Equalizer not in use.
+C.G. Pounds, P.E.
+Time [Seconds]
+Speaker Input [Volts]
+Time [Seconds]
+Speaker Output: Sound (Air) Pressure Change [Pascal]
+
+=== Page 18 ===
+Right Channel McIntosh ML-10C
+Attachment 5
+Item: 10 Cycle Tone Burst Test at 300 Hz
+Page 4 of 4
+Note: McIntosh MQ-101 Equalizer not in use.
+C.G. Pounds, P.E.
+Time [Seconds]
+Speaker Input [Volts]
+Time [Seconds]
+Speaker Output: Sound (Air) Pressure Change [Pascal]

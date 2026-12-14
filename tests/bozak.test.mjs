@@ -310,3 +310,13 @@ const REMOVED = ["Damping Debate", "Goldwood GT-322", "Original Single and Bi-am
   assert.equal(normalizeContent(pub3.body.content).bozak.crossovers["n-104"], "The N-104.", "the publisher keeps it");
   console.log("ok 7: admin Bozak Archive tab edits the driver and crossover texts");
 }
+
+// ---- the documents' text (scripts/ocr-bozak.py) under each PDF, escaped and folded ------------------------
+{
+  const html = bz.documentTextHtml("=== Page 1 ===\nBOZAK <B-4000>\nSymphony No. 1\n\n=== Page 2 ===\n\n=== Page 3 ===\nPrice $1.00");
+  assert.match(html, /^<details class="bz-text"><summary>Text of this document<\/summary>/);
+  assert.ok(html.includes("BOZAK &lt;B-4000&gt;<br>Symphony No. 1"), "text escaped, lines kept");
+  assert.ok(html.includes("<h2>Page 1</h2>") && html.includes("<h2>Page 3</h2>") && !html.includes("<h2>Page 2</h2>"), "empty pages left out");
+  assert.equal(bz.documentTextHtml(""), "", "no text, no section");
+  console.log("ok: document text");
+}
