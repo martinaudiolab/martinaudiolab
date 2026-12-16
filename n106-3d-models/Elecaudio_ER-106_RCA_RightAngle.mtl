@@ -1,0 +1,48 @@
+newmtl gold
+Ka 0 0 0
+Kd 0.86 0.66 0.26
+Ks 1.0 0.85 0.5
+Ns 150
+d 1
+illum 2
+
+newmtl gold_dark
+Ka 0 0 0
+Kd 0.42 0.31 0.11
+Ks 0.5 0.4 0.2
+Ns 60
+d 1
+illum 2
+
+newmtl ptfe_white
+Ka 0 0 0
+Kd 0.93 0.93 0.91
+Ks 0.2 0.2 0.2
+Ns 20
+d 1
+illum 2
+
+newmtl rca_body
+Ka 0 0 0
+Kd 0.06 0.06 0.06
+Ks 0.12 0.12 0.12
+Ns 15
+d 1
+illum 2
+
+newmtl rca_thread
+Ka 0 0 0
+Kd 0.08 0.08 0.08
+Ks 0.25 0.25 0.25
+Ns 30
+d 1
+illum 2
+
+newmtl ring_red
+Ka 0 0 0
+Kd 0.85 0.06 0.04
+Ks 0.3 0.3 0.3
+Ns 40
+d 1
+illum 2
+

@@ -1,0 +1,40 @@
+newmtl cap_bung
+Ka 0 0 0
+Kd 0.13 0.13 0.13
+Ks 0.05 0.05 0.05
+Ns 5
+d 1
+illum 2
+
+newmtl cap_sleeve
+Ka 0 0 0
+Kd 0.05 0.05 0.06
+Ks 0.35 0.35 0.35
+Ns 60
+d 1
+illum 2
+
+newmtl cap_stripe
+Ka 0 0 0
+Kd 0.55 0.56 0.58
+Ks 0.35 0.35 0.35
+Ns 60
+d 1
+illum 2
+
+newmtl cap_top
+Ka 0 0 0
+Kd 0.74 0.75 0.77
+Ks 0.8 0.8 0.8
+Ns 90
+d 1
+illum 2
+
+newmtl lead_tin
+Ka 0 0 0
+Kd 0.78 0.78 0.8
+Ks 0.9 0.9 0.9
+Ns 120
+d 1
+illum 2
+

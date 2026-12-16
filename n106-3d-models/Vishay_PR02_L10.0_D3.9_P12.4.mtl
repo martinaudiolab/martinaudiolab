@@ -1,0 +1,40 @@
+newmtl band_black
+Ka 0 0 0
+Kd 0.05 0.05 0.05
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+illum 2
+
+newmtl band_gold
+Ka 0 0 0
+Kd 0.83 0.66 0.22
+Ks 0.9 0.8 0.4
+Ns 80
+d 1
+illum 2
+
+newmtl band_red
+Ka 0 0 0
+Kd 0.62 0.03 0.03
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+illum 2
+
+newmtl lead_tin
+Ka 0 0 0
+Kd 0.78 0.78 0.8
+Ks 0.9 0.9 0.9
+Ns 120
+d 1
+illum 2
+
+newmtl pr02_body
+Ka 0 0 0
+Kd 0.82 0.24 0.13
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+illum 2
+
